@@ -74,18 +74,33 @@ function getDraw() {
 
     if (draws[day]) return draws[day];
 
+    // Only include subjects with available questions.
+    const availableSubjects = subjects.filter(subject =>
+        questions.some(q => q.subjectId === subject.id)
+    );
+
+    if (!availableSubjects.length) {
+        throw new Error('No available question packs yet.');
+    }
+
+    // Avoid yesterday's subject whenever another option exists.
     const dates = Object.keys(draws).sort();
-    const prev = dates.length
+    const previousSubject = dates.length
         ? draws[dates[dates.length - 1]].subjectId
         : null;
 
-    const pool = subjects.filter(s => s.id !== prev);
+    let pool = availableSubjects.filter(
+        subject => subject.id !== previousSubject
+    );
 
+    // Allow a repeat only if there is no other available subject.
     if (!pool.length) {
-        throw new Error('No subjects available for the lottery.');
+        pool = availableSubjects;
     }
 
-    const pick = pool[Math.floor(Math.random() * pool.length)];
+    const pick = pool[
+        Math.floor(Math.random() * pool.length)
+    ];
 
     draws[day] = {
         subjectId: pick.id,
