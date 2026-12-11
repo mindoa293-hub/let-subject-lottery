@@ -115,9 +115,34 @@ function getDraw() {
 }
 
 function restoreDraw() {
-    const d = read('letlottery_draws', {})[today()];
+    const draws = read('letlottery_draws', {});
+    const day = today();
+    const d = draws[day];
 
-    if (d) showDraw(d.subjectId, false);
+    // No saved draw? Keep the lottery button ready.
+    if (!d) {
+        $('drawBtn').disabled = false;
+        return;
+    }
+
+    // Check whether the saved subject still has questions.
+    const hasQuestions = questions.some(
+        q => q.subjectId === d.subjectId
+    );
+
+    // If unavailable, remove the old draw.
+    if (!hasQuestions) {
+        delete draws[day];
+        save('letlottery_draws', draws);
+
+        currentSubject = null;
+        $('drawBtn').disabled = false;
+        $('drawBtn').textContent = 'DRAW YOUR DAILY SUBJECT →';
+
+        return;
+    }
+
+    showDraw(d.subjectId, false);
 }
 
 function showDraw(id, animate = true) {
@@ -245,10 +270,14 @@ function handleDrawButtonClick() {
 
     const todaysDraw = read('letlottery_draws', {})[today()];
 
+    const hasQuestions = currentSubject &&
+        questions.some(q => q.subjectId === currentSubject.id);
+
     if (
         todaysDraw &&
         currentSubject &&
-        todaysDraw.subjectId === currentSubject.id
+        todaysDraw.subjectId === currentSubject.id &&
+        hasQuestions
     ) {
         startQuiz();
         return;
@@ -256,6 +285,7 @@ function handleDrawButtonClick() {
 
     drawWithAnimation();
 }
+
 
 $('drawBtn').addEventListener('click', handleDrawButtonClick);
 
