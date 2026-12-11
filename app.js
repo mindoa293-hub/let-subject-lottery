@@ -4,7 +4,7 @@ const today=()=>new Date().toLocaleDateString('en-CA');
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
 async function init(){
- const [s,q]=await Promise.all([fetch('data/subjects.json').then(r=>r.json()),fetch('data/demo-questions.json').then(r=>r.json())]);
+ const [s,q]=await Promise.all([fetch('./subjects.json').then(r=>r.json()),fetch('./demo-questions.json').then(r=>r.json())]);
  subjects=s;questions=q;renderSubjects();renderStats();renderHistory();restoreDraw();
 }
 function renderSubjects(){
