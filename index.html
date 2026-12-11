@@ -1,48 +1,16 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#6d45b5"><title>LET Subject Lottery</title>
-<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
-</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#6d45b5"><title>LET Subject Lottery</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css"></head>
 <body>
 <header class="topbar"><div class="brand-mark">✿</div><div><div class="brand">LET SUBJECT LOTTERY</div><div class="tagline">Your daily path to the LET · Sakura edition</div></div><span class="topbar-stamp" aria-hidden="true">花</span><button class="icon-btn" id="helpBtn" aria-label="Help">?</button></header>
-<main class="wrap">
-<section id="homeView">
-  <div class="hero"><div class="hero-decoration" aria-hidden="true">✿　❀　✿</div><div class="eyebrow">DAILY REVIEW CHALLENGE · 毎日の挑戦</div><h1>One draw.<br><span>200 questions.</span></h1><p>One randomly selected subject from your 25-subject LET coverage every day.</p><div class="hero-meta"><span>✦ 25 subjects</span><span>✦ 200 questions</span><span>✦ Fresh daily practice</span></div></div>
-  <section class="draw-card">
-    <div class="section-kicker">TODAY'S SUBJECT DRAW · おみくじ</div>
-    <div id="drawStage" class="draw-stage">
-      <div class="sakura-ring" aria-hidden="true">✿</div>
-      <div class="fortune-box" id="fortuneBox" aria-hidden="true"><div class="box-roof"></div><div class="box-body"><span>福</span><small>LUCKY DRAW</small></div><div class="box-foot"></div></div>
-      <div class="scroll-wrap" id="scrollWrap" aria-hidden="true"><div class="fortune-scroll"><span>今日の科目</span><b>?</b></div></div>
-      <div class="draw-result" id="drawResult"><div class="lottery-icon">🌸</div><h2>Ready for your fortune?</h2><p>Shake the omikuji box and reveal today's subject.</p></div>
-      <div class="draw-prompt" id="drawPrompt">TAKE A BREATH · MAKE YOUR DRAW</div>
-    </div>
-    <button class="primary-btn" id="drawBtn">DRAW TODAY'S SUBJECT <span>→</span></button>
-    <p class="small-note" id="drawNote">Subjects may repeat on later days, but never on consecutive days.</p>
-  </section>
-  <section class="stats-grid"><div class="stat"><strong id="daysDone">0</strong><span>Challenges completed</span></div><div class="stat"><strong id="bestScore">—</strong><span>Best score</span></div><div class="stat"><strong>25</strong><span>Subjects in lottery</span></div></section>
-  <section class="panel"><div class="panel-heading"><div><div class="section-kicker">YOUR CURRICULUM</div><h2>25 subjects in the draw</h2></div><span class="count-pill">10 · 11 · 4</span></div><div id="subjectGroups"></div></section>
-  <section class="panel"><div class="panel-heading"><div><div class="section-kicker">YOUR RECORD</div><h2>Recent challenges</h2></div></div><div id="history" class="history-empty">Your completed challenges will appear here.</div></section>
-  <div class="notice"><strong>Build status:</strong> This is the working app foundation. The included questions are demonstrations only; the full 200-question packs for all 25 subjects are not yet included.</div>
-  <section class="panel rac-visual-panel">
-    <div class="panel-heading"><div><div class="section-kicker">VISUAL STUDY GUIDE · RAC</div><h2>Tools, equipment, materials & system drawing</h2></div><span class="count-pill">ILLUSTRATED</span></div>
-    <p class="rac-visual-intro">Use this visual atlas to recognize common RAC tools, system components, installation materials, and the vapor-compression cycle from your handout.</p>
-    <a class="rac-image-link" href="assets/rac-visual-atlas.png" target="_blank" rel="noopener" aria-label="Open the RAC visual study guide full size"><img class="rac-visual-image" src="assets/rac-visual-atlas.png" alt="Illustrated RAC visual guide showing tools and instruments, equipment and components, materials, and the vapor-compression refrigeration cycle"></a>
-    <p class="rac-visual-caption">Tap the illustration to open it larger. Reference: RAC Complete Handout, pages 2–4.</p>
-  </section>
+<main class="wrap"><section id="homeView">
+<div class="hero"><div class="hero-decoration" aria-hidden="true">✿　❀　✿</div><div class="eyebrow">DAILY REVIEW CHALLENGE · 毎日の挑戦</div><h1>One draw.<br><span>200 questions.</span></h1><p>One randomly selected subject from your 25-subject LET coverage every day.</p><div class="hero-meta"><span>✦ 25 subjects</span><span>✦ 200 questions</span><span>✦ Fresh daily practice</span></div></div>
+<section class="draw-card"><div class="section-kicker">TODAY'S SUBJECT DRAW · おみくじ</div><div id="drawStage" class="draw-stage"><div class="sakura-ring" aria-hidden="true">✿</div><div class="fortune-box" id="fortuneBox" aria-hidden="true"><div class="box-roof"></div><div class="box-body"><span>福</span><small>LUCKY DRAW</small></div><div class="box-foot"></div></div><div class="scroll-wrap" id="scrollWrap" aria-hidden="true"><div class="fortune-scroll"><span>今日の科目</span><b>?</b></div></div><div class="draw-result" id="drawResult"><div class="lottery-icon">🌸</div><h2>Ready for your fortune?</h2><p>Shake the omikuji box and reveal today's subject.</p></div><div class="draw-prompt" id="drawPrompt">TAKE A BREATH · MAKE YOUR DRAW</div></div><button class="primary-btn" id="drawBtn">DRAW TODAY'S SUBJECT <span>→</span></button><p class="small-note" id="drawNote">Subjects may repeat on later days, but never on consecutive days.</p></section>
+<section class="stats-grid"><div class="stat"><strong id="daysDone">0</strong><span>Challenges completed</span></div><div class="stat"><strong id="bestScore">—</strong><span>Best score</span></div><div class="stat"><strong>25</strong><span>Subjects in lottery</span></div></section>
+<section class="panel"><div class="panel-heading"><div><div class="section-kicker">YOUR CURRICULUM</div><h2>25 subjects in the draw</h2></div><span class="count-pill">10 · 11 · 4</span></div><div id="subjectGroups"></div></section>
+<section class="panel"><div class="panel-heading"><div><div class="section-kicker">YOUR RECORD</div><h2>Recent challenges</h2></div></div><div id="history" class="history-empty">Your completed challenges will appear here.</div></section>
+<div class="notice"><strong>Build status:</strong> RAC Batch 1 is available with 50 questions. The remaining RAC batches and other subject packs are still being prepared.</div>
+<section class="panel rac-visual-panel"><div class="panel-heading"><div><div class="section-kicker">VISUAL STUDY GUIDE · RAC</div><h2>Tools, equipment, materials & system drawing</h2></div><span class="count-pill">ILLUSTRATED</span></div><p class="rac-visual-intro">Study common RAC tools, instruments, equipment, installation materials, and the vapor-compression cycle.</p><a class="rac-image-link" href="./rac-visual-atlas.png" target="_blank" rel="noopener" aria-label="Open the RAC visual study guide full size"><img class="rac-visual-image" src="./rac-visual-atlas.png" alt="RAC visual atlas" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<p>Image not found. Confirm rac-visual-atlas.png is uploaded beside index.html.</p>')"></a><p class="rac-visual-caption">Tap the illustration to open it larger. Reference: RAC Complete Handout, pages 2–4.</p></section>
 </section>
-<section id="quizView" class="hidden">
-  <button class="back-btn" id="backBtn">← Dashboard</button>
-  <div class="quiz-head"><div><div class="section-kicker" id="quizGroup">DAILY CHALLENGE</div><h1 id="quizSubject">Subject</h1></div><div class="batch-pill" id="batchLabel">DEMO MODE</div></div>
-  <div class="progress-line"><div id="progressFill"></div></div><div class="question-meta"><span id="questionCount">Question 1</span><span id="topicLabel">Topic</span></div>
-  <article class="question-card"><div class="section-kicker">SITUATIONAL QUESTION</div><h2 id="questionText"></h2><div id="options" class="options"></div></article>
-  <section id="feedback" class="feedback hidden"></section>
-  <button class="primary-btn hidden" id="nextBtn">NEXT QUESTION →</button>
-</section>
-</main>
+<section id="quizView" class="hidden"><button class="back-btn" id="backBtn">← Dashboard</button><div class="quiz-head"><div><div class="section-kicker" id="quizGroup">DAILY CHALLENGE</div><h1 id="quizSubject">Subject</h1></div><div class="batch-pill" id="batchLabel">BATCH 1 / 4</div></div><div class="progress-line"><div id="progressFill"></div></div><div class="question-meta"><span id="questionCount">Question 1</span><span id="topicLabel">Topic</span></div><article class="question-card"><div class="section-kicker">SITUATIONAL QUESTION</div><h2 id="questionText"></h2><div id="options" class="options"></div></article><section id="feedback" class="feedback hidden"></section><button class="primary-btn hidden" id="nextBtn">NEXT QUESTION →</button></section></main>
 <footer>LET SUBJECT LOTTERY <span>·</span> Prepare with purpose</footer>
-<div class="modal hidden" id="helpModal"><div class="modal-box"><button class="modal-close" id="closeHelp">×</button><h2>How the lottery works</h2><p>Each calendar day, the app selects one of 25 subjects. The same subject cannot be drawn on two consecutive days, but it may return on a later day.</p><p>The Japanese-inspired fortune draw is decorative; the subject is still selected randomly using the same daily no-consecutive-repeat rule. The target challenge is 200 questions covering the selected subject's subtopics. After each answer, the app will reveal the correct answer, highlighted clue phrases, arrow-linked meanings, and explanations for every option.</p><p><strong>Current build:</strong> The quiz engine is a demonstration until complete question packs are added.</p></div></div>
-<script src="app.js"></script>
-</body></html>
+<div class="modal hidden" id="helpModal"><div class="modal-box"><button class="modal-close" id="closeHelp">×</button><h2>How the lottery works</h2><p>Each calendar day, the app selects one of 25 subjects. The same subject cannot be drawn on two consecutive days, but it may return on a later day. The selected subject remains fixed for that day.</p><p>After each answer, the app reveals the correct answer, exact clue phrases, arrow-linked meanings, and explanations for all three incorrect options.</p><p><strong>Current build:</strong> RAC Batch 1 contains 50 questions. Other question packs are not yet included.</p></div></div><script src="app.js"></script></body></html>

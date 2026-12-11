@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "RAC-B1-001",
+    "subjectId": "S22",
+    "topic": "Safety",
+    "type": "situational",
+    "question": "Before opening a split-type air conditioner for electrical troubleshooting, a technician switches off the breaker. What should be done next before touching internal electrical parts?",
+    "options": [
+      "A. Begin removing the compressor",
+      "B. Verify the circuit is de-energized with a multimeter",
+      "C. Spray water on the control board",
+      "D. Disconnect the drain hose"
+    ],
+    "answer": "B",
+    "explanation": "Switching off the breaker is not enough by itself. The technician must test and verify that the circuit is de-energized before touching electrical parts.",
+    "clues": [
+      {
+        "phrase": "before touching internal electrical parts",
+        "meaning": "The question asks for the safety check that must happen before contact with electrical components."
+      },
+      {
+        "phrase": "switches off the breaker",
+        "meaning": "Power isolation has begun, but the technician must verify the absence of voltage."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Removing a component before verifying electrical isolation exposes the technician to shock risk.",
+      "C": "Water can damage electrical parts and create an electrical hazard.",
+      "D": "The drain hose is unrelated to verifying electrical isolation."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-002",
+    "subjectId": "S22",
+    "topic": "Safety",
+    "type": "situational",
+    "question": "A technician is preparing to pressure-test a repaired refrigerant line. Which gas should be used according to the handout?",
+    "options": [
+      "A. Oxygen",
+      "B. Nitrogen with a regulator",
+      "C. Compressed air",
+      "D. Butane"
+    ],
+    "answer": "B",
+    "explanation": "Use dry nitrogen with a regulator for pressure testing. The handout specifically warns never to use oxygen or compressed air.",
+    "clues": [
+      {
+        "phrase": "pressure-test a repaired refrigerant line",
+        "meaning": "This is a pressure-testing task, not a brazing-fuel or refrigerant-charging task."
+      },
+      {
+        "phrase": "according to the handout",
+        "meaning": "The handout identifies nitrogen as the safe test gas."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Oxygen can react dangerously with oil and materials under pressure.",
+      "C": "Compressed air introduces moisture and oxygen into the system.",
+      "D": "Butane is a flammable fuel, not the specified pressure-test gas."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-003",
+    "subjectId": "S22",
+    "topic": "Safety",
+    "type": "situational",
+    "question": "A worker is brazing a copper joint near stored cardboard boxes. What is the safest immediate action?",
+    "options": [
+      "A. Continue if the flame is small",
+      "B. Move or protect flammable materials and prepare a fire extinguisher",
+      "C. Increase the torch flame to finish faster",
+      "D. Cover the boxes with a dry cloth"
+    ],
+    "answer": "B",
+    "explanation": "Before brazing, remove flammable materials, shield nearby surfaces, and keep a fire extinguisher ready.",
+    "clues": [
+      {
+        "phrase": "brazing a copper joint",
+        "meaning": "Brazing uses high heat and can ignite nearby combustible materials."
+      },
+      {
+        "phrase": "near stored cardboard boxes",
+        "meaning": "Cardboard is combustible, so the work area must be made safe first."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A small flame can still ignite nearby combustible material.",
+      "C": "A larger flame increases heat and fire risk.",
+      "D": "A dry cloth is combustible and is not a reliable fire barrier."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-004",
+    "subjectId": "S22",
+    "topic": "Safety",
+    "type": "situational",
+    "question": "A technician accidentally gets liquid refrigerant on an unprotected hand. Which hazard is the main concern?",
+    "options": [
+      "A. Chemical staining only",
+      "B. Frostbite from rapid cooling",
+      "C. Sunburn",
+      "D. Noise-induced hearing loss"
+    ],
+    "answer": "B",
+    "explanation": "Liquid refrigerant evaporates rapidly and can remove heat from skin, causing frostbite-like injury.",
+    "clues": [
+      {
+        "phrase": "liquid refrigerant on an unprotected hand",
+        "meaning": "Direct skin contact with liquid refrigerant can cause severe cold injury."
+      }
+    ],
+    "wrongOptions": {
+      "A": "The main immediate hazard is extreme cold, not staining.",
+      "C": "Sunburn is caused by ultraviolet exposure, not refrigerant contact.",
+      "D": "Hearing loss is unrelated to skin contact with liquid refrigerant."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-005",
+    "subjectId": "S22",
+    "topic": "Safety",
+    "type": "situational",
+    "question": "A sealed refrigeration system is about to be opened for repair. What should the technician do with the refrigerant first?",
+    "options": [
+      "A. Release it outdoors",
+      "B. Recover it into an appropriate recovery cylinder",
+      "C. Mix it with a different refrigerant",
+      "D. Heat the tubing until the refrigerant escapes"
+    ],
+    "answer": "B",
+    "explanation": "Refrigerant must be recovered using a recovery machine into a suitable recovery cylinder; it should not be vented.",
+    "clues": [
+      {
+        "phrase": "system is about to be opened for repair",
+        "meaning": "Refrigerant must be removed in a controlled way before opening the sealed system."
+      },
+      {
+        "phrase": "what should the technician do with the refrigerant first",
+        "meaning": "The correct action is recovery, not release."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Venting refrigerant is prohibited and harms the environment.",
+      "C": "Different refrigerants must never be mixed.",
+      "D": "Heating a system to release refrigerant is unsafe and can create hazardous decomposition products."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-006",
+    "subjectId": "S22",
+    "topic": "Heat and principles",
+    "type": "situational",
+    "question": "A technician touches a copper pipe and feels heat moving through the solid metal toward the hand. Which heat-transfer process is occurring?",
+    "options": [
+      "A. Conduction",
+      "B. Convection",
+      "C. Radiation",
+      "D. Evaporation"
+    ],
+    "answer": "A",
+    "explanation": "Conduction is heat transfer through a material, especially a solid, by direct molecular interaction.",
+    "clues": [
+      {
+        "phrase": "through the solid metal",
+        "meaning": "Heat moving through a solid is the defining clue for conduction."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Convection transfers heat through moving fluids such as air or water.",
+      "C": "Radiation transfers energy by electromagnetic waves and does not require direct contact.",
+      "D": "Evaporation is a phase change from liquid to vapor, not the heat-transfer mode described."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-007",
+    "subjectId": "S22",
+    "topic": "Heat and principles",
+    "type": "situational",
+    "question": "A refrigerator removes heat from food and rejects that heat to the warmer kitchen. Which principle explains why work is needed to move heat in this direction?",
+    "options": [
+      "A. Heat naturally flows from cold to hot",
+      "B. Heat naturally flows from hot to cold, so work is needed to move it the other way",
+      "C. Heat cannot move between objects",
+      "D. Refrigerant creates heat from nothing"
+    ],
+    "answer": "B",
+    "explanation": "The second law of thermodynamics states that heat naturally flows from a warmer body to a cooler one. A refrigeration system uses work to move heat from the colder space to the warmer surroundings.",
+    "clues": [
+      {
+        "phrase": "rejects that heat to the warmer kitchen",
+        "meaning": "The system is moving heat from a colder place to a warmer place."
+      },
+      {
+        "phrase": "work is needed",
+        "meaning": "This directly points to the second-law principle."
+      }
+    ],
+    "wrongOptions": {
+      "A": "This reverses the natural direction of heat flow.",
+      "C": "Heat can transfer between bodies at different temperatures.",
+      "D": "A refrigeration system moves heat; it does not create energy from nothing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-008",
+    "subjectId": "S22",
+    "topic": "Heat and principles",
+    "type": "situational",
+    "question": "A product warms from 4°C to 10°C without changing its state. What kind of heat is mainly responsible for the temperature change?",
+    "options": [
+      "A. Latent heat",
+      "B. Sensible heat",
+      "C. Specific humidity",
+      "D. Subcooling"
+    ],
+    "answer": "B",
+    "explanation": "Sensible heat changes the temperature of a substance and can be measured with a thermometer.",
+    "clues": [
+      {
+        "phrase": "warms from 4°C to 10°C",
+        "meaning": "A measurable temperature change without a phase change indicates sensible heat."
+      },
+      {
+        "phrase": "without changing its state",
+        "meaning": "No phase change is described."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Latent heat is absorbed or released during a phase change without a temperature change.",
+      "C": "Specific humidity describes water vapor content in air.",
+      "D": "Subcooling describes liquid refrigerant below its saturation temperature."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-009",
+    "subjectId": "S22",
+    "topic": "Heat and principles",
+    "type": "situational",
+    "question": "During boiling, refrigerant absorbs energy while its temperature remains nearly constant at a given pressure. What is this energy called?",
+    "options": [
+      "A. Sensible heat",
+      "B. Latent heat",
+      "C. Electrical resistance",
+      "D. Superheat"
+    ],
+    "answer": "B",
+    "explanation": "Latent heat is energy absorbed or released during a phase change without a temperature change.",
+    "clues": [
+      {
+        "phrase": "during boiling",
+        "meaning": "Boiling is a liquid-to-vapor phase change."
+      },
+      {
+        "phrase": "temperature remains nearly constant",
+        "meaning": "This is the key clue for latent heat."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Sensible heat changes temperature rather than producing the phase change described.",
+      "C": "Electrical resistance is an opposition to current flow.",
+      "D": "Superheat is vapor temperature above its saturation temperature."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-010",
+    "subjectId": "S22",
+    "topic": "Heat and principles",
+    "type": "situational",
+    "question": "A school laboratory has a cooling unit rated at 2 tons of refrigeration. Approximately how much cooling capacity does it provide in BTU per hour?",
+    "options": [
+      "A. 6,000 BTU/h",
+      "B. 12,000 BTU/h",
+      "C. 18,000 BTU/h",
+      "D. 24,000 BTU/h"
+    ],
+    "answer": "D",
+    "explanation": "One ton of refrigeration equals 12,000 BTU/h. Therefore, 2 TR × 12,000 BTU/h = 24,000 BTU/h.",
+    "clues": [
+      {
+        "phrase": "2 tons of refrigeration",
+        "meaning": "The rating must be multiplied by the standard 12,000 BTU/h per ton."
+      }
+    ],
+    "wrongOptions": {
+      "A": "6,000 BTU/h is half of one ton, not two tons.",
+      "B": "12,000 BTU/h is the capacity of one ton.",
+      "C": "18,000 BTU/h is one and a half tons."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-011",
+    "subjectId": "S22",
+    "topic": "Cycle and components",
+    "type": "situational",
+    "question": "A technician observes that refrigerant enters an indoor coil as a low-pressure liquid-vapor mixture and leaves as low-pressure vapor after absorbing heat from the room. Which component is being described?",
+    "options": [
+      "A. Condenser",
+      "B. Evaporator",
+      "C. Compressor",
+      "D. Receiver"
+    ],
+    "answer": "B",
+    "explanation": "The evaporator absorbs heat from the refrigerated space. Refrigerant boils in the coil and leaves as low-pressure vapor.",
+    "clues": [
+      {
+        "phrase": "indoor coil",
+        "meaning": "In a typical split air conditioner, the evaporator is indoors."
+      },
+      {
+        "phrase": "absorbing heat from the room",
+        "meaning": "Heat absorption identifies the evaporator."
+      }
+    ],
+    "wrongOptions": {
+      "A": "The condenser rejects heat to the surroundings, usually outdoors.",
+      "C": "The compressor raises refrigerant pressure and temperature.",
+      "D": "A receiver stores high-pressure liquid refrigerant."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-012",
+    "subjectId": "S22",
+    "topic": "Cycle and components",
+    "type": "situational",
+    "question": "Hot, high-pressure refrigerant vapor leaves the compressor and enters an outdoor coil, where it rejects heat and becomes liquid. Which component is this?",
+    "options": [
+      "A. Evaporator",
+      "B. Condenser",
+      "C. Accumulator",
+      "D. Capillary tube"
+    ],
+    "answer": "B",
+    "explanation": "The condenser rejects heat to the outdoor air or water and changes high-pressure vapor into high-pressure liquid.",
+    "clues": [
+      {
+        "phrase": "outdoor coil",
+        "meaning": "The condenser is typically located outdoors in a split air conditioner."
+      },
+      {
+        "phrase": "rejects heat and becomes liquid",
+        "meaning": "Heat rejection and condensation identify the condenser."
+      }
+    ],
+    "wrongOptions": {
+      "A": "The evaporator absorbs heat from the cooled space.",
+      "C": "An accumulator helps prevent liquid refrigerant from reaching the compressor.",
+      "D": "A capillary tube is a metering device that reduces pressure."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-013",
+    "subjectId": "S22",
+    "topic": "Cycle and components",
+    "type": "situational",
+    "question": "A compressor receives low-pressure superheated vapor and discharges high-pressure, high-temperature vapor. What is its main role?",
+    "options": [
+      "A. To store liquid refrigerant",
+      "B. To raise refrigerant pressure and circulate it",
+      "C. To remove moisture from the air",
+      "D. To meter liquid into the evaporator"
+    ],
+    "answer": "B",
+    "explanation": "The compressor draws in low-pressure vapor, compresses it to a higher pressure and temperature, and circulates refrigerant through the system.",
+    "clues": [
+      {
+        "phrase": "receives low-pressure ... vapor and discharges high-pressure ... vapor",
+        "meaning": "The pressure rise across the component identifies compression."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A receiver, not the compressor, stores liquid refrigerant.",
+      "C": "Air dehumidification is not the compressor's main role.",
+      "D": "The expansion device meters refrigerant into the evaporator."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-014",
+    "subjectId": "S22",
+    "topic": "Cycle and components",
+    "type": "situational",
+    "question": "A technician identifies a small fixed-bore tube that creates a pressure drop before refrigerant enters the evaporator. Which device is it?",
+    "options": [
+      "A. Capillary tube",
+      "B. Filter drier",
+      "C. Accumulator",
+      "D. Sight glass"
+    ],
+    "answer": "A",
+    "explanation": "A capillary tube is a small fixed restriction that reduces refrigerant pressure before the evaporator.",
+    "clues": [
+      {
+        "phrase": "small fixed-bore tube",
+        "meaning": "A capillary tube is a narrow, fixed metering passage."
+      },
+      {
+        "phrase": "creates a pressure drop",
+        "meaning": "Pressure reduction is the metering device's job."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A filter drier removes moisture and contaminants.",
+      "C": "An accumulator helps protect the compressor from liquid refrigerant.",
+      "D": "A sight glass allows visual inspection of refrigerant flow and moisture indication."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-015",
+    "subjectId": "S22",
+    "topic": "Cycle and components",
+    "type": "situational",
+    "question": "A system uses a thermostatic expansion valve. What does the TXV regulate?",
+    "options": [
+      "A. The speed of the condenser fan",
+      "B. The refrigerant flow into the evaporator",
+      "C. The voltage supplied to the compressor",
+      "D. The amount of water in the drain pan"
+    ],
+    "answer": "B",
+    "explanation": "A TXV regulates refrigerant mass flow into the evaporator and helps maintain appropriate superheat.",
+    "clues": [
+      {
+        "phrase": "thermostatic expansion valve",
+        "meaning": "A TXV is a refrigerant metering device."
+      },
+      {
+        "phrase": "regulate",
+        "meaning": "Its function is controlling refrigerant flow into the evaporator."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Fan speed is controlled by electrical controls, not the TXV's main function.",
+      "C": "Voltage is an electrical supply characteristic.",
+      "D": "The drain pan collects condensate and is unrelated to TXV metering."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-016",
+    "subjectId": "S22",
+    "topic": "Cycle and components",
+    "type": "situational",
+    "question": "A service technician finds moisture and fine particles circulating in the refrigerant line. Which accessory is designed to remove moisture and dirt?",
+    "options": [
+      "A. Accumulator",
+      "B. Filter drier",
+      "C. Receiver",
+      "D. Solenoid valve"
+    ],
+    "answer": "B",
+    "explanation": "The filter drier removes moisture and contaminants from the refrigerant circuit.",
+    "clues": [
+      {
+        "phrase": "moisture and fine particles",
+        "meaning": "These are the contaminants a filter drier is designed to remove."
+      }
+    ],
+    "wrongOptions": {
+      "A": "An accumulator helps prevent liquid refrigerant from entering the compressor.",
+      "C": "A receiver stores liquid refrigerant.",
+      "D": "A solenoid valve opens or closes refrigerant flow electrically."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-017",
+    "subjectId": "S22",
+    "topic": "Cycle and components",
+    "type": "situational",
+    "question": "A technician installs an accumulator in a system to reduce the risk of liquid refrigerant entering the compressor. Where is this protection most relevant?",
+    "options": [
+      "A. At the compressor suction side",
+      "B. At the condenser air outlet",
+      "C. Inside the drain pan",
+      "D. On the electrical supply cable"
+    ],
+    "answer": "A",
+    "explanation": "An accumulator is commonly placed in the suction line to help prevent liquid refrigerant from returning to the compressor.",
+    "clues": [
+      {
+        "phrase": "liquid refrigerant entering the compressor",
+        "meaning": "The accumulator's purpose is to protect the compressor from liquid return."
+      }
+    ],
+    "wrongOptions": {
+      "B": "The condenser air outlet is not where an accumulator provides suction-side protection.",
+      "C": "A drain pan handles condensate water, not refrigerant.",
+      "D": "An accumulator is part of the refrigerant circuit, not the electrical wiring."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-018",
+    "subjectId": "S22",
+    "topic": "Refrigerants",
+    "type": "situational",
+    "question": "A refrigerator uses R-600a. What special hazard should the technician consider when servicing this refrigerant?",
+    "options": [
+      "A. It is highly radioactive",
+      "B. It is flammable",
+      "C. It contains no pressure",
+      "D. It is safe to expose to an open flame"
+    ],
+    "answer": "B",
+    "explanation": "R-600a is a hydrocarbon refrigerant and is flammable. Ignition sources must be controlled and proper procedures followed.",
+    "clues": [
+      {
+        "phrase": "R-600a",
+        "meaning": "The handout identifies this refrigerant as a flammable hydrocarbon."
+      }
+    ],
+    "wrongOptions": {
+      "A": "R-600a is not radioactive.",
+      "C": "Refrigeration systems operate under pressure; the statement is false.",
+      "D": "Open flames are dangerous around flammable refrigerants."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-019",
+    "subjectId": "S22",
+    "topic": "Refrigerants",
+    "type": "situational",
+    "question": "A technician is servicing a system charged with R-410A. Which practice is specifically important because this refrigerant operates at relatively high pressure?",
+    "options": [
+      "A. Use fittings and tools rated for the system and tighten flare nuts correctly",
+      "B. Replace copper tubing with garden hose",
+      "C. Vent refrigerant before every service",
+      "D. Use oxygen to test for leaks"
+    ],
+    "answer": "A",
+    "explanation": "The handout notes that R-410A is a high-pressure refrigerant and calls for appropriately rated fittings and careful flare-nut tightening using a torque wrench.",
+    "clues": [
+      {
+        "phrase": "R-410A",
+        "meaning": "The handout identifies R-410A as a high-pressure refrigerant."
+      },
+      {
+        "phrase": "high pressure",
+        "meaning": "This makes correctly rated parts and proper tightening important."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A garden hose is not a pressure-rated refrigerant line.",
+      "C": "Refrigerant must be recovered, not vented.",
+      "D": "Oxygen must never be used for pressure testing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-020",
+    "subjectId": "S22",
+    "topic": "Refrigerants",
+    "type": "situational",
+    "question": "A company is replacing older equipment that uses an ozone-depleting refrigerant. Which international agreement is associated with phasing out ozone-depleting substances?",
+    "options": [
+      "A. Montreal Protocol",
+      "B. Kigali Amendment",
+      "C. Kyoto Protocol only",
+      "D. Paris Agreement"
+    ],
+    "answer": "A",
+    "explanation": "The Montreal Protocol, adopted in 1987, is associated with phasing out ozone-depleting substances.",
+    "clues": [
+      {
+        "phrase": "ozone-depleting refrigerant",
+        "meaning": "The handout connects ozone-depleting substances with the Montreal Protocol."
+      }
+    ],
+    "wrongOptions": {
+      "B": "The Kigali Amendment is associated with phasing down HFCs.",
+      "C": "The handout specifically identifies the Montreal Protocol for ozone-depleting substances.",
+      "D": "The Paris Agreement is not the agreement identified in the handout for phasing out CFCs and HCFCs."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-021",
+    "subjectId": "S22",
+    "topic": "Refrigerants",
+    "type": "situational",
+    "question": "A technician removes refrigerant from an old unit and places it in a recovery cylinder. What should be checked to avoid overfilling the cylinder?",
+    "options": [
+      "A. Its paint color only",
+      "B. Its weight and safe fill limit",
+      "C. The room temperature only",
+      "D. The length of the charging hose"
+    ],
+    "answer": "B",
+    "explanation": "The recovery cylinder must not be filled beyond its safe limit. Weighing it helps prevent overfilling.",
+    "clues": [
+      {
+        "phrase": "recovery cylinder",
+        "meaning": "The cylinder has a safe maximum fill limit."
+      },
+      {
+        "phrase": "avoid overfilling",
+        "meaning": "Weighing the cylinder helps control the amount recovered."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Paint color alone does not indicate how full the cylinder is.",
+      "C": "Room temperature alone does not establish the cylinder's fill quantity.",
+      "D": "Hose length does not determine cylinder fill level."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-022",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician needs to cut soft copper tubing squarely before preparing a flare. Which tool should be selected?",
+    "options": [
+      "A. Tube cutter",
+      "B. Tube bender",
+      "C. Clamp ammeter",
+      "D. Psychrometer"
+    ],
+    "answer": "A",
+    "explanation": "A tube cutter produces a clean, square cut in copper tubing before deburring and flaring.",
+    "clues": [
+      {
+        "phrase": "cut ... copper tubing squarely",
+        "meaning": "The tube cutter is designed for clean, square tubing cuts."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A tube bender changes the direction of tubing without cutting it.",
+      "C": "A clamp ammeter measures electrical current.",
+      "D": "A psychrometer is used to assess air humidity-related properties."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-023",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "After cutting copper tubing, a technician notices a sharp ridge inside the cut end. Which tool removes this burr?",
+    "options": [
+      "A. Reamer or deburring tool",
+      "B. Torque wrench",
+      "C. Manifold gauge",
+      "D. Recovery machine"
+    ],
+    "answer": "A",
+    "explanation": "A reamer or deburring tool removes the internal burr left after cutting, helping prevent debris from entering the system.",
+    "clues": [
+      {
+        "phrase": "sharp ridge inside the cut end",
+        "meaning": "This is a burr that must be removed after cutting."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A torque wrench tightens fittings to a specified torque.",
+      "C": "A manifold gauge set measures system pressure.",
+      "D": "A recovery machine removes refrigerant from the system."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-024",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician must form a 45-degree cone at the end of soft copper tubing so it can seal against a flare nut. Which tool is needed?",
+    "options": [
+      "A. Swaging tool",
+      "B. Flaring tool and block",
+      "C. Tube cutter",
+      "D. Pinch-off pliers"
+    ],
+    "answer": "B",
+    "explanation": "A flaring tool and block shape the end of soft copper tubing into a 45-degree flare for a mechanical flare connection.",
+    "clues": [
+      {
+        "phrase": "45-degree cone",
+        "meaning": "This is the defining shape made by a flaring tool."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A swaging tool enlarges a tube end so another tube can fit inside.",
+      "C": "A tube cutter cuts tubing to length.",
+      "D": "Pinch-off pliers temporarily crimp and seal tubing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-025",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician wants to join two copper tubes of the same nominal size by enlarging one tube end so the other slides inside for brazing. Which tool is appropriate?",
+    "options": [
+      "A. Flaring tool",
+      "B. Swaging tool",
+      "C. Capillary tube cutter",
+      "D. Clamp meter"
+    ],
+    "answer": "B",
+    "explanation": "A swaging tool expands the end of one tube so another tube of the same size can fit inside for brazing.",
+    "clues": [
+      {
+        "phrase": "enlarging one tube end",
+        "meaning": "Swaging expands the tube end rather than forming a flare."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A flaring tool forms a conical flare for a flare-nut connection.",
+      "C": "A capillary tube cutter cuts small capillary tubing.",
+      "D": "A clamp meter measures current."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-026",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A copper line must be bent around a corner, but the technician wants to avoid flattening or kinking it. Which tool should be used?",
+    "options": [
+      "A. Tube bender",
+      "B. Reamer",
+      "C. Piercing valve",
+      "D. Micron gauge"
+    ],
+    "answer": "A",
+    "explanation": "A tube bender forms a smooth bend while helping prevent kinks and flattening.",
+    "clues": [
+      {
+        "phrase": "bent around a corner",
+        "meaning": "Bending tubing without damaging its shape is the tube bender's job."
+      },
+      {
+        "phrase": "avoid flattening or kinking",
+        "meaning": "A proper bender supports the tube during the bend."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A reamer removes burrs after cutting.",
+      "C": "A piercing valve provides access to a sealed process tube.",
+      "D": "A micron gauge measures deep vacuum."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-027",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician needs to temporarily crimp and seal a copper process tube during service. Which tool is designed for this task?",
+    "options": [
+      "A. Pinch-off pliers",
+      "B. Anemometer",
+      "C. Torque wrench",
+      "D. Digital thermometer"
+    ],
+    "answer": "A",
+    "explanation": "Pinch-off pliers temporarily crimp and seal copper tubing during service or before brazing.",
+    "clues": [
+      {
+        "phrase": "temporarily crimp and seal a copper process tube",
+        "meaning": "This describes the function of pinch-off pliers."
+      }
+    ],
+    "wrongOptions": {
+      "B": "An anemometer measures air velocity.",
+      "C": "A torque wrench tightens fittings to a specified torque.",
+      "D": "A thermometer measures temperature."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-028",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A domestic refrigerator has no service port. A technician needs temporary access to the sealed process tube to check pressure. Which tool may be used as described in the handout?",
+    "options": [
+      "A. Piercing valve or pliers",
+      "B. Swaging tool",
+      "C. Psychrometer",
+      "D. Anemometer"
+    ],
+    "answer": "A",
+    "explanation": "A piercing valve or piercing pliers can puncture a sealed process tube to provide access when no service port is available.",
+    "clues": [
+      {
+        "phrase": "no service port",
+        "meaning": "The handout describes a piercing valve for access when a service port is absent."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A swaging tool enlarges tubing for a brazed joint.",
+      "C": "A psychrometer assesses humidity-related air properties.",
+      "D": "An anemometer measures air velocity."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-029",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician needs to read both suction-side and discharge-side pressures while servicing an air conditioner. Which tool is appropriate?",
+    "options": [
+      "A. Manifold gauge set",
+      "B. Digital micron gauge",
+      "C. Clamp ammeter",
+      "D. Tube bender"
+    ],
+    "answer": "A",
+    "explanation": "A manifold gauge set uses low-side and high-side gauges to read system pressures.",
+    "clues": [
+      {
+        "phrase": "suction-side and discharge-side pressures",
+        "meaning": "The manifold gauge set measures low- and high-side pressures."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A micron gauge measures deep vacuum, not operating suction and discharge pressures.",
+      "C": "A clamp ammeter measures current.",
+      "D": "A tube bender shapes copper tubing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-030",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "An electrician wants to measure the running current of a compressor without disconnecting the conductor. Which instrument is most suitable?",
+    "options": [
+      "A. Clamp ammeter",
+      "B. Flaring block",
+      "C. Electronic leak detector",
+      "D. Micron gauge"
+    ],
+    "answer": "A",
+    "explanation": "A clamp ammeter measures AC current by clamping around one live conductor without opening the circuit.",
+    "clues": [
+      {
+        "phrase": "running current",
+        "meaning": "Current is measured in amperes."
+      },
+      {
+        "phrase": "without disconnecting the conductor",
+        "meaning": "The clamp design measures current without breaking the circuit."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A flaring block forms a flare on copper tubing.",
+      "C": "An electronic leak detector searches for refrigerant leaks.",
+      "D": "A micron gauge measures vacuum level."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-031",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician needs to check voltage, resistance, and continuity in a control circuit. Which instrument should be used?",
+    "options": [
+      "A. Digital multimeter",
+      "B. Manifold gauge set",
+      "C. Anemometer",
+      "D. Tube cutter"
+    ],
+    "answer": "A",
+    "explanation": "A digital multimeter measures electrical quantities such as AC/DC voltage, resistance, and continuity.",
+    "clues": [
+      {
+        "phrase": "voltage, resistance, and continuity",
+        "meaning": "These are standard multimeter functions."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A manifold gauge set measures refrigerant pressure.",
+      "C": "An anemometer measures air velocity.",
+      "D": "A tube cutter cuts tubing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-032",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A suspected refrigerant leak is located around a flare joint. Which instrument can detect a small refrigerant leak electronically?",
+    "options": [
+      "A. Electronic leak detector",
+      "B. Clamp ammeter",
+      "C. Torque wrench",
+      "D. Psychrometer"
+    ],
+    "answer": "A",
+    "explanation": "An electronic leak detector senses refrigerant escaping from joints, coils, or valves.",
+    "clues": [
+      {
+        "phrase": "small refrigerant leak",
+        "meaning": "The electronic leak detector is designed to find refrigerant leaks."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A clamp ammeter measures electrical current.",
+      "C": "A torque wrench applies a specified tightening force.",
+      "D": "A psychrometer measures humidity-related air properties."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-033",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "After evacuating a sealed system, a technician wants to verify that a deep vacuum has been achieved. Which instrument reads vacuum in microns?",
+    "options": [
+      "A. Digital micron gauge",
+      "B. Manifold thermometer",
+      "C. Clamp ammeter",
+      "D. Tube reamer"
+    ],
+    "answer": "A",
+    "explanation": "A digital micron gauge measures deep vacuum in microns and helps verify evacuation.",
+    "clues": [
+      {
+        "phrase": "deep vacuum",
+        "meaning": "The micron gauge is used to measure the depth of vacuum."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A thermometer measures temperature, not vacuum level.",
+      "C": "A clamp ammeter measures current.",
+      "D": "A reamer removes burrs from tubing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-034",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician measures supply-air and return-air temperatures to evaluate an air conditioner's performance. Which instrument is suitable?",
+    "options": [
+      "A. Digital, infrared, or thermocouple thermometer",
+      "B. Manifold gauge only",
+      "C. Swaging tool",
+      "D. Recovery cylinder"
+    ],
+    "answer": "A",
+    "explanation": "A digital, infrared, or thermocouple thermometer measures air and pipe temperatures.",
+    "clues": [
+      {
+        "phrase": "supply-air and return-air temperatures",
+        "meaning": "Temperature measurement requires a thermometer."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A manifold gauge measures refrigerant pressure, not air temperature.",
+      "C": "A swaging tool expands tubing.",
+      "D": "A recovery cylinder stores recovered refrigerant."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-035",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician needs to tighten an R-410A flare nut to the manufacturer's specified torque. Which tool is most appropriate?",
+    "options": [
+      "A. Torque wrench",
+      "B. Tube cutter",
+      "C. Psychrometer",
+      "D. Piercing valve"
+    ],
+    "answer": "A",
+    "explanation": "A torque wrench tightens flare nuts to a specified value, which is important for high-pressure systems such as R-410A and R-32.",
+    "clues": [
+      {
+        "phrase": "specified torque",
+        "meaning": "Torque is the controlled tightening force measured by a torque wrench."
+      },
+      {
+        "phrase": "R-410A flare nut",
+        "meaning": "The handout stresses correct tightening for high-pressure refrigerants."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A tube cutter cuts tubing to length.",
+      "C": "A psychrometer assesses humidity-related properties.",
+      "D": "A piercing valve provides temporary access to a sealed tube."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-036",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "Before charging a repaired system, a technician must remove air, non-condensable gases, and moisture from the sealed circuit. Which equipment performs this task?",
+    "options": [
+      "A. Vacuum pump",
+      "B. Recovery cylinder",
+      "C. Clamp ammeter",
+      "D. Tube bender"
+    ],
+    "answer": "A",
+    "explanation": "A vacuum pump evacuates air, non-condensable gases, and moisture from the sealed refrigeration system.",
+    "clues": [
+      {
+        "phrase": "remove air, non-condensable gases, and moisture",
+        "meaning": "This is the purpose of evacuation with a vacuum pump."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A recovery cylinder stores refrigerant removed from a system.",
+      "C": "A clamp ammeter measures current.",
+      "D": "A tube bender shapes tubing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-037",
+    "subjectId": "S22",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A service technician must remove refrigerant from a unit and transfer it into a separate tank without releasing it to the atmosphere. Which equipment is required?",
+    "options": [
+      "A. Recovery machine and recovery cylinder",
+      "B. Vacuum pump only",
+      "C. Flaring tool and block",
+      "D. Anemometer and psychrometer"
+    ],
+    "answer": "A",
+    "explanation": "A recovery machine transfers refrigerant from the system into a recovery cylinder so it is not vented.",
+    "clues": [
+      {
+        "phrase": "remove refrigerant ... transfer it into a separate tank",
+        "meaning": "This is refrigerant recovery."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A vacuum pump evacuates air and moisture; it is not a substitute for a recovery machine.",
+      "C": "A flaring tool forms a flare on copper tubing.",
+      "D": "An anemometer and psychrometer measure air conditions."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-038",
+    "subjectId": "S22",
+    "topic": "Materials",
+    "type": "situational",
+    "question": "A technician is installing refrigerant lines for a residential split-type unit and needs tubing that bends and flares easily. Which material from the handout is appropriate?",
+    "options": [
+      "A. Soft-drawn ACR copper tubing",
+      "B. PVC drain hose",
+      "C. THHN electrical wire",
+      "D. Rubber vibration pad"
+    ],
+    "answer": "A",
+    "explanation": "Soft-drawn, dehydrated ACR copper tubing is used for refrigerant lines because it bends and flares readily.",
+    "clues": [
+      {
+        "phrase": "refrigerant lines",
+        "meaning": "Refrigerant piping uses suitable copper tubing, not drain hose or electrical wire."
+      },
+      {
+        "phrase": "bends and flares easily",
+        "meaning": "Soft-drawn ACR copper is designed for this kind of installation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "PVC drain hose carries condensate water, not refrigerant.",
+      "C": "THHN wire carries electrical current.",
+      "D": "A vibration pad reduces vibration at mounting points."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-039",
+    "subjectId": "S22",
+    "topic": "Materials",
+    "type": "situational",
+    "question": "Water collected from the indoor evaporator drain pan must be directed away from the unit. Which material is intended for this purpose?",
+    "options": [
+      "A. PVC pipe or flexible drain hose",
+      "B. ACR copper refrigerant tubing",
+      "C. Silver brazing rod",
+      "D. Flare nut"
+    ],
+    "answer": "A",
+    "explanation": "PVC pipes and flexible drain hoses carry condensate water away from the indoor unit.",
+    "clues": [
+      {
+        "phrase": "water collected from the indoor evaporator drain pan",
+        "meaning": "This is condensate drainage, not refrigerant flow."
+      }
+    ],
+    "wrongOptions": {
+      "B": "ACR copper tubing carries refrigerant.",
+      "C": "Silver brazing rod is filler material for joining metals.",
+      "D": "A flare nut joins flared refrigerant tubing."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-040",
+    "subjectId": "S22",
+    "topic": "Materials",
+    "type": "situational",
+    "question": "A technician is joining copper tubing to a compatible copper fitting by brazing. Which filler material is identified in the handout?",
+    "options": [
+      "A. Silver brazing rod (BCuP)",
+      "B. PVC cement",
+      "C. Electrical solder tape",
+      "D. Closed-cell foam insulation"
+    ],
+    "answer": "A",
+    "explanation": "Silver brazing rods, identified as BCuP in the handout, are used as filler material for copper-to-copper or copper-to-brass joints.",
+    "clues": [
+      {
+        "phrase": "joining copper tubing ... by brazing",
+        "meaning": "Brazing uses a filler rod to form the joint."
+      }
+    ],
+    "wrongOptions": {
+      "B": "PVC cement joins compatible plastic pipe, not brazed copper joints.",
+      "C": "Electrical tape insulates electrical connections; it is not brazing filler.",
+      "D": "Foam insulation reduces heat gain and condensation around lines."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-041",
+    "subjectId": "S22",
+    "topic": "Materials",
+    "type": "situational",
+    "question": "A suction line sweats and gains unwanted heat from the surroundings. What material should be wrapped around the line to reduce heat gain and condensation?",
+    "options": [
+      "A. Closed-cell elastomeric foam insulation",
+      "B. Bare steel wire",
+      "C. PVC drain pipe",
+      "D. Brass flare nut"
+    ],
+    "answer": "A",
+    "explanation": "Closed-cell elastomeric foam insulation is used around refrigerant lines to reduce heat gain and condensation.",
+    "clues": [
+      {
+        "phrase": "suction line sweats",
+        "meaning": "Sweating indicates condensation on a cold pipe surface."
+      },
+      {
+        "phrase": "reduce heat gain and condensation",
+        "meaning": "Insulation limits heat transfer and surface condensation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Bare steel wire does not insulate the pipe and may damage it.",
+      "C": "PVC drain pipe is for condensate drainage, not pipe insulation.",
+      "D": "A brass flare nut is a mechanical fitting."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-042",
+    "subjectId": "S22",
+    "topic": "Materials",
+    "type": "situational",
+    "question": "An outdoor unit is mounted on a wall. The installer wants to reduce vibration transmitted from the unit to the bracket. Which material is suitable?",
+    "options": [
+      "A. Rubber vibration damper pads",
+      "B. Silver brazing rods",
+      "C. PVC drain hose",
+      "D. Capillary tubing"
+    ],
+    "answer": "A",
+    "explanation": "Rubber vibration damper pads help reduce vibration transmitted between the unit and its mounting support.",
+    "clues": [
+      {
+        "phrase": "reduce vibration transmitted",
+        "meaning": "Vibration-damping pads are made for this purpose."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Silver brazing rods join metal components.",
+      "C": "PVC drain hose carries condensate water.",
+      "D": "Capillary tubing is a refrigerant metering passage."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-043",
+    "subjectId": "S22",
+    "topic": "Electrical parts",
+    "type": "situational",
+    "question": "A compressor hums but fails to start. The technician suspects a defective run capacitor. What does a run capacitor help the motor do?",
+    "options": [
+      "A. Improve running efficiency and support motor operation",
+      "B. Remove moisture from refrigerant",
+      "C. Measure suction pressure",
+      "D. Drain condensate water"
+    ],
+    "answer": "A",
+    "explanation": "The run capacitor supports the motor during operation and helps it run efficiently. A failed capacitor can contribute to a humming, non-starting compressor.",
+    "clues": [
+      {
+        "phrase": "compressor hums but fails to start",
+        "meaning": "The handout identifies a bad capacitor as a possible cause of a compressor that hums without starting."
+      },
+      {
+        "phrase": "run capacitor",
+        "meaning": "The run capacitor supports motor operation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Moisture removal is performed by a filter drier.",
+      "C": "Suction pressure is measured with a manifold gauge set.",
+      "D": "Condensate drains through a drain line."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-044",
+    "subjectId": "S22",
+    "topic": "Electrical parts",
+    "type": "situational",
+    "question": "A compressor draws excessive current and becomes too hot. Which protective component opens the circuit under these conditions?",
+    "options": [
+      "A. Overload protector",
+      "B. Sight glass",
+      "C. Filter drier",
+      "D. Capillary tube"
+    ],
+    "answer": "A",
+    "explanation": "The overload protector opens the circuit when the compressor draws excessive current or overheats.",
+    "clues": [
+      {
+        "phrase": "excessive current",
+        "meaning": "The overload protector responds to overcurrent."
+      },
+      {
+        "phrase": "becomes too hot",
+        "meaning": "It also protects against overheating."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A sight glass provides a visual indication of refrigerant condition.",
+      "C": "A filter drier removes moisture and dirt from refrigerant.",
+      "D": "A capillary tube meters refrigerant flow."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-045",
+    "subjectId": "S22",
+    "topic": "Electrical parts",
+    "type": "situational",
+    "question": "A technician needs to check the resistance of a compressor's common, run, and start terminals. Which instrument is appropriate?",
+    "options": [
+      "A. Digital multimeter",
+      "B. Manifold gauge set",
+      "C. Electronic leak detector",
+      "D. Vacuum pump"
+    ],
+    "answer": "A",
+    "explanation": "A digital multimeter can measure resistance between compressor terminals as part of electrical diagnosis.",
+    "clues": [
+      {
+        "phrase": "check the resistance",
+        "meaning": "Resistance is an electrical measurement made with a multimeter."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A manifold gauge set measures refrigerant pressure.",
+      "C": "An electronic leak detector detects refrigerant leaks.",
+      "D": "A vacuum pump removes air and moisture."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-046",
+    "subjectId": "S22",
+    "topic": "Air-conditioning units",
+    "type": "situational",
+    "question": "A small home has an air conditioner installed through an exterior wall, with the evaporator facing the room and the condenser facing outdoors in one cabinet. What type is it?",
+    "options": [
+      "A. Window-type air conditioner",
+      "B. Ceiling cassette",
+      "C. Central duct type",
+      "D. Portable unit"
+    ],
+    "answer": "A",
+    "explanation": "A window-type unit fits in a window or wall, with the evaporator facing indoors and the condenser outdoors.",
+    "clues": [
+      {
+        "phrase": "through an exterior wall",
+        "meaning": "Window units are installed in a window or wall opening."
+      },
+      {
+        "phrase": "one cabinet",
+        "meaning": "The indoor and outdoor sections are contained in one assembly."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A ceiling cassette is installed flush in a suspended ceiling.",
+      "C": "A central duct system distributes air through ducts and diffusers.",
+      "D": "A portable unit stands on wheels and vents hot air through a hose."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-047",
+    "subjectId": "S22",
+    "topic": "Air-conditioning units",
+    "type": "situational",
+    "question": "A hotel room uses a freestanding air conditioner on wheels with a flexible exhaust hose leading outdoors. Which unit is being used?",
+    "options": [
+      "A. Portable air conditioner",
+      "B. Wall-mounted split",
+      "C. Ceiling-suspended unit",
+      "D. Floor-standing commercial cabinet"
+    ],
+    "answer": "A",
+    "explanation": "A portable air conditioner is freestanding, often on wheels, and vents hot condenser air through a flexible hose.",
+    "clues": [
+      {
+        "phrase": "freestanding ... on wheels",
+        "meaning": "This describes a portable unit."
+      },
+      {
+        "phrase": "flexible exhaust hose leading outdoors",
+        "meaning": "Portable units discharge hot air through a hose."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A wall-mounted split has a separate indoor wall unit and outdoor condensing unit.",
+      "C": "A ceiling-suspended unit hangs beneath a solid ceiling.",
+      "D": "A floor-standing cabinet is a fixed larger unit, not the wheeled portable type described."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-048",
+    "subjectId": "S22",
+    "topic": "Air-conditioning units",
+    "type": "situational",
+    "question": "A restaurant wants an indoor air-conditioning unit mounted flush in a suspended ceiling and capable of distributing air in four directions. Which type is appropriate?",
+    "options": [
+      "A. Ceiling cassette",
+      "B. Window type",
+      "C. Portable type",
+      "D. Wall-mounted split"
+    ],
+    "answer": "A",
+    "explanation": "A ceiling cassette is mounted flush in a suspended ceiling and may discharge air in one, two, or four directions.",
+    "clues": [
+      {
+        "phrase": "flush in a suspended ceiling",
+        "meaning": "This is characteristic of a ceiling cassette."
+      },
+      {
+        "phrase": "four directions",
+        "meaning": "Four-way airflow is a common cassette arrangement."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A window unit is installed in a window or wall opening.",
+      "C": "A portable unit stands on wheels and uses an exhaust hose.",
+      "D": "A wall-mounted split is mounted high on a wall."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-049",
+    "subjectId": "S22",
+    "topic": "Air-conditioning units",
+    "type": "situational",
+    "question": "A building has a concealed air handler above the ceiling, and cooled air is distributed through ducts and diffusers. Which system is described?",
+    "options": [
+      "A. Centralized or duct-type system",
+      "B. Window-type system",
+      "C. Portable system",
+      "D. Mini-bar refrigerator"
+    ],
+    "answer": "A",
+    "explanation": "A centralized or duct-type system uses a concealed air handler and distributes conditioned air through ducts and diffusers.",
+    "clues": [
+      {
+        "phrase": "concealed air handler",
+        "meaning": "The air handler is hidden above the ceiling in a duct-type arrangement."
+      },
+      {
+        "phrase": "through ducts and diffusers",
+        "meaning": "Ducts distribute the conditioned air to different spaces."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A window-type system is a self-contained unit installed in a wall or window.",
+      "C": "A portable system vents hot air through a flexible hose.",
+      "D": "A mini-bar is a small cooling appliance, not a building air distribution system."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  },
+  {
+    "id": "RAC-B1-050",
+    "subjectId": "S22",
+    "topic": "Installation and service",
+    "type": "situational",
+    "question": "During installation, a technician cuts copper tubing and notices burrs inside the opening. What should be done before flaring?",
+    "options": [
+      "A. Ream or deburr the cut end",
+      "B. Immediately tighten the flare nut",
+      "C. Open the service valves",
+      "D. Charge refrigerant into the tubing"
+    ],
+    "answer": "A",
+    "explanation": "After cutting, remove internal burrs with a reamer or deburring tool before flaring. This helps keep debris out of the system and supports a sound joint.",
+    "clues": [
+      {
+        "phrase": "burrs inside the opening",
+        "meaning": "Burrs must be removed after cutting."
+      },
+      {
+        "phrase": "before flaring",
+        "meaning": "Deburring is a preparation step before forming the flare."
+      }
+    ],
+    "wrongOptions": {
+      "B": "The flare has not yet been formed, so tightening a flare nut is premature.",
+      "C": "Service valves are not opened as a substitute for preparing tubing.",
+      "D": "Charging must not be done before proper installation and evacuation."
+    },
+    "difficulty": "Foundation to application",
+    "batch": 1,
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+  }
+]
