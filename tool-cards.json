@@ -1,0 +1,146 @@
+{
+  "RAC-B1-022": {
+    "name": "Copper tube cutter",
+    "function": "Cuts soft copper tubing cleanly and squarely before a flare or other tube preparation.",
+    "uses": "Preparing refrigeration and air-conditioning copper lines to the required length.",
+    "application": "Set the cutter wheel on the marked line, tighten lightly, rotate around the tube, and increase pressure gradually until the tube separates. Avoid overtightening, which can deform the tube.",
+    "identify": "A compact hand tool with a cutting wheel and adjustable roller(s), usually operated by rotating it around the tube.",
+    "safety": "Wear eye protection, keep fingers clear of the cutting wheel, secure the tube, and remove internal/external burrs after cutting."
+  },
+  "RAC-B1-023": {
+    "name": "Tube reamer / deburring tool",
+    "function": "Removes the sharp internal burr left after cutting copper tubing.",
+    "uses": "Deburring tube ends before flaring, swaging, or joining.",
+    "application": "Hold the tube securely and use the reamer gently around the inside edge. Remove loose chips and keep debris out of the refrigeration circuit.",
+    "identify": "A pointed or bladed tool designed to clean the inside edge of a cut tube.",
+    "safety": "Wear eye protection and gloves; do not over-ream or allow copper shavings to enter the tubing."
+  },
+  "RAC-B1-024": {
+    "name": "45-degree flaring tool and block",
+    "function": "Forms a uniform 45-degree flare on soft copper tubing to make a flare-nut connection.",
+    "uses": "Creating flare joints on compatible refrigeration and air-conditioning connections.",
+    "application": "Choose the correct hole in the flaring block, set the tube projection according to the tool instructions, clamp it firmly, and form the flare evenly with the cone.",
+    "identify": "A clamping bar or block with different tube-size holes and a yoke with a conical forming tip.",
+    "safety": "Use the correct tube size and flare specification. Inspect for cracks, uneven lips, and excessive thinning; never force a damaged flare into service."
+  },
+  "RAC-B1-025": {
+    "name": "Swaging tool",
+    "function": "Expands the end of one copper tube so another tube of the same nominal size can fit inside for brazing.",
+    "uses": "Preparing tube-to-tube brazed joints when an expanded socket is required.",
+    "application": "Select the correct swaging head, insert it squarely into the tube end, and expand to the specified fit without splitting or excessively thinning the tube.",
+    "identify": "A hand tool with interchangeable expanding heads or a punch/cone that enlarges the tube end.",
+    "safety": "Wear eye protection and gloves, support the tubing, and inspect the expanded end for splits or distortion before brazing."
+  },
+  "RAC-B1-026": {
+    "name": "Tube bender",
+    "function": "Bends copper tubing while helping maintain its round cross-section.",
+    "uses": "Routing refrigerant lines around corners and obstacles.",
+    "application": "Select a bender matched to the tube diameter and bend radius, position the tube correctly, and bend smoothly without jerking.",
+    "identify": "A lever, spring, or form-type tool with a curved guide sized for the tubing.",
+    "safety": "Do not force a bend tighter than the tool's rating. Reject tubing that is kinked, flattened, or cracked."
+  },
+  "RAC-B1-027": {
+    "name": "Pinch-off pliers",
+    "function": "Temporarily pinch a compatible soft process tube closed during specific service procedures.",
+    "uses": "Temporary isolation or sealing of suitable process tubing when the service procedure permits.",
+    "application": "Use only on the specified tube type and follow the equipment/service procedure. Treat the pinch as temporary; use an approved permanent closure method where required.",
+    "identify": "Special pliers with shaped jaws designed to compress a small soft tube.",
+    "safety": "Recover refrigerant first where required, verify zero pressure before opening or cutting, and never use the tool on charged tubing or as a substitute for an approved permanent seal."
+  },
+  "RAC-B1-028": {
+    "name": "Refrigeration piercing valve (saddle valve)",
+    "function": "Provides temporary access to a compatible sealed process tube for pressure checks or service operations.",
+    "uses": "Temporary service access on systems without a factory-installed service port, only where permitted.",
+    "application": "Confirm compatibility and the service procedure, install at the specified location, and check carefully for leaks. Replace or remove it using an approved procedure when required.",
+    "identify": "A clamp-on valve with a piercing pin that punctures the tube when tightened.",
+    "safety": "Use only when allowed by the manufacturer and applicable practice. It can create a leak point; never install on a pressurized line without an approved procedure."
+  },
+  "RAC-B1-029": {
+    "name": "Manifold gauge set",
+    "function": "Displays system pressures at the low- and high-pressure sides during refrigeration service.",
+    "uses": "Checking operating pressures and connecting approved service hoses for diagnosis, evacuation, or charging procedures.",
+    "application": "Connect hoses to the correct service ports, use gauges and hoses rated for the refrigerant pressure, and follow the equipment procedure.",
+    "identify": "A manifold body with low- and high-side gauges, control valves, and service-hose connections.",
+    "safety": "Wear eye protection and gloves, verify hose/gauge pressure ratings and refrigerant compatibility, and prevent refrigerant release."
+  },
+  "RAC-B1-030": {
+    "name": "Clamp ammeter (clamp meter)",
+    "function": "Measures current flowing through a conductor without disconnecting it.",
+    "uses": "Checking compressor and motor running current during electrical diagnosis.",
+    "application": "Select the correct AC/DC current mode, open the clamp around one conductor only, and read the measurement within the instrument range.",
+    "identify": "A handheld electrical meter with hinged jaws that close around a single wire.",
+    "safety": "Use a properly rated meter, inspect leads and insulation, keep within the meter's category/range ratings, and follow safe electrical isolation practices."
+  },
+  "RAC-B1-031": {
+    "name": "Digital multimeter",
+    "function": "Measures electrical quantities such as voltage, resistance, and continuity.",
+    "uses": "Testing control circuits, wiring, switches, sensors, and compressor terminal resistance.",
+    "application": "Select the correct function and range. For resistance or continuity, isolate power and discharge capacitors before testing; use the correct input sockets.",
+    "identify": "A handheld meter with a digital display, selector dial, and test-lead sockets.",
+    "safety": "Never measure resistance on an energized circuit. Use a correctly rated meter and leads, verify the meter on a known source before and after live-voltage testing, and follow lockout procedures."
+  },
+  "RAC-B1-032": {
+    "name": "Electronic refrigerant leak detector",
+    "function": "Senses refrigerant escaping from a system and indicates a possible leak location.",
+    "uses": "Checking flare joints, service connections, coils, and other suspected leak points.",
+    "application": "Use a detector compatible with the refrigerant, allow it to warm up or calibrate as directed, and move the probe slowly around likely leak locations.",
+    "identify": "A handheld electronic unit with a flexible probe and audible/visual leak indication.",
+    "safety": "Follow the detector's instructions, ventilate the area, avoid using it in an unsafe atmosphere, and confirm suspected leaks using an approved method."
+  },
+  "RAC-B1-033": {
+    "name": "Digital micron gauge",
+    "function": "Measures deep vacuum in microns of mercury to verify evacuation quality.",
+    "uses": "Monitoring evacuation and performing a standing-vacuum/decay check.",
+    "application": "Connect it at the recommended system location, away from the pump where practical, and monitor the reading after isolating the pump according to the procedure.",
+    "identify": "A sensitive digital vacuum instrument displaying microns rather than only inches of mercury or kPa.",
+    "safety": "Protect it from oil, moisture, impact, and pressure beyond its rating. A low reading alone does not replace the required decay test and procedure."
+  },
+  "RAC-B1-034": {
+    "name": "Digital thermocouple thermometer",
+    "function": "Measures temperature using a probe and sensor.",
+    "uses": "Comparing return-air and supply-air temperatures and checking line or component temperatures.",
+    "application": "Choose a suitable probe, ensure good contact or correct air-stream placement, allow the reading to stabilize, and record the measurement.",
+    "identify": "A digital display connected to one or more temperature probes.",
+    "safety": "Use a probe rated for the temperature and environment, avoid contact with energized parts, and keep probes clear of fans and moving components."
+  },
+  "RAC-B1-035": {
+    "name": "Flare torque wrench",
+    "function": "Tightens flare nuts to a specified torque to help achieve a reliable joint without overtightening.",
+    "uses": "Making flare connections, especially where the equipment manufacturer specifies a torque value.",
+    "application": "Set the specified torque, use the correct size and adapter, hold the fitting correctly, and stop at the wrench's indicated torque.",
+    "identify": "A calibrated torque wrench with a scale or preset mechanism, often used with a crowfoot adapter.",
+    "safety": "Use the manufacturer's torque specification and a calibrated tool. Incorrect torque can cause leaks or damage; do not use it as a general-purpose breaker bar."
+  },
+  "RAC-B1-036": {
+    "name": "Refrigeration vacuum pump",
+    "function": "Evacuates air, non-condensable gases, and moisture from a sealed refrigeration circuit.",
+    "uses": "Evacuating a repaired system before charging it with refrigerant.",
+    "application": "Connect with appropriately sized vacuum-rated hoses and fittings, open the required valves, run the pump, and verify the result with a micron gauge and decay test.",
+    "identify": "A motor-driven pump with an oil reservoir and vacuum inlet ports, designed for deep evacuation.",
+    "safety": "Use clean, correct vacuum-pump oil, keep the exhaust ventilated, prevent refrigerant from entering the pump, and follow electrical and pressure safety procedures."
+  },
+  "RAC-B1-037": {
+    "name": "Refrigerant recovery machine and approved recovery cylinder",
+    "function": "Removes refrigerant from equipment and transfers it into a suitable recovery cylinder without intentionally venting it.",
+    "uses": "Recovering refrigerant before opening, repairing, or decommissioning a system.",
+    "application": "Use a machine and cylinder rated and approved for the refrigerant; follow the recovery-machine instructions, weigh the cylinder, and observe its permitted fill limit.",
+    "identify": "A powered recovery unit with refrigerant connections, used together with a labeled, compatible recovery cylinder.",
+    "safety": "Never overfill a cylinder. Check cylinder condition, refrigerant compatibility, allowable fill weight, ventilation, and local handling requirements; keep cylinders away from heat."
+  },
+  "RAC-B1-045": {
+    "name": "Digital multimeter (ohmmeter function)",
+    "function": "Measures resistance across compressor terminals to help assess winding continuity and relative resistance.",
+    "uses": "Checking common, run, and start terminal resistance after the compressor is safely isolated.",
+    "application": "Disconnect power, verify absence of voltage, discharge capacitors safely, identify terminals, and measure resistance between terminal pairs according to the service procedure.",
+    "identify": "A digital multimeter set to the resistance (Ω) function with test leads.",
+    "safety": "Never measure resistance on an energized circuit. Isolate the compressor, discharge capacitors, and do not rely on resistance readings alone to declare a compressor safe or serviceable."
+  },
+  "RAC-B1-050": {
+    "name": "Tube reamer / deburring tool",
+    "function": "Removes burrs from the inside edge of freshly cut copper tubing before flaring.",
+    "uses": "Preparing clean tube ends so the flare can form correctly and chips do not enter the system.",
+    "application": "Secure the tube, gently deburr the inner edge, then remove all loose copper particles before continuing.",
+    "identify": "A pointed or bladed hand tool made to clean the inside rim of cut tubing.",
+    "safety": "Wear eye protection and gloves; avoid excessive material removal and keep copper shavings out of the refrigeration circuit."
+  }
+}
