@@ -72,35 +72,37 @@ function getDraw() {
     const draws = read('letlottery_draws', {});
     const day = today();
 
-    if (draws[day]) return draws[day];
-
-    // Only include subjects with available questions.
+    // Only subjects with actual questions are eligible.
     const availableSubjects = subjects.filter(subject =>
         questions.some(q => q.subjectId === subject.id)
     );
 
     if (!availableSubjects.length) {
-        throw new Error('No available question packs yet.');
+        throw new Error('No subjects have available questions yet.');
     }
 
-    // Avoid yesterday's subject whenever another option exists.
+    // Keep today's saved draw only if it is still available.
+    if (draws[day] && availableSubjects.some(
+        s => s.id === draws[day].subjectId
+    )) {
+        return draws[day];
+    }
+
+    // Remove an invalid saved draw.
+    delete draws[day];
+
     const dates = Object.keys(draws).sort();
     const previousSubject = dates.length
         ? draws[dates[dates.length - 1]].subjectId
         : null;
 
     let pool = availableSubjects.filter(
-        subject => subject.id !== previousSubject
+        s => s.id !== previousSubject
     );
 
-    // Allow a repeat only if there is no other available subject.
-    if (!pool.length) {
-        pool = availableSubjects;
-    }
+    if (!pool.length) pool = availableSubjects;
 
-    const pick = pool[
-        Math.floor(Math.random() * pool.length)
-    ];
+    const pick = pool[Math.floor(Math.random() * pool.length)];
 
     draws[day] = {
         subjectId: pick.id,
