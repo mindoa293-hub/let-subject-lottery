@@ -1,8 +1,9 @@
 {
-  "name": "LET Subject Lottery",
+  "name": "LET Subject Lottery — Sakura Edition",
   "short_name": "LET Lottery",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#fbf9fd",
-  "theme_color": "#8500dc"
+  "theme_color": "#7653b8",
+  "description": "Daily LET subject lottery and review challenge."
 }

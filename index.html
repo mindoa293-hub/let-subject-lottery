@@ -2,17 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#8200d7"><title>LET Subject Lottery</title>
+<meta name="theme-color" content="#6d45b5"><title>LET Subject Lottery</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar"><div class="brand-mark">✦</div><div><div class="brand">LET SUBJECT LOTTERY</div><div class="tagline">Your daily path to the LET</div></div><button class="icon-btn" id="helpBtn" aria-label="Help">?</button></header>
+<header class="topbar"><div class="brand-mark">✿</div><div><div class="brand">LET SUBJECT LOTTERY</div><div class="tagline">Your daily path to the LET · Sakura edition</div></div><span class="topbar-stamp" aria-hidden="true">花</span><button class="icon-btn" id="helpBtn" aria-label="Help">?</button></header>
 <main class="wrap">
 <section id="homeView">
-  <div class="hero"><div class="eyebrow">DAILY REVIEW CHALLENGE</div><h1>One draw.<br><span>200 questions.</span></h1><p>One randomly selected subject from your 25-subject LET coverage every day.</p><div class="hero-meta"><span>✦ 25 subjects</span><span>✦ 200 questions</span><span>✦ Fresh daily practice</span></div></div>
+  <div class="hero"><div class="hero-decoration" aria-hidden="true">✿　❀　✿</div><div class="eyebrow">DAILY REVIEW CHALLENGE · 毎日の挑戦</div><h1>One draw.<br><span>200 questions.</span></h1><p>One randomly selected subject from your 25-subject LET coverage every day.</p><div class="hero-meta"><span>✦ 25 subjects</span><span>✦ 200 questions</span><span>✦ Fresh daily practice</span></div></div>
   <section class="draw-card">
-    <div class="section-kicker">TODAY'S SUBJECT DRAW</div>
-    <div id="drawResult" class="draw-result"><div class="lottery-icon">🎟</div><h2>Ready to draw?</h2><p>Find out which subject is today's challenge.</p></div>
+    <div class="section-kicker">TODAY'S SUBJECT DRAW · おみくじ</div>
+    <div id="drawStage" class="draw-stage">
+      <div class="sakura-ring" aria-hidden="true">✿</div>
+      <div class="fortune-box" id="fortuneBox" aria-hidden="true"><div class="box-roof"></div><div class="box-body"><span>福</span><small>LUCKY DRAW</small></div><div class="box-foot"></div></div>
+      <div class="scroll-wrap" id="scrollWrap" aria-hidden="true"><div class="fortune-scroll"><span>今日の科目</span><b>?</b></div></div>
+      <div class="draw-result" id="drawResult"><div class="lottery-icon">🌸</div><h2>Ready for your fortune?</h2><p>Shake the omikuji box and reveal today's subject.</p></div>
+      <div class="draw-prompt" id="drawPrompt">TAKE A BREATH · MAKE YOUR DRAW</div>
+    </div>
     <button class="primary-btn" id="drawBtn">DRAW TODAY'S SUBJECT <span>→</span></button>
     <p class="small-note" id="drawNote">Subjects may repeat on later days, but never on consecutive days.</p>
   </section>
@@ -31,6 +37,6 @@
 </section>
 </main>
 <footer>LET SUBJECT LOTTERY <span>·</span> Prepare with purpose</footer>
-<div class="modal hidden" id="helpModal"><div class="modal-box"><button class="modal-close" id="closeHelp">×</button><h2>How the lottery works</h2><p>Each calendar day, the app selects one of 25 subjects. The same subject cannot be drawn on two consecutive days, but it may return on a later day.</p><p>The target challenge is 200 questions covering the selected subject's subtopics. After each answer, the app will reveal the correct answer, highlighted clue phrases, arrow-linked meanings, and explanations for every option.</p><p><strong>Current build:</strong> The quiz engine is a demonstration until complete question packs are added.</p></div></div>
+<div class="modal hidden" id="helpModal"><div class="modal-box"><button class="modal-close" id="closeHelp">×</button><h2>How the lottery works</h2><p>Each calendar day, the app selects one of 25 subjects. The same subject cannot be drawn on two consecutive days, but it may return on a later day.</p><p>The Japanese-inspired fortune draw is decorative; the subject is still selected randomly using the same daily no-consecutive-repeat rule. The target challenge is 200 questions covering the selected subject's subtopics. After each answer, the app will reveal the correct answer, highlighted clue phrases, arrow-linked meanings, and explanations for every option.</p><p><strong>Current build:</strong> The quiz engine is a demonstration until complete question packs are added.</p></div></div>
 <script src="app.js"></script>
 </body></html>
