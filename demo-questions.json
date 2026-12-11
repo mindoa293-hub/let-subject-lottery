@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ENG-DEMO-001",
+    "subjectId": "S01",
+    "topic": "Reading Comprehension",
+    "type": "situational",
+    "question": "A learner reads a short passage and can repeat several sentences but cannot explain the author's main point. Which skill should the teacher help the learner strengthen?",
+    "options": [
+      "A. Skimming for page length",
+      "B. Identifying the main idea",
+      "C. Copying unfamiliar words",
+      "D. Reading aloud faster"
+    ],
+    "answer": "B",
+    "explanation": "Identifying the main idea means finding the central message that connects the important details in a passage.",
+    "clues": [
+      {
+        "phrase": "cannot explain the author's main point",
+        "meaning": "The learner has difficulty identifying the central message."
+      },
+      {
+        "phrase": "can repeat several sentences",
+        "meaning": "The learner can recall details, but recall alone does not show understanding of the main idea."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Skimming quickly does not directly address understanding the central message.",
+      "C": "Copying words may build vocabulary but does not identify the passage's main point.",
+      "D": "Reading speed does not guarantee comprehension."
+    },
+    "difficulty": "Foundation",
+    "status": "DEMO — not part of the complete 200-question bank"
+  },
+  {
+    "id": "PROF-DEMO-001",
+    "subjectId": "S19",
+    "topic": "Assessment of Learning",
+    "type": "situational",
+    "question": "Before beginning a new unit, a teacher gives a short test to find out what learners already know and which concepts need review. What is the primary purpose of this assessment?",
+    "options": [
+      "A. To assign the final grade",
+      "B. To diagnose learners' prior knowledge",
+      "C. To rank learners publicly",
+      "D. To certify mastery at the end of instruction"
+    ],
+    "answer": "B",
+    "explanation": "A diagnostic assessment is given before instruction to identify learners' existing knowledge, strengths, and learning needs.",
+    "clues": [
+      {
+        "phrase": "Before beginning a new unit",
+        "meaning": "The assessment happens before the teaching sequence."
+      },
+      {
+        "phrase": "find out what learners already know",
+        "meaning": "The teacher is checking prior knowledge and learning needs."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A final grade is usually based on achievement after instruction.",
+      "C": "Public ranking is not the stated purpose.",
+      "D": "Certification of mastery is usually an end-point decision, not the purpose described here."
+    },
+    "difficulty": "Foundation",
+    "status": "DEMO — not part of the complete 200-question bank"
+  },
+  {
+    "id": "HE-DEMO-001",
+    "subjectId": "S22",
+    "topic": "Food Safety",
+    "type": "situational",
+    "question": "While preparing raw chicken, a food handler uses the same chopping board for ready-to-eat vegetables without washing and sanitizing it. What food-safety risk is most directly present?",
+    "options": [
+      "A. Cross-contamination",
+      "B. Caramelization",
+      "C. Emulsification",
+      "D. Gelatinization"
+    ],
+    "answer": "A",
+    "explanation": "Cross-contamination happens when harmful microorganisms transfer from one food, surface, or tool to another. Raw poultry can contaminate ready-to-eat food.",
+    "clues": [
+      {
+        "phrase": "raw chicken",
+        "meaning": "Raw poultry may carry harmful microorganisms."
+      },
+      {
+        "phrase": "same chopping board",
+        "meaning": "The same surface is being used for two different food-preparation tasks."
+      },
+      {
+        "phrase": "without washing and sanitizing",
+        "meaning": "There is no control step to remove or reduce contamination before preparing ready-to-eat food."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Caramelization is browning caused by heating sugars.",
+      "C": "Emulsification is the mixing of liquids that normally do not stay mixed.",
+      "D": "Gelatinization is the thickening of starch when heated with liquid."
+    },
+    "difficulty": "Foundation",
+    "status": "DEMO — not part of the complete 200-question bank"
+  },
+  {
+    "id": "MATH-DEMO-001",
+    "subjectId": "S03",
+    "topic": "Fractions",
+    "type": "situational",
+    "question": "A class uses 3/4 meter of ribbon for one project. If a learner makes 2 identical projects, how much ribbon is needed?",
+    "options": [
+      "A. 3/8 meter",
+      "B. 1 meter",
+      "C. 1 1/2 meters",
+      "D. 2 3/4 meters"
+    ],
+    "answer": "C",
+    "explanation": "Multiply the amount for one project by the number of projects: 3/4 × 2 = 6/4 = 1 1/2 meters.",
+    "clues": [
+      {
+        "phrase": "3/4 meter ... for one project",
+        "meaning": "This is the amount needed for a single project."
+      },
+      {
+        "phrase": "2 identical projects",
+        "meaning": "The single-project amount must be multiplied by two."
+      }
+    ],
+    "wrongOptions": {
+      "A": "This divides the amount by two instead of multiplying.",
+      "B": "Two times three-fourths is more than one meter.",
+      "D": "This adds 2 and 3/4 rather than finding two groups of 3/4."
+    },
+    "difficulty": "Foundation",
+    "status": "DEMO — not part of the complete 200-question bank"
+  },
+  {
+    "id": "IA-DEMO-001",
+    "subjectId": "S25",
+    "topic": "Workshop Safety",
+    "type": "situational",
+    "question": "A learner is about to use a bench grinder and notices that the tool rest is far from the grinding wheel. What should the learner do first?",
+    "options": [
+      "A. Continue carefully at a slower speed",
+      "B. Adjust the tool rest to the required safe clearance before use",
+      "C. Hold the workpiece with one hand only",
+      "D. Remove the machine guard"
+    ],
+    "answer": "B",
+    "explanation": "The tool rest must be properly adjusted according to the machine manufacturer's safety requirements before operating the grinder. A large gap can allow the workpiece to become trapped.",
+    "clues": [
+      {
+        "phrase": "bench grinder",
+        "meaning": "This is rotating abrasive machinery that requires specific guarding and setup precautions."
+      },
+      {
+        "phrase": "tool rest is far from the grinding wheel",
+        "meaning": "The question identifies an unsafe setup that must be corrected before operation."
+      },
+      {
+        "phrase": "first",
+        "meaning": "The question asks for the immediate safety action before using the machine."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Slowing down does not correct the unsafe clearance.",
+      "C": "Improper handling does not solve the machine setup hazard.",
+      "D": "Removing a guard increases risk and is not an acceptable safety measure."
+    },
+    "difficulty": "Foundation",
+    "status": "DEMO — not part of the complete 200-question bank"
+  }
+]

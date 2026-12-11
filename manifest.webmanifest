@@ -1,0 +1,8 @@
+{
+  "name": "LET Subject Lottery",
+  "short_name": "LET Lottery",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf9fd",
+  "theme_color": "#8500dc"
+}

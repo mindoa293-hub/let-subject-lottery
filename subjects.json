@@ -1,0 +1,127 @@
+[
+  {
+    "id": "S01",
+    "group": "GENED",
+    "name": "English"
+  },
+  {
+    "id": "S02",
+    "group": "GENED",
+    "name": "Filipino"
+  },
+  {
+    "id": "S03",
+    "group": "GENED",
+    "name": "Mathematics"
+  },
+  {
+    "id": "S04",
+    "group": "GENED",
+    "name": "Science"
+  },
+  {
+    "id": "S05",
+    "group": "GENED",
+    "name": "Art Appreciation"
+  },
+  {
+    "id": "S06",
+    "group": "GENED",
+    "name": "Understanding the Self"
+  },
+  {
+    "id": "S07",
+    "group": "GENED",
+    "name": "Ethics"
+  },
+  {
+    "id": "S08",
+    "group": "GENED",
+    "name": "Contemporary World"
+  },
+  {
+    "id": "S09",
+    "group": "GENED",
+    "name": "Readings in Philippine History"
+  },
+  {
+    "id": "S10",
+    "group": "GENED",
+    "name": "Life and Works of Rizal"
+  },
+  {
+    "id": "S11",
+    "group": "PROFED",
+    "name": "The Teacher and the Community; School Culture and Organizational Leadership"
+  },
+  {
+    "id": "S12",
+    "group": "PROFED",
+    "name": "The Professional Teacher"
+  },
+  {
+    "id": "S13",
+    "group": "PROFED",
+    "name": "The Teacher and the School Curriculum"
+  },
+  {
+    "id": "S14",
+    "group": "PROFED",
+    "name": "Building and Enhancing New Literacies Across the Curriculum"
+  },
+  {
+    "id": "S15",
+    "group": "PROFED",
+    "name": "Methods and Strategies of Teaching"
+  },
+  {
+    "id": "S16",
+    "group": "PROFED",
+    "name": "Technology for Teaching and Learning"
+  },
+  {
+    "id": "S17",
+    "group": "PROFED",
+    "name": "Child and Adolescent Learner and Learning Principles"
+  },
+  {
+    "id": "S18",
+    "group": "PROFED",
+    "name": "Facilitating Learner-Centered Teaching"
+  },
+  {
+    "id": "S19",
+    "group": "PROFED",
+    "name": "Assessment of Learning"
+  },
+  {
+    "id": "S20",
+    "group": "PROFED",
+    "name": "Field Study, Teaching Internship and Action Research"
+  },
+  {
+    "id": "S21",
+    "group": "PROFED",
+    "name": "Foundations of Special and Inclusive Education"
+  },
+  {
+    "id": "S22",
+    "group": "MAJORS",
+    "name": "TLE – Home Economics"
+  },
+  {
+    "id": "S23",
+    "group": "MAJORS",
+    "name": "Agriculture and Fishery Arts (AFA)"
+  },
+  {
+    "id": "S24",
+    "group": "MAJORS",
+    "name": "Information and Communications Technology (ICT)"
+  },
+  {
+    "id": "S25",
+    "group": "MAJORS",
+    "name": "Industrial Arts (IA)"
+  }
+]
