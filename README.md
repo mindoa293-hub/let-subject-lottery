@@ -20,3 +20,7 @@ Upload the contents of this folder to the repository root. Keep `index.html`, `s
 
 ## Notes
 The Japanese fortune animation is decorative. It does not affect the random selection algorithm or the daily no-consecutive-repeat rule.
+
+
+## RAC visual study guide
+An original illustrated RAC visual atlas is included at `assets/rac-visual-atlas.png` and displayed on the dashboard. It covers common tools and instruments, equipment and components, materials, and the vapor-compression cycle. The visuals are study aids; follow the handout and equipment manufacturer's specifications for actual service work.
