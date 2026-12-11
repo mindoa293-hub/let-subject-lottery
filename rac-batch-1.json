@@ -293,25 +293,25 @@
     "subjectId": "S25",
     "topic": "Heat and principles",
     "type": "situational",
-    "question": "A school laboratory has a cooling unit rated at 2 tons of refrigeration. Approximately how much cooling capacity does it provide in BTU per hour?",
+    "question": "A school laboratory has a cooling unit rated at 2 tons of refrigeration. Approximately how much cooling capacity does it provide in British thermal units per hour?",
     "options": [
-      "A. 6,000 BTU/h",
-      "B. 12,000 BTU/h",
-      "C. 18,000 BTU/h",
-      "D. 24,000 BTU/h"
+      "A. 6,000 British thermal units per hour",
+      "B. 12,000 British thermal units per hour",
+      "C. 18,000 British thermal units per hour",
+      "D. 24,000 British thermal units per hour"
     ],
     "answer": "D",
-    "explanation": "One ton of refrigeration equals 12,000 BTU/h. Therefore, 2 TR × 12,000 BTU/h = 24,000 BTU/h.",
+    "explanation": "One ton of refrigeration equals 12,000 British thermal units per hour. Therefore, 2 tons of refrigeration × 12,000 British thermal units per hour = 24,000 British thermal units per hour.",
     "clues": [
       {
         "phrase": "2 tons of refrigeration",
-        "meaning": "The rating must be multiplied by the standard 12,000 BTU/h per ton."
+        "meaning": "Multiply the rating by the standard 12,000 British thermal units per hour for each ton of refrigeration."
       }
     ],
     "wrongOptions": {
-      "A": "6,000 BTU/h is half of one ton, not two tons.",
-      "B": "12,000 BTU/h is the capacity of one ton.",
-      "C": "18,000 BTU/h is one and a half tons."
+      "A": "6,000 British thermal units per hour is half of one ton of refrigeration, not two tons.",
+      "B": "12,000 British thermal units per hour is the capacity of one ton of refrigeration.",
+      "C": "18,000 British thermal units per hour is the capacity of one and a half tons of refrigeration."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
@@ -450,7 +450,7 @@
     "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
-    "question": "A system uses a thermostatic expansion valve. What does the TXV regulate?",
+    "question": "A system uses a thermostatic expansion valve. What does this valve regulate?",
     "options": [
       "A. The speed of the condenser fan",
       "B. The refrigerant flow into the evaporator",
@@ -458,11 +458,11 @@
       "D. The amount of water in the drain pan"
     ],
     "answer": "B",
-    "explanation": "A TXV regulates refrigerant mass flow into the evaporator and helps maintain appropriate superheat.",
+    "explanation": "A thermostatic expansion valve regulates the amount of refrigerant flowing into the evaporator and helps maintain the appropriate superheat.",
     "clues": [
       {
         "phrase": "thermostatic expansion valve",
-        "meaning": "A TXV is a refrigerant metering device."
+        "meaning": "This is a refrigerant-metering device."
       },
       {
         "phrase": "regulate",
@@ -909,7 +909,7 @@
       "D. Micron gauge"
     ],
     "answer": "A",
-    "explanation": "A clamp ammeter measures AC current by clamping around one live conductor without opening the circuit.",
+    "explanation": "A clamp ammeter measures alternating current by clamping around one live conductor without opening the circuit.",
     "clues": [
       {
         "phrase": "running current",
@@ -942,7 +942,7 @@
       "D. Tube cutter"
     ],
     "answer": "A",
-    "explanation": "A digital multimeter measures electrical quantities such as AC/DC voltage, resistance, and continuity.",
+    "explanation": "A digital multimeter measures electrical quantities such as alternating-current voltage, direct-current voltage, resistance, and continuity.",
     "clues": [
       {
         "phrase": "voltage, resistance, and continuity",
@@ -1143,13 +1143,13 @@
     "type": "situational",
     "question": "A technician is installing refrigerant lines for a residential split-type unit and needs tubing that bends and flares easily. Which material from the handout is appropriate?",
     "options": [
-      "A. Soft-drawn ACR copper tubing",
-      "B. PVC drain hose",
-      "C. THHN electrical wire",
+      "A. Soft-drawn air-conditioning and refrigeration copper tubing",
+      "B. Polyvinyl chloride drain hose",
+      "C. Thermoplastic high-heat-resistant nylon-coated electrical wire",
       "D. Rubber vibration pad"
     ],
     "answer": "A",
-    "explanation": "Soft-drawn, dehydrated ACR copper tubing is used for refrigerant lines because it bends and flares readily.",
+    "explanation": "Soft-drawn, dehydrated air-conditioning and refrigeration copper tubing is used for refrigerant lines because it bends and flares readily.",
     "clues": [
       {
         "phrase": "refrigerant lines",
@@ -1161,8 +1161,8 @@
       }
     ],
     "wrongOptions": {
-      "B": "PVC drain hose carries condensate water, not refrigerant.",
-      "C": "THHN wire carries electrical current.",
+      "B": "Polyvinyl chloride drain hose carries condensate water, not refrigerant.",
+      "C": "Thermoplastic high-heat-resistant nylon-coated electrical wire carries electrical current.",
       "D": "A vibration pad reduces vibration at mounting points."
     },
     "difficulty": "Foundation to application",
@@ -1176,13 +1176,13 @@
     "type": "situational",
     "question": "Water collected from the indoor evaporator drain pan must be directed away from the unit. Which material is intended for this purpose?",
     "options": [
-      "A. PVC pipe or flexible drain hose",
-      "B. ACR copper refrigerant tubing",
+      "A. Polyvinyl chloride pipe or flexible drain hose",
+      "B. Air-conditioning and refrigeration copper tubing",
       "C. Silver brazing rod",
       "D. Flare nut"
     ],
     "answer": "A",
-    "explanation": "PVC pipes and flexible drain hoses carry condensate water away from the indoor unit.",
+    "explanation": "Polyvinyl chloride pipes and flexible drain hoses carry condensate water away from the indoor unit.",
     "clues": [
       {
         "phrase": "water collected from the indoor evaporator drain pan",
@@ -1190,7 +1190,7 @@
       }
     ],
     "wrongOptions": {
-      "B": "ACR copper tubing carries refrigerant.",
+      "B": "Air-conditioning and refrigeration copper tubing carries refrigerant.",
       "C": "Silver brazing rod is filler material for joining metals.",
       "D": "A flare nut joins flared refrigerant tubing."
     },
@@ -1205,13 +1205,13 @@
     "type": "situational",
     "question": "A technician is joining copper tubing to a compatible copper fitting by brazing. Which filler material is identified in the handout?",
     "options": [
-      "A. Silver brazing rod (BCuP)",
-      "B. PVC cement",
+      "A. Silver-copper-phosphorus brazing rod",
+      "B. Polyvinyl chloride cement",
       "C. Electrical solder tape",
       "D. Closed-cell foam insulation"
     ],
     "answer": "A",
-    "explanation": "Silver brazing rods, identified as BCuP in the handout, are used as filler material for copper-to-copper or copper-to-brass joints.",
+    "explanation": "Silver-copper-phosphorus brazing rods are used as filler material for copper-to-copper or copper-to-brass joints.",
     "clues": [
       {
         "phrase": "joining copper tubing ... by brazing",
@@ -1219,7 +1219,7 @@
       }
     ],
     "wrongOptions": {
-      "B": "PVC cement joins compatible plastic pipe, not brazed copper joints.",
+      "B": "Polyvinyl chloride cement joins compatible plastic pipe, not brazed copper joints.",
       "C": "Electrical tape insulates electrical connections; it is not brazing filler.",
       "D": "Foam insulation reduces heat gain and condensation around lines."
     },
@@ -1236,7 +1236,7 @@
     "options": [
       "A. Closed-cell elastomeric foam insulation",
       "B. Bare steel wire",
-      "C. PVC drain pipe",
+      "C. Polyvinyl chloride drain pipe",
       "D. Brass flare nut"
     ],
     "answer": "A",
@@ -1253,7 +1253,7 @@
     ],
     "wrongOptions": {
       "B": "Bare steel wire does not insulate the pipe and may damage it.",
-      "C": "PVC drain pipe is for condensate drainage, not pipe insulation.",
+      "C": "Polyvinyl chloride drain pipe is for condensate drainage, not pipe insulation.",
       "D": "A brass flare nut is a mechanical fitting."
     },
     "difficulty": "Foundation to application",
