@@ -16,3 +16,18 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-
 
 /* RAC visual study guide */
 .rac-visual-intro{color:var(--muted);font-size:14px;line-height:1.65;margin:0 0 14px}.rac-image-link{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fbf8ff}.rac-visual-image{display:block;width:100%;height:auto}.rac-visual-caption{font-size:12px;color:var(--muted);margin:10px 2px 0;text-align:center}
+
+
+/* TLE / RAC answer-reveal learning cards */
+.tool-learning-card{margin:18px 0;padding:17px;border:1px solid #dfd0ef;border-radius:16px;background:linear-gradient(145deg,#fcf9ff,#f7f1fc);box-shadow:0 5px 16px #60458f0d}
+.tool-card-kicker{font-size:10px;font-weight:900;letter-spacing:1.2px;color:var(--purple);margin-bottom:7px}
+.tool-learning-card h3{font-size:19px;color:var(--deep);margin:0 0 12px}
+.tool-card-figure{display:block;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff}
+.tool-card-figure img{display:block;width:100%;height:auto;max-height:310px;object-fit:contain}
+.tool-card-caption{font-size:10px!important;color:var(--muted);text-align:center;margin:7px 0 13px!important}
+.tool-detail{padding:10px 0;border-top:1px solid #e9e1f1}
+.tool-detail strong,.tool-safety strong{font-size:12px;color:var(--deep)}
+.tool-detail p,.tool-safety p{font-size:12px;line-height:1.55;margin:4px 0 0}
+.tool-safety{margin-top:10px;padding:12px;border-radius:11px;background:#fff7e9;border:1px solid #f0dfbd}
+.tool-safety strong{color:#805b20}
+@media(max-width:560px){.tool-learning-card{padding:13px}.tool-learning-card h3{font-size:17px}}
