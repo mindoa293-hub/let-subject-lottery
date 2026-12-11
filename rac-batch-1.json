@@ -1,7 +1,7 @@
 [
   {
     "id": "RAC-B1-001",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Safety",
     "type": "situational",
     "question": "Before opening a split-type air conditioner for electrical troubleshooting, a technician switches off the breaker. What should be done next before touching internal electrical parts?",
@@ -34,7 +34,7 @@
   },
   {
     "id": "RAC-B1-002",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Safety",
     "type": "situational",
     "question": "A technician is preparing to pressure-test a repaired refrigerant line. Which gas should be used according to the handout?",
@@ -67,7 +67,7 @@
   },
   {
     "id": "RAC-B1-003",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Safety",
     "type": "situational",
     "question": "A worker is brazing a copper joint near stored cardboard boxes. What is the safest immediate action?",
@@ -100,7 +100,7 @@
   },
   {
     "id": "RAC-B1-004",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Safety",
     "type": "situational",
     "question": "A technician accidentally gets liquid refrigerant on an unprotected hand. Which hazard is the main concern?",
@@ -129,7 +129,7 @@
   },
   {
     "id": "RAC-B1-005",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Safety",
     "type": "situational",
     "question": "A sealed refrigeration system is about to be opened for repair. What should the technician do with the refrigerant first?",
@@ -162,7 +162,7 @@
   },
   {
     "id": "RAC-B1-006",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Heat and principles",
     "type": "situational",
     "question": "A technician touches a copper pipe and feels heat moving through the solid metal toward the hand. Which heat-transfer process is occurring?",
@@ -191,7 +191,7 @@
   },
   {
     "id": "RAC-B1-007",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Heat and principles",
     "type": "situational",
     "question": "A refrigerator removes heat from food and rejects that heat to the warmer kitchen. Which principle explains why work is needed to move heat in this direction?",
@@ -224,7 +224,7 @@
   },
   {
     "id": "RAC-B1-008",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Heat and principles",
     "type": "situational",
     "question": "A product warms from 4°C to 10°C without changing its state. What kind of heat is mainly responsible for the temperature change?",
@@ -257,7 +257,7 @@
   },
   {
     "id": "RAC-B1-009",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Heat and principles",
     "type": "situational",
     "question": "During boiling, refrigerant absorbs energy while its temperature remains nearly constant at a given pressure. What is this energy called?",
@@ -290,7 +290,7 @@
   },
   {
     "id": "RAC-B1-010",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Heat and principles",
     "type": "situational",
     "question": "A school laboratory has a cooling unit rated at 2 tons of refrigeration. Approximately how much cooling capacity does it provide in BTU per hour?",
@@ -319,7 +319,7 @@
   },
   {
     "id": "RAC-B1-011",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
     "question": "A technician observes that refrigerant enters an indoor coil as a low-pressure liquid-vapor mixture and leaves as low-pressure vapor after absorbing heat from the room. Which component is being described?",
@@ -352,7 +352,7 @@
   },
   {
     "id": "RAC-B1-012",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
     "question": "Hot, high-pressure refrigerant vapor leaves the compressor and enters an outdoor coil, where it rejects heat and becomes liquid. Which component is this?",
@@ -385,7 +385,7 @@
   },
   {
     "id": "RAC-B1-013",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
     "question": "A compressor receives low-pressure superheated vapor and discharges high-pressure, high-temperature vapor. What is its main role?",
@@ -414,7 +414,7 @@
   },
   {
     "id": "RAC-B1-014",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
     "question": "A technician identifies a small fixed-bore tube that creates a pressure drop before refrigerant enters the evaporator. Which device is it?",
@@ -447,7 +447,7 @@
   },
   {
     "id": "RAC-B1-015",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
     "question": "A system uses a thermostatic expansion valve. What does the TXV regulate?",
@@ -480,7 +480,7 @@
   },
   {
     "id": "RAC-B1-016",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
     "question": "A service technician finds moisture and fine particles circulating in the refrigerant line. Which accessory is designed to remove moisture and dirt?",
@@ -509,7 +509,7 @@
   },
   {
     "id": "RAC-B1-017",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Cycle and components",
     "type": "situational",
     "question": "A technician installs an accumulator in a system to reduce the risk of liquid refrigerant entering the compressor. Where is this protection most relevant?",
@@ -538,7 +538,7 @@
   },
   {
     "id": "RAC-B1-018",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Refrigerants",
     "type": "situational",
     "question": "A refrigerator uses R-600a. What special hazard should the technician consider when servicing this refrigerant?",
@@ -567,7 +567,7 @@
   },
   {
     "id": "RAC-B1-019",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Refrigerants",
     "type": "situational",
     "question": "A technician is servicing a system charged with R-410A. Which practice is specifically important because this refrigerant operates at relatively high pressure?",
@@ -600,7 +600,7 @@
   },
   {
     "id": "RAC-B1-020",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Refrigerants",
     "type": "situational",
     "question": "A company is replacing older equipment that uses an ozone-depleting refrigerant. Which international agreement is associated with phasing out ozone-depleting substances?",
@@ -629,7 +629,7 @@
   },
   {
     "id": "RAC-B1-021",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Refrigerants",
     "type": "situational",
     "question": "A technician removes refrigerant from an old unit and places it in a recovery cylinder. What should be checked to avoid overfilling the cylinder?",
@@ -662,7 +662,7 @@
   },
   {
     "id": "RAC-B1-022",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician needs to cut soft copper tubing squarely before preparing a flare. Which tool should be selected?",
@@ -691,7 +691,7 @@
   },
   {
     "id": "RAC-B1-023",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "After cutting copper tubing, a technician notices a sharp ridge inside the cut end. Which tool removes this burr?",
@@ -720,7 +720,7 @@
   },
   {
     "id": "RAC-B1-024",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician must form a 45-degree cone at the end of soft copper tubing so it can seal against a flare nut. Which tool is needed?",
@@ -749,7 +749,7 @@
   },
   {
     "id": "RAC-B1-025",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician wants to join two copper tubes of the same nominal size by enlarging one tube end so the other slides inside for brazing. Which tool is appropriate?",
@@ -778,7 +778,7 @@
   },
   {
     "id": "RAC-B1-026",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A copper line must be bent around a corner, but the technician wants to avoid flattening or kinking it. Which tool should be used?",
@@ -811,7 +811,7 @@
   },
   {
     "id": "RAC-B1-027",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician needs to temporarily crimp and seal a copper process tube during service. Which tool is designed for this task?",
@@ -840,7 +840,7 @@
   },
   {
     "id": "RAC-B1-028",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A domestic refrigerator has no service port. A technician needs temporary access to the sealed process tube to check pressure. Which tool may be used as described in the handout?",
@@ -869,7 +869,7 @@
   },
   {
     "id": "RAC-B1-029",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician needs to read both suction-side and discharge-side pressures while servicing an air conditioner. Which tool is appropriate?",
@@ -898,7 +898,7 @@
   },
   {
     "id": "RAC-B1-030",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "An electrician wants to measure the running current of a compressor without disconnecting the conductor. Which instrument is most suitable?",
@@ -931,7 +931,7 @@
   },
   {
     "id": "RAC-B1-031",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician needs to check voltage, resistance, and continuity in a control circuit. Which instrument should be used?",
@@ -960,7 +960,7 @@
   },
   {
     "id": "RAC-B1-032",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A suspected refrigerant leak is located around a flare joint. Which instrument can detect a small refrigerant leak electronically?",
@@ -989,7 +989,7 @@
   },
   {
     "id": "RAC-B1-033",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "After evacuating a sealed system, a technician wants to verify that a deep vacuum has been achieved. Which instrument reads vacuum in microns?",
@@ -1018,7 +1018,7 @@
   },
   {
     "id": "RAC-B1-034",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician measures supply-air and return-air temperatures to evaluate an air conditioner's performance. Which instrument is suitable?",
@@ -1047,7 +1047,7 @@
   },
   {
     "id": "RAC-B1-035",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A technician needs to tighten an R-410A flare nut to the manufacturer's specified torque. Which tool is most appropriate?",
@@ -1080,7 +1080,7 @@
   },
   {
     "id": "RAC-B1-036",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "Before charging a repaired system, a technician must remove air, non-condensable gases, and moisture from the sealed circuit. Which equipment performs this task?",
@@ -1109,7 +1109,7 @@
   },
   {
     "id": "RAC-B1-037",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
     "question": "A service technician must remove refrigerant from a unit and transfer it into a separate tank without releasing it to the atmosphere. Which equipment is required?",
@@ -1138,7 +1138,7 @@
   },
   {
     "id": "RAC-B1-038",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Materials",
     "type": "situational",
     "question": "A technician is installing refrigerant lines for a residential split-type unit and needs tubing that bends and flares easily. Which material from the handout is appropriate?",
@@ -1171,7 +1171,7 @@
   },
   {
     "id": "RAC-B1-039",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Materials",
     "type": "situational",
     "question": "Water collected from the indoor evaporator drain pan must be directed away from the unit. Which material is intended for this purpose?",
@@ -1200,7 +1200,7 @@
   },
   {
     "id": "RAC-B1-040",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Materials",
     "type": "situational",
     "question": "A technician is joining copper tubing to a compatible copper fitting by brazing. Which filler material is identified in the handout?",
@@ -1229,7 +1229,7 @@
   },
   {
     "id": "RAC-B1-041",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Materials",
     "type": "situational",
     "question": "A suction line sweats and gains unwanted heat from the surroundings. What material should be wrapped around the line to reduce heat gain and condensation?",
@@ -1262,7 +1262,7 @@
   },
   {
     "id": "RAC-B1-042",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Materials",
     "type": "situational",
     "question": "An outdoor unit is mounted on a wall. The installer wants to reduce vibration transmitted from the unit to the bracket. Which material is suitable?",
@@ -1291,7 +1291,7 @@
   },
   {
     "id": "RAC-B1-043",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Electrical parts",
     "type": "situational",
     "question": "A compressor hums but fails to start. The technician suspects a defective run capacitor. What does a run capacitor help the motor do?",
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "RAC-B1-044",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Electrical parts",
     "type": "situational",
     "question": "A compressor draws excessive current and becomes too hot. Which protective component opens the circuit under these conditions?",
@@ -1357,7 +1357,7 @@
   },
   {
     "id": "RAC-B1-045",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Electrical parts",
     "type": "situational",
     "question": "A technician needs to check the resistance of a compressor's common, run, and start terminals. Which instrument is appropriate?",
@@ -1386,7 +1386,7 @@
   },
   {
     "id": "RAC-B1-046",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Air-conditioning units",
     "type": "situational",
     "question": "A small home has an air conditioner installed through an exterior wall, with the evaporator facing the room and the condenser facing outdoors in one cabinet. What type is it?",
@@ -1419,7 +1419,7 @@
   },
   {
     "id": "RAC-B1-047",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Air-conditioning units",
     "type": "situational",
     "question": "A hotel room uses a freestanding air conditioner on wheels with a flexible exhaust hose leading outdoors. Which unit is being used?",
@@ -1452,7 +1452,7 @@
   },
   {
     "id": "RAC-B1-048",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Air-conditioning units",
     "type": "situational",
     "question": "A restaurant wants an indoor air-conditioning unit mounted flush in a suspended ceiling and capable of distributing air in four directions. Which type is appropriate?",
@@ -1485,7 +1485,7 @@
   },
   {
     "id": "RAC-B1-049",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Air-conditioning units",
     "type": "situational",
     "question": "A building has a concealed air handler above the ceiling, and cooled air is distributed through ducts and diffusers. Which system is described?",
@@ -1518,7 +1518,7 @@
   },
   {
     "id": "RAC-B1-050",
-    "subjectId": "S22",
+    "subjectId": "S25",
     "topic": "Installation and service",
     "type": "situational",
     "question": "During installation, a technician cuts copper tubing and notices burrs inside the opening. What should be done before flaring?",

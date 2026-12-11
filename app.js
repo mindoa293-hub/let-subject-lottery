@@ -30,7 +30,7 @@ function showDraw(id,animate=true){
  $('drawResult').innerHTML=`<div class="lottery-icon">🌸 ✨</div><div class="draw-group">${groupName(currentSubject.group)}</div><div class="draw-name">${currentSubject.name}</div><p>Today's selected subject · おめでとう!</p>`;
  $('scrollWrap').querySelector('.fortune-scroll b').textContent='大吉';
  const hasPack=questions.some(q=>q.subjectId===id);
- $('drawBtn').textContent=hasPack?(id==='S22'?'START RAC BATCH 1 →':'START AVAILABLE QUESTIONS →'):'QUESTION PACK COMING SOON';
+ $('drawBtn').textContent=hasPack?(id==='S25'?'START RAC BATCH 1 →':'START AVAILABLE QUESTIONS →'):'QUESTION PACK COMING SOON';
  $('drawBtn').onclick=startQuiz;$('drawBtn').disabled=!hasPack;
  $('drawNote').textContent='The draw is locked for today. This subject may return on a future day.';
  $('drawPrompt').textContent='TODAY’S FORTUNE HAS BEEN REVEALED';$('drawStage').classList.remove('is-drawing');
@@ -52,7 +52,7 @@ $('drawBtn').addEventListener('click',drawWithAnimation);
 function startQuiz(){
  const available=questions.filter(q=>q.subjectId===currentSubject.id);if(!available.length){alert('The question pack for this subject has not been added yet.');return}
  session=available.slice();index=0;answered=false;$('homeView').classList.add('hidden');$('quizView').classList.remove('hidden');
- $('quizGroup').textContent=groupName(currentSubject.group);$('quizSubject').textContent=currentSubject.name;$('batchLabel').textContent=currentSubject.id==='S22'?'BATCH 1 / 4 · 50 QUESTIONS':'AVAILABLE QUESTIONS';renderQuestion();
+ $('quizGroup').textContent=groupName(currentSubject.group);$('quizSubject').textContent=currentSubject.name;$('batchLabel').textContent=currentSubject.id==='S25'?'BATCH 1 / 4 · 50 QUESTIONS':'AVAILABLE QUESTIONS';renderQuestion();
 }
 function renderQuestion(){
  const q=session[index];answered=false;$('feedback').classList.add('hidden');$('nextBtn').classList.add('hidden');
