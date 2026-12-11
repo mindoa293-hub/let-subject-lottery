@@ -6,8 +6,44 @@ let session = [];
 let index = 0;
 let answered = false;
 let drawing = false;
+let toolCards = {};
 
 const $ = id => document.getElementById(id);
+
+function escapeHtml(value) {
+    return String(value ?? '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+    })[char]);
+}
+
+function buildToolCard(card) {
+    if (!card) return '';
+
+    const details = [
+        ['Function', card.function],
+        ['Common uses', card.uses],
+        ['Proper application', card.application],
+        ['How to identify it', card.identify]
+    ].map(([label, value]) =>
+        '<div class="tool-detail"><strong>' + escapeHtml(label) +
+        '</strong><p>' + escapeHtml(value) + '</p></div>'
+    ).join('');
+
+    return '<section class="tool-learning-card" aria-label="Tool learning card">' +
+        '<div class="tool-card-kicker">🌸 TLE / RAC VISUAL LEARNING CARD</div>' +
+        '<h3>' + escapeHtml(card.name) + '</h3>' +
+        '<a class="tool-card-figure" href="./rac-visual-atlas.png" target="_blank" rel="noopener">' +
+        '<img src="./rac-visual-atlas.png" alt="RAC visual atlas reference for ' + escapeHtml(card.name) + '" loading="lazy">' +
+        '</a>' +
+        '<p class="tool-card-caption">Open the RAC visual atlas to inspect the illustrated tool references.</p>' +
+        details +
+        '<div class="tool-safety"><strong>⚠ Safety reminders</strong><p>' +
+        escapeHtml(card.safety) + '</p></div></section>';
+}
 
 const today = () => new Date().toLocaleDateString('en-CA');
 
@@ -34,14 +70,16 @@ async function loadJson(name) {
 }
 
 async function init() {
-    const [s, q, rac] = await Promise.all([
+    const [s, q, rac, cards] = await Promise.all([
         loadJson('subjects.json'),
         loadJson('demo-questions.json'),
-        loadJson('rac-batch-1.json').catch(() => [])
+        loadJson('rac-batch-1.json').catch(() => []),
+        loadJson('tool-cards.json').catch(() => ({}))
     ]);
 
     subjects = s;
     questions = [...q, ...rac];
+    toolCards = cards;
 
     renderSubjects();
     renderStats();
@@ -393,6 +431,8 @@ function submitAnswer(letter) {
         </h3>
 
         <p><strong>Why this answer?</strong> ${q.explanation}</p>
+
+        ${toolCards[q.id] ? buildToolCard(toolCards[q.id]) : ''}
 
         <h3>Question Clue Breakdown</h3>
         <p>These exact phrases in the question point toward the concept:</p>
