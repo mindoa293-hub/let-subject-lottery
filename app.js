@@ -70,15 +70,17 @@ async function loadJson(name) {
 }
 
 async function init() {
-    const [s, q, rac, cards] = await Promise.all([
+    const [s, q, rac, cards, gened] = await Promise.all([
         loadJson('subjects.json'),
         loadJson('demo-questions.json'),
         loadJson('rac-batch-1.json').catch(() => []),
-        loadJson('tool-cards.json').catch(() => ({}))
+        loadJson('tool-cards.json').catch(() => ({})),
+        loadJson('gened-reviewer.json').catch(() => [])
     ]);
 
     subjects = s;
-    questions = [...q, ...rac];
+    // Held questions stay in the file but are not asked until reviewed.
+    questions = [...q, ...rac, ...gened.filter(x => !x.held)];
     toolCards = cards;
 
     renderSubjects();
@@ -407,7 +409,7 @@ function openQuiz(a) {
 }
 
 // Letter shown on screen for an original answer letter.
-const shown = (q, letter) => 'ABCD'[attempt.order[q.id].indexOf(letter)];
+const shown = (q, letter) => 'ABCDE'[attempt.order[q.id].indexOf(letter)];
 
 function renderQuestion() {
     const q = session[index];
@@ -476,18 +478,13 @@ function submitAnswer(letter) {
             ${correct ? '✓ Correct!' : '✕ Not quite — the correct answer is ' + shown(q, q.answer)}
         </h3>
 
-        <p><strong>Why this answer?</strong> ${q.explanation}</p>
+        <p>${q.explanation ? '<strong>Why this answer?</strong> ' + q.explanation : 'This answer comes from the reviewer answer key. It is not verified yet and has no explanation yet.'}</p>
+        ${q.source ? '<p><small>Source: ' + escapeHtml(q.source) + '</small></p>' : ''}
 
         ${toolCards[q.id] ? buildToolCard(toolCards[q.id]) : ''}
 
-        <h3>Question Clue Breakdown</h3>
-        <p>These exact phrases in the question point toward the concept:</p>
-
-        ${clues}
-
-        <h3>Why the other options are incorrect</h3>
-
-        ${wrong}
+        ${clues ? '<h3>Question Clue Breakdown</h3><p>These exact phrases in the question point toward the concept:</p>' + clues : ''}
+        ${wrong ? '<h3>Why the other options are incorrect</h3>' + wrong : ''}
     `;
 
     $('feedback').classList.remove('hidden');
