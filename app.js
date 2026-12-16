@@ -70,17 +70,19 @@ async function loadJson(name) {
 }
 
 async function init() {
-    const [s, q, rac, cards, gened] = await Promise.all([
+    const [s, q, rac, cards, gened, profed, he] = await Promise.all([
         loadJson('subjects.json'),
         loadJson('demo-questions.json'),
         loadJson('rac-batch-1.json').catch(() => []),
         loadJson('tool-cards.json').catch(() => ({})),
-        loadJson('gened-reviewer.json').catch(() => [])
+        loadJson('gened-reviewer.json').catch(() => []),
+        loadJson('profed-reviewer.json').catch(() => []),
+        loadJson('home-ec.json').catch(() => [])
     ]);
 
     subjects = s;
     // Held questions stay in the file but are not asked until reviewed.
-    questions = [...q, ...rac, ...gened.filter(x => !x.held)];
+    questions = [...q, ...rac, ...he, ...[...gened, ...profed].filter(x => !x.held)];
     toolCards = cards;
 
     renderSubjects();

@@ -1,0 +1,394 @@
+[
+ {
+  "id": "HE-001",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "A learner leaves cooked adobo on the table and asks which temperature range lets bacteria multiply rapidly. What should the teacher answer?",
+  "options": [
+   "A. 0°C to 4°C (32°F to 40°F)",
+   "B. 4°C to 60°C (40°F to 140°F)",
+   "C. 60°C to 74°C (140°F to 165°F)",
+   "D. 74°C to 100°C (165°F to 212°F)"
+  ],
+  "answer": "B",
+  "explanation": "This range is called the temperature danger zone. Keep cold food below it and hot food above it.",
+  "clues": [
+   {
+    "phrase": "bacteria multiply rapidly",
+    "meaning": "This describes the danger zone."
+   }
+  ],
+  "wrongOptions": {
+   "A": "This is refrigerator cold, which slows bacteria.",
+   "C": "This is above the danger zone.",
+   "D": "These are cooking temperatures."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-002",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "A canteen helper finds cooked pancit left out at ordinary room temperature since three hours ago. What is the safest action?",
+  "options": [
+   "A. Refrigerate it for tomorrow",
+   "B. Serve it cold right away",
+   "C. Discard it",
+   "D. Add vinegar and serve it"
+  ],
+  "answer": "C",
+  "explanation": "Perishable food should not stay at room temperature for more than two hours.",
+  "clues": [
+   {
+    "phrase": "since three hours ago",
+    "meaning": "The two-hour limit has passed."
+   }
+  ],
+  "wrongOptions": {
+   "A": "Chilling does not undo unsafe holding.",
+   "B": "Serving it keeps the risk.",
+   "D": "Vinegar does not make it safe."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-003",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "Food for an outdoor fiesta is served where the air is above 32°C (90°F). What is the longest it should stay out?",
+  "options": [
+   "A. 2 hours",
+   "B. 4 hours",
+   "C. 6 hours",
+   "D. 1 hour"
+  ],
+  "answer": "D",
+  "explanation": "The usual two-hour limit becomes one hour above 90°F.",
+  "clues": [
+   {
+    "phrase": "above 32°C",
+    "meaning": "Hot weather shortens the limit."
+   }
+  ],
+  "wrongOptions": {
+   "A": "This is the limit for cooler conditions.",
+   "B": "This is far beyond the limit.",
+   "C": "This is far beyond the limit."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-004",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "A student must thaw frozen chicken for a cooking class tomorrow. Which method should she use?",
+  "options": [
+   "A. Thaw it in the refrigerator overnight",
+   "B. Leave it on the counter overnight",
+   "C. Soak it in hot water",
+   "D. Place it under the sun"
+  ],
+  "answer": "A",
+  "explanation": "The refrigerator keeps the chicken cold while it thaws. Cold water and microwave thawing are other safe methods.",
+  "clues": [
+   {
+    "phrase": "for a cooking class tomorrow",
+    "meaning": "There is time for slow, cold thawing."
+   }
+  ],
+  "wrongOptions": {
+   "B": "Room temperature lets bacteria grow.",
+   "C": "Hot water warms the surface into the danger zone.",
+   "D": "Sun heat encourages bacteria."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-005",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "A learner cooks chicken tinola. What minimum internal temperature shows the chicken is safe?",
+  "options": [
+   "A. 63°C (145°F)",
+   "B. 74°C (165°F)",
+   "C. 71°C (160°F)",
+   "D. 60°C (140°F)"
+  ],
+  "answer": "B",
+  "explanation": "All poultry should reach at least 165°F, measured with a food thermometer.",
+  "clues": [
+   {
+    "phrase": "chicken",
+    "meaning": "Poultry has the 165°F minimum."
+   }
+  ],
+  "wrongOptions": {
+   "A": "This is for whole cuts of beef, pork and lamb.",
+   "C": "This is for ground meats.",
+   "D": "This is only the top of the danger zone."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-006",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "A class makes beef burger patties from ground meat. What is the safe minimum internal temperature?",
+  "options": [
+   "A. 63°C (145°F)",
+   "B. 55°C (131°F)",
+   "C. 71°C (160°F)",
+   "D. 49°C (120°F)"
+  ],
+  "answer": "C",
+  "explanation": "Ground beef and pork should reach 160°F because grinding spreads surface bacteria through the meat.",
+  "clues": [
+   {
+    "phrase": "ground meat",
+    "meaning": "Ground meat needs 160°F."
+   }
+  ],
+  "wrongOptions": {
+   "A": "This suits whole cuts with a rest, not ground meat.",
+   "B": "This is inside the danger zone.",
+   "D": "This is inside the danger zone."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-007",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "Yesterday’s leftover menudo will be served again. To what internal temperature should it be reheated?",
+  "options": [
+   "A. 50°C (122°F)",
+   "B. 60°C (140°F)",
+   "C. 40°C (104°F)",
+   "D. 74°C (165°F)"
+  ],
+  "answer": "D",
+  "explanation": "Leftovers should be reheated to 165°F.",
+  "clues": [
+   {
+    "phrase": "leftover",
+    "meaning": "This points to the reheating rule."
+   }
+  ],
+  "wrongOptions": {
+   "A": "Too low to reheat safely.",
+   "B": "This only reaches the edge of the danger zone.",
+   "C": "This is lukewarm."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-008",
+  "subjectId": "S22",
+  "topic": "Food safety",
+  "type": "situational",
+  "question": "A large pot of soup must be cooled and stored quickly. What is the best practice?",
+  "options": [
+   "A. Divide it into shallow containers and refrigerate",
+   "B. Leave the covered pot out overnight",
+   "C. Place the deep pot on the counter until noon",
+   "D. Keep it warm on the lowest heat without checking"
+  ],
+  "answer": "A",
+  "explanation": "Shallow containers let heat escape faster.",
+  "clues": [
+   {
+    "phrase": "cooled and stored quickly",
+    "meaning": "Faster cooling means shallower portions."
+   }
+  ],
+  "wrongOptions": {
+   "B": "It stays too long in the danger zone.",
+   "C": "It cools far too slowly.",
+   "D": "This does not cool it and may not keep it hot enough."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-009",
+  "subjectId": "S22",
+  "topic": "Kitchen hygiene",
+  "type": "situational",
+  "question": "A learner has just handled raw pork and will slice tomatoes next. What should she do first?",
+  "options": [
+   "A. Wipe her hands on her apron",
+   "B. Wash her hands with soap for at least 20 seconds",
+   "C. Rinse her fingers quickly with water",
+   "D. Start slicing while her hands are dry"
+  ],
+  "answer": "B",
+  "explanation": "Handwashing helps stop germs from raw meat moving to ready-to-eat food.",
+  "clues": [
+   {
+    "phrase": "raw pork … tomatoes next",
+    "meaning": "This is a cross-contamination risk."
+   }
+  ],
+  "wrongOptions": {
+   "A": "An apron can spread germs.",
+   "C": "A quick rinse is not enough.",
+   "D": "Dry hands can still carry germs."
+  },
+  "source": "New question based on USDA Food Safety and Inspection Service (fsis.usda.gov)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-010",
+  "subjectId": "S22",
+  "topic": "Kitchen safety",
+  "type": "situational",
+  "question": "Oil in a frying pan suddenly catches a small fire. What should the cook do?",
+  "options": [
+   "A. Pour water into the pan",
+   "B. Carry the pan to the sink",
+   "C. Slide a lid over the pan and turn off the heat",
+   "D. Fan the flames with a towel"
+  ],
+  "answer": "C",
+  "explanation": "A lid cuts off oxygen. Leave it on until the pan cools. If the fire grows, get out and call for help.",
+  "clues": [
+   {
+    "phrase": "Oil … catches a small fire",
+    "meaning": "This is a grease fire: smother it."
+   }
+  ],
+  "wrongOptions": {
+   "A": "Water makes burning oil splatter.",
+   "B": "Moving it can spill burning oil.",
+   "D": "Fanning feeds the fire."
+  },
+  "source": "New question based on US Fire Administration and public fire safety guides",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-011",
+  "subjectId": "S22",
+  "topic": "Kitchen safety",
+  "type": "situational",
+  "question": "Food catches fire inside the oven during baking class. What is the best first action?",
+  "options": [
+   "A. Open the door wide to check",
+   "B. Throw water inside",
+   "C. Pull out the burning tray",
+   "D. Turn off the heat and keep the door closed"
+  ],
+  "answer": "D",
+  "explanation": "A closed door limits oxygen.",
+  "clues": [
+   {
+    "phrase": "inside the oven",
+    "meaning": "The oven itself can contain and smother the fire."
+   }
+  ],
+  "wrongOptions": {
+   "A": "Opening lets in more oxygen.",
+   "B": "Water is unsafe around the appliance and grease.",
+   "C": "This exposes the cook to the flames."
+  },
+  "source": "New question based on US Fire Administration and public fire safety guides",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-012",
+  "subjectId": "S22",
+  "topic": "Textiles",
+  "type": "situational",
+  "question": "In a supervised burn test, a yarn smells like burning hair. Which fiber is most likely?",
+  "options": [
+   "A. Wool",
+   "B. Cotton",
+   "C. Polyester",
+   "D. Rayon"
+  ],
+  "answer": "A",
+  "explanation": "Wool is a protein fiber, so it smells like burning hair.",
+  "clues": [
+   {
+    "phrase": "smells like burning hair",
+    "meaning": "This points to a protein fiber."
+   }
+  ],
+  "wrongOptions": {
+   "B": "Cotton smells like burning paper.",
+   "C": "Polyester melts and leaves a hard residue.",
+   "D": "Rayon smells like burning paper."
+  },
+  "source": "New question based on Textile burn test references (CAMEO, Museum of Fine Arts Boston; Canadian Conservation Institute)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-013",
+  "subjectId": "S22",
+  "topic": "Textiles",
+  "type": "situational",
+  "question": "A test sample melts while burning and leaves a hard bead. Which fiber is most likely?",
+  "options": [
+   "A. Cotton",
+   "B. Polyester",
+   "C. Linen",
+   "D. Wool"
+  ],
+  "answer": "B",
+  "explanation": "Polyester is synthetic: it melts and hardens.",
+  "clues": [
+   {
+    "phrase": "melts … hard bead",
+    "meaning": "Melting points to a synthetic fiber."
+   }
+  ],
+  "wrongOptions": {
+   "A": "Cotton leaves soft ash.",
+   "C": "Linen leaves soft ash.",
+   "D": "Wool leaves a crushable residue and smells like hair."
+  },
+  "source": "New question based on Textile burn test references (CAMEO, Museum of Fine Arts Boston; Canadian Conservation Institute)",
+  "sourceType": "expanded"
+ },
+ {
+  "id": "HE-014",
+  "subjectId": "S22",
+  "topic": "Textiles",
+  "type": "situational",
+  "question": "A fabric burns readily, smells like burning paper and leaves soft gray ash. Which fiber fits best?",
+  "options": [
+   "A. Silk",
+   "B. Nylon",
+   "C. Cotton",
+   "D. Polyester"
+  ],
+  "answer": "C",
+  "explanation": "Cotton is a plant (cellulose) fiber, so it behaves like paper.",
+  "clues": [
+   {
+    "phrase": "smells like burning paper",
+    "meaning": "This points to a cellulose fiber."
+   }
+  ],
+  "wrongOptions": {
+   "A": "Silk smells like burning hair.",
+   "B": "Nylon shrinks and melts.",
+   "D": "Polyester melts and leaves hard residue."
+  },
+  "source": "New question based on Textile burn test references (CAMEO, Museum of Fine Arts Boston; Canadian Conservation Institute)",
+  "sourceType": "expanded"
+ }
+]
