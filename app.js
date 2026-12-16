@@ -85,25 +85,30 @@ async function init() {
     renderStats();
     renderHistory();
     restoreDraw();
+    renderResume();
 }
 
 function renderSubjects() {
-    const groups = [
-        ['GENED', 'GENERAL EDUCATION'],
-        ['PROFED', 'PROFESSIONAL EDUCATION'],
-        ['MAJORS', 'MAJOR / TLE']
-    ];
+    const h = read('letlottery_history', []);
+    const open = [...document.querySelectorAll('#subjectGroups details[open]')].map(d => d.dataset.id);
+    const groups = [['GENED', 'GENERAL EDUCATION'], ['PROFED', 'PROFESSIONAL EDUCATION'], ['MAJORS', 'MAJOR / TLE']];
 
-    $('subjectGroups').innerHTML = groups.map(([key, label]) => `
-        <div class="group-title">${label}</div>
-        <div class="subject-list">
-            ${subjects.filter(x => x.group === key).map(x => `
-                <div class="subject-item">
-                    <span>${x.id}</span>${x.name}
-                </div>
-            `).join('')}
-        </div>
-    `).join('');
+    $('subjectGroups').innerHTML = groups.map(([key, label]) => `<div class="group-title">${label}</div>` +
+        subjects.filter(x => x.group === key).map(x => {
+            const qs = questions.filter(q => q.subjectId === x.id);
+            const tries = h.filter(a => a.subjectId === x.id);
+            const right = tries.reduce((n, a) => n + a.correct, 0);
+            const total = tries.reduce((n, a) => n + a.total, 0);
+            const topics = [...new Set(qs.map(q => q.topic))].map(t => {
+                let c = 0, n = 0;
+                tries.forEach(a => { const v = (a.topics || {})[t]; if (v) { c += v[0]; n += v[1]; } });
+                return `<li>${escapeHtml(t)}: ${qs.filter(q => q.topic === t).length} questions${n ? ` · ${Math.round(c / n * 100)}% correct` : ''}</li>`;
+            }).join('');
+            const record = tries.length
+                ? `Attempts: ${tries.length} · Latest: ${tries[0].percent}% · Best: ${Math.max(...tries.map(a => a.percent))}% · Average: ${Math.round(tries.reduce((n, a) => n + a.percent, 0) / tries.length)}%<br>Answered: ${total} · Correct: ${right} · Incorrect: ${total - right}<br>Progress (oldest first): ${tries.map(a => a.percent + '%').reverse().join(' → ')}`
+                : 'No scored attempts yet.';
+            return `<details data-id="${x.id}" ${open.includes(x.id) ? 'open' : ''} style="padding:8px 0"><summary>${x.id} · ${escapeHtml(x.name)} (${qs.length}/200)</summary><p>${record}</p><ul>${topics}</ul></details>`;
+        }).join('')).join('');
 }
 
 function getDraw() {
@@ -327,66 +332,105 @@ function handleDrawButtonClick() {
 
 $('drawBtn').addEventListener('click', handleDrawButtonClick);
 
+const SESSION = 'letlottery_session';
+let attempt = null;
+
+function shuffle(list) {
+    const a = list.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+}
+
+function saveAttempt() {
+    try {
+        save(SESSION, attempt);
+    } catch {
+        alert('Your progress could not be saved. Browser storage may be full or blocked.');
+    }
+}
+
+function savedAttempt() {
+    const a = read(SESSION, null);
+    const ok = a && Array.isArray(a.ids) && a.ids.length && a.order && a.picks &&
+        a.index >= 0 && a.index < a.ids.length &&
+        subjects.some(s => s.id === a.subjectId) &&
+        a.ids.every(id => questions.some(q => q.id === id && a.order[id]));
+    return ok ? a : null;
+}
+
+function renderResume() {
+    let btn = $('resumeBtn');
+    if (!btn) {
+        btn = document.createElement('button');
+        btn.id = 'resumeBtn';
+        btn.className = 'primary-btn';
+        btn.onclick = () => openQuiz(savedAttempt());
+        $('drawBtn').before(btn);
+    }
+    const a = savedAttempt();
+    btn.classList.toggle('hidden', !a);
+    if (a) btn.textContent = `RESUME CURRENT QUIZ · ${subjects.find(s => s.id === a.subjectId).name} · Question ${a.index + 1} / ${a.ids.length}`;
+}
+
 function startQuiz() {
     if (!currentSubject) return;
+    const old = savedAttempt();
+    if (old && old.subjectId === currentSubject.id) return openQuiz(old);
+    if (old && !confirm('You have an unfinished quiz. Start a new one and discard it?')) return;
 
-    const available = questions.filter(
-        q => q.subjectId === currentSubject.id
-    );
+    const picked = shuffle(questions.filter(q => q.subjectId === currentSubject.id)).slice(0, 200);
+    if (!picked.length) return alert('The question pack for this subject has not been added yet.');
 
-    if (!available.length) {
-        alert('The question pack for this subject has not been added yet.');
-        return;
-    }
+    const order = {};
+    picked.forEach(q => order[q.id] = shuffle(q.options.map(o => o[0])));
+    attempt = { subjectId: currentSubject.id, ids: picked.map(q => q.id), order, picks: {}, index: 0 };
+    saveAttempt();
+    openQuiz(attempt);
+}
 
-    session = available.slice();
-    index = 0;
-    answered = false;
+function openQuiz(a) {
+    if (!a) return;
+    attempt = a;
+    const subject = subjects.find(s => s.id === a.subjectId);
+    session = a.ids.map(id => questions.find(q => q.id === id));
+    index = a.index;
 
     $('homeView').classList.add('hidden');
     $('quizView').classList.remove('hidden');
-
-    $('quizGroup').textContent = groupName(currentSubject.group);
-    $('quizSubject').textContent = currentSubject.name;
-
-    $('batchLabel').textContent =
-        currentSubject.id === 'S25'
-            ? 'BATCH 1 / 4 · 50 QUESTIONS'
-            : 'AVAILABLE QUESTIONS';
-
+    $('quizGroup').textContent = groupName(subject.group);
+    $('quizSubject').textContent = subject.name;
+    $('batchLabel').textContent = `${session.length} QUESTIONS`;
     renderQuestion();
 }
 
+// Letter shown on screen for an original answer letter.
+const shown = (q, letter) => 'ABCD'[attempt.order[q.id].indexOf(letter)];
+
 function renderQuestion() {
     const q = session[index];
-
     answered = false;
 
     $('feedback').classList.add('hidden');
     $('nextBtn').classList.add('hidden');
-
-    $('questionCount').textContent =
-        `Question ${index + 1} / ${session.length}`;
-
+    $('questionCount').textContent = `Question ${index + 1} / ${session.length}`;
     $('topicLabel').textContent = q.topic;
-
-    $('progressFill').style.width =
-        `${index / session.length * 100}%`;
-
+    $('progressFill').style.width = `${index / session.length * 100}%`;
     $('questionText').textContent = q.question;
 
-    $('options').innerHTML = q.options.map(o => `
-        <button class="option" data-letter="${o[0]}">
-            <span class="letter">${o[0]}</span>
-            <span>${o.slice(3)}</span>
+    $('options').innerHTML = attempt.order[q.id].map(letter => `
+        <button class="option" data-letter="${letter}">
+            <span class="letter">${shown(q, letter)}</span>
+            <span>${escapeHtml(q.options.find(o => o[0] === letter).slice(3))}</span>
         </button>
     `).join('');
 
-    document.querySelectorAll('.option').forEach(b => {
-        b.addEventListener('click', () => {
-            submitAnswer(b.dataset.letter);
-        });
-    });
+    document.querySelectorAll('.option').forEach(b =>
+        b.addEventListener('click', () => submitAnswer(b.dataset.letter)));
+
+    if (attempt.picks[q.id]) submitAnswer(attempt.picks[q.id]);
 }
 
 function submitAnswer(letter) {
@@ -396,6 +440,8 @@ function submitAnswer(letter) {
 
     const q = session[index];
     const correct = letter === q.answer;
+    attempt.picks[q.id] = letter;
+    saveAttempt();
 
     document.querySelectorAll('.option').forEach(b => {
         b.disabled = true;
@@ -419,15 +465,15 @@ function submitAnswer(letter) {
         </div>
     `).join('');
 
-    const wrong = Object.entries(q.wrongOptions || {}).map(([k, v]) => `
+    const wrong = Object.entries(q.wrongOptions || {}).sort((a, b) => shown(q, a[0]).localeCompare(shown(q, b[0]))).map(([k, v]) => `
         <div class="wrong">
-            <strong>${k}:</strong> ${v}
+            <strong>${shown(q, k)}:</strong> ${v}
         </div>
     `).join('');
 
     $('feedback').innerHTML = `
         <h3 style="color:${correct ? 'var(--green)' : 'var(--red)'}">
-            ${correct ? '✓ Correct!' : '✕ Not quite — the correct answer is ' + q.answer}
+            ${correct ? '✓ Correct!' : '✕ Not quite — the correct answer is ' + shown(q, q.answer)}
         </h3>
 
         <p><strong>Why this answer?</strong> ${q.explanation}</p>
@@ -454,60 +500,64 @@ function submitAnswer(letter) {
 }
 
 $('nextBtn').addEventListener('click', () => {
+    if (!attempt) return;
     if (index < session.length - 1) {
         index++;
+        attempt.index = index;
+        saveAttempt();
         renderQuestion();
+        window.scrollTo(0, 0);
     } else {
         finishQuiz();
     }
 });
 
 function finishQuiz() {
-    const h = read('letlottery_history', []);
-
-    h.unshift({
-        date: today(),
-        subject: currentSubject.name,
-        score: 'Batch completed',
-        count: session.length
+    const topics = {};
+    let correct = 0;
+    session.forEach(q => {
+        const ok = attempt.picks[q.id] === q.answer ? 1 : 0;
+        correct += ok;
+        const t = topics[q.topic] || (topics[q.topic] = [0, 0]);
+        t[0] += ok;
+        t[1]++;
     });
-
-    save('letlottery_history', h.slice(0, 30));
-
-    $('quizView').classList.add('hidden');
-    $('homeView').classList.remove('hidden');
-
-    renderHistory();
-    renderStats();
+    const percent = Math.round(correct / session.length * 100);
+    const h = read('letlottery_history', []);
+    h.unshift({
+        date: today(), subjectId: attempt.subjectId, subject: currentSubject && currentSubject.id === attempt.subjectId ? currentSubject.name : subjects.find(s => s.id === attempt.subjectId).name,
+        score: `${correct}/${session.length} (${percent}%)`, correct, total: session.length, percent, topics
+    });
+    save('letlottery_history', h);
+    localStorage.removeItem(SESSION);
+    attempt = null;
+    alert(`Finished! You scored ${correct}/${h[0].total} (${percent}%).`);
+    showHome();
 }
 
-$('backBtn').addEventListener('click', () => {
+function showHome() {
     $('quizView').classList.add('hidden');
     $('homeView').classList.remove('hidden');
-});
+    renderHistory();
+    renderStats();
+    renderSubjects();
+    renderResume();
+}
+
+$('backBtn').addEventListener('click', showHome);
 
 function renderHistory() {
     const h = read('letlottery_history', []);
-
     $('history').innerHTML = h.length
-        ? h.slice(0, 5).map(x => `
-            <div class="history-row">
-                <span>
-                    <strong>${x.subject}</strong>
-                    <br>
-                    <small>${x.date}</small>
-                </span>
-                <strong>${x.score}</strong>
-            </div>
-        `).join('')
+        ? h.slice(0, 10).map(x => `<div class="history-row"><span><strong>${escapeHtml(x.subject)}</strong><br><small>${x.date}</small></span><strong>${escapeHtml(x.score)}</strong></div>`).join('')
         : 'Your completed challenges will appear here.';
 }
 
 function renderStats() {
     const h = read('letlottery_history', []);
-
+    const scores = h.filter(x => typeof x.percent === 'number').map(x => x.percent);
     $('daysDone').textContent = h.length;
-    $('bestScore').textContent = '—';
+    $('bestScore').textContent = scores.length ? Math.max(...scores) + '%' : '—';
 }
 
 $('helpBtn').onclick = () =>
