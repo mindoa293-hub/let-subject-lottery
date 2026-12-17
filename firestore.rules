@@ -1,0 +1,54 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Each signed-in learner may access only the documents under their own UID.
+    // No client-side admin role is trusted by these rules.
+    match /users/{userId} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == userId;
+      }
+
+      allow read: if isOwner();
+
+      // Profile fields are deliberately limited. Never add an admin/role field here.
+      allow create: if isOwner()
+        && request.resource.data.keys().hasOnly([
+          'email',
+          'displayName',
+          'createdAt',
+          'lastLoginAt',
+          'updatedAt'
+        ]);
+
+      allow update: if isOwner()
+        && request.resource.data.keys().hasOnly([
+          'email',
+          'displayName',
+          'createdAt',
+          'lastLoginAt',
+          'updatedAt'
+        ]);
+
+      allow delete: if false;
+
+      // Private learner progress, including the current saved challenge.
+      match /progress/{progressId} {
+        allow read, write: if request.auth != null
+          && request.auth.uid == userId;
+      }
+
+      // Private score history for the learner.
+      match /history/{attemptId} {
+        allow read, write: if request.auth != null
+          && request.auth.uid == userId;
+      }
+    }
+
+    // Everything else remains inaccessible until separately secured.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
