@@ -31,3 +31,7 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-
 .tool-safety{margin-top:10px;padding:12px;border-radius:11px;background:#fff7e9;border:1px solid #f0dfbd}
 .tool-safety strong{color:#805b20}
 @media(max-width:560px){.tool-learning-card{padding:13px}.tool-learning-card h3{font-size:17px}}
+
+
+/* Clear pause-and-save controls */
+.quiz-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 0 10px}.pause-btn{border:1px solid #d9cbea;background:#f7f2fc;color:var(--deep);border-radius:12px;padding:9px 13px;font:800 12px Nunito;cursor:pointer}.pause-btn:hover{background:#eee6f8}.quiz-actions .back-btn{margin:0}
