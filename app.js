@@ -596,3 +596,33 @@ init().catch(error => {
 
     $('drawBtn').disabled = true;
 });
+
+
+// Main-area navigation keeps the five parts of the review hub easy to reach.
+document.querySelectorAll('[data-area]').forEach(button => {
+  button.addEventListener('click', () => {
+    const area = button.dataset.area;
+    if (area === 'reviewChallenge') {
+      const saved = savedAttempt();
+      if (saved) return openQuiz(saved);
+      if (currentSubject && questions.some(q => q.subjectId === currentSubject.id)) return startQuiz();
+      $('dailyLottery').scrollIntoView({behavior:'smooth', block:'start'});
+      $('drawNote').textContent = 'Draw today’s subject first. The Review Challenge opens after the draw.';
+      return;
+    }
+    if (area === 'learningReview') {
+      if (!$('quizView').classList.contains('hidden') && !$('feedback').classList.contains('hidden')) {
+        $('feedback').scrollIntoView({behavior:'smooth', block:'start'});
+      } else if (savedAttempt()) {
+        openQuiz(savedAttempt());
+        setTimeout(() => { if (!$('feedback').classList.contains('hidden')) $('feedback').scrollIntoView({behavior:'smooth',block:'start'}); }, 0);
+      } else {
+        $('dailyLottery').scrollIntoView({behavior:'smooth', block:'start'});
+        $('drawNote').textContent = 'Learning Review appears after you answer a question in the Review Challenge.';
+      }
+      return;
+    }
+    const target = $(area);
+    if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+});
