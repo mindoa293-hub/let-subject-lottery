@@ -134,13 +134,5 @@
     "application": "Disconnect power, verify absence of voltage, discharge capacitors safely, identify terminals, and measure resistance between terminal pairs according to the service procedure.",
     "identify": "A digital multimeter set to the resistance (Ω) function with test leads.",
     "safety": "Never measure resistance on an energized circuit. Isolate the compressor, discharge capacitors, and do not rely on resistance readings alone to declare a compressor safe or serviceable."
-  },
-  "RAC-B1-050": {
-    "name": "Tube reamer / deburring tool",
-    "function": "Removes burrs from the inside edge of freshly cut copper tubing before flaring.",
-    "uses": "Preparing clean tube ends so the flare can form correctly and chips do not enter the system.",
-    "application": "Secure the tube, gently deburr the inner edge, then remove all loose copper particles before continuing.",
-    "identify": "A pointed or bladed hand tool made to clean the inside rim of cut tubing.",
-    "safety": "Wear eye protection and gloves; avoid excessive material removal and keep copper shavings out of the refrigeration circuit."
   }
 }
