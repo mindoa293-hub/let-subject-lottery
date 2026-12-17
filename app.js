@@ -106,6 +106,7 @@ async function init() {
     restoreDraw();
     renderResume();
     organizeDashboard();
+    refreshLearningReview();
     showPage('dailyLottery');
 }
 
