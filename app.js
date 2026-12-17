@@ -90,6 +90,8 @@ async function init() {
     renderHistory();
     restoreDraw();
     renderResume();
+    organizeDashboard();
+    showPage('dailyLottery');
 }
 
 function renderSubjects() {
@@ -366,17 +368,12 @@ function savedAttempt() {
 }
 
 function renderResume() {
-    let btn = $('resumeBtn');
-    if (!btn) {
-        btn = document.createElement('button');
-        btn.id = 'resumeBtn';
-        btn.className = 'primary-btn';
-        btn.onclick = () => openQuiz(savedAttempt());
-        $('drawBtn').before(btn);
-    }
+    const slot = $('reviewResumeSlot');
+    if (!slot) return;
     const a = savedAttempt();
-    btn.classList.toggle('hidden', !a);
-    if (a) btn.textContent = `CONTINUE CHALLENGE · ${subjects.find(s => s.id === a.subjectId).name} · Question ${a.index + 1} / ${a.ids.length}`;
+    if (!a) { slot.innerHTML = '<p class="page-intro">No unfinished examination is saved right now.</p>'; return; }
+    slot.innerHTML = '<div class="resume-card"><div class="section-kicker">SAVED EXAMINATION</div><strong>' + escapeHtml(subjects.find(s => s.id === a.subjectId).name) + '</strong><p>Paused at Question ' + (a.index + 1) + ' of ' + a.ids.length + '. Your answers and question order are saved.</p><button type="button" class="primary-btn" id="resumeBtn">CONTINUE FROM QUESTION ' + (a.index + 1) + ' →</button></div>';
+    $('resumeBtn').onclick = () => openQuiz(savedAttempt());
 }
 
 function startQuiz() {
@@ -496,6 +493,7 @@ function submitAnswer(letter) {
     `;
 
     $('feedback').classList.remove('hidden');
+    if (typeof refreshLearningReview === 'function') refreshLearningReview();
     $('nextBtn').classList.remove('hidden');
 
     $('nextBtn').textContent =
@@ -557,6 +555,7 @@ function pauseQuiz() {
     saveAttempt();
     showHome();
     renderResume();
+    showPage('reviewChallenge');
 }
 
 $('backBtn').addEventListener('click', pauseQuiz);
@@ -598,32 +597,48 @@ init().catch(error => {
 });
 
 
-// Main-area navigation keeps the five parts of the review hub easy to reach.
-document.querySelectorAll('[data-area]').forEach(button => {
-  button.addEventListener('click', () => {
+// Build focused dashboard pages from the existing content blocks.
+function organizeDashboard() {
+    const home = $('homeView');
+    if ($('page-dailyLottery')) return;
+    const hero = home.querySelector('.hero');
+    const draw = $('dailyLottery');
+    const stats = $('myProgress');
+    const library = $('subjectLibrary');
+    const historyPanel = $('history').closest('.panel');
+    const notice = home.querySelector('.notice');
+    const rac = home.querySelector('.rac-visual-panel');
+    const makePage = (id) => { const el = document.createElement('section'); el.id = id; el.className = 'page-view'; el.dataset.pageView = id.replace('page-',''); home.appendChild(el); return el; };
+    const dailyPage = makePage('page-dailyLottery'); dailyPage.append(hero, draw);
+    const libraryPage = makePage('page-subjectLibrary'); libraryPage.classList.add('hidden'); libraryPage.append(library, rac);
+    const progressPage = makePage('page-myProgress'); progressPage.classList.add('hidden'); progressPage.append(stats, historyPanel, notice);
+    const challengePage = makePage('page-reviewChallenge'); challengePage.classList.add('hidden');
+    challengePage.innerHTML = '<section class="panel section-welcome"><div class="section-kicker">REVIEW CHALLENGE · 挑戦</div><h2>Your examination workspace</h2><p class="page-intro">Continue your saved attempt, or draw today’s subject to begin a new challenge.</p><div id="reviewResumeSlot"></div><button class="primary-btn" id="reviewGoLottery" type="button">GO TO TODAY’S LOTTERY →</button></section>';
+    const learningPage = makePage('page-learningReview'); learningPage.classList.add('hidden');
+    learningPage.innerHTML = '<section class="panel"><div class="section-kicker">LEARNING REVIEW · 復習</div><h2>Learn from every answer</h2><p class="page-intro">Review correct answers, question clues, explanations, and why other choices are less suitable.</p><div id="learningReviewContent"><div class="empty-state"><span>✿</span><strong>No answer review yet</strong><p>Complete a question in Review Challenge to see its explanation here.</p></div></div></section>';
+    $('reviewGoLottery').addEventListener('click', () => showPage('dailyLottery'));
+}
+
+function showPage(area) {
+    document.querySelectorAll('[data-page-view]').forEach(view => view.classList.toggle('hidden', view.dataset.pageView !== area));
+    document.querySelectorAll('[data-area]').forEach(button => { const active = button.dataset.area === area; button.classList.toggle('active', active); button.setAttribute('aria-current', active ? 'page' : 'false'); });
+    window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function refreshLearningReview() {
+    const feedback = $('feedback');
+    if (feedback && !feedback.classList.contains('hidden') && feedback.innerHTML.trim()) $('learningReviewContent').innerHTML = feedback.innerHTML;
+}
+
+document.querySelectorAll('[data-area]').forEach(button => button.addEventListener('click', () => {
     const area = button.dataset.area;
     if (area === 'reviewChallenge') {
-      const saved = savedAttempt();
-      if (saved) return openQuiz(saved);
-      if (currentSubject && questions.some(q => q.subjectId === currentSubject.id)) return startQuiz();
-      $('dailyLottery').scrollIntoView({behavior:'smooth', block:'start'});
-      $('drawNote').textContent = 'Draw today’s subject first. The Review Challenge opens after the draw.';
-      return;
+        const saved = savedAttempt();
+        if (saved) return openQuiz(saved);
+        $('quizView').classList.add('hidden'); $('homeView').classList.remove('hidden'); renderResume(); showPage(area); return;
     }
     if (area === 'learningReview') {
-      if (!$('quizView').classList.contains('hidden') && !$('feedback').classList.contains('hidden')) {
-        $('feedback').scrollIntoView({behavior:'smooth', block:'start'});
-      } else if (savedAttempt()) {
-        openQuiz(savedAttempt());
-        setTimeout(() => { if (!$('feedback').classList.contains('hidden')) $('feedback').scrollIntoView({behavior:'smooth',block:'start'}); }, 0);
-      } else {
-        $('dailyLottery').scrollIntoView({behavior:'smooth', block:'start'});
-        $('drawNote').textContent = 'Learning Review appears after you answer a question in the Review Challenge.';
-      }
-      return;
+        $('quizView').classList.add('hidden'); $('homeView').classList.remove('hidden'); refreshLearningReview(); showPage(area); return;
     }
-    if (['dailyLottery', 'subjectLibrary', 'myProgress'].includes(area) && $('homeView').classList.contains('hidden')) showHome();
-    const target = $(area);
-    if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
-  });
-});
+    $('quizView').classList.add('hidden'); $('homeView').classList.remove('hidden'); showHome(); showPage(area);
+}));
