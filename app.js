@@ -404,6 +404,11 @@ function openQuiz(a) {
 
     $('homeView').classList.add('hidden');
     $('quizView').classList.remove('hidden');
+    document.querySelectorAll('[data-area]').forEach(button => {
+        const active = button.dataset.area === 'reviewChallenge';
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-current', active ? 'page' : 'false');
+    });
     $('quizGroup').textContent = groupName(subject.group);
     $('quizSubject').textContent = subject.name;
     $('batchLabel').textContent = `${session.length} QUESTIONS`;
