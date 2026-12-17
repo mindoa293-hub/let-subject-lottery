@@ -47,16 +47,24 @@ function buildToolCard(card) {
 
 const today = () => new Date().toLocaleDateString('en-CA');
 
+function storageKey(key) {
+    const uid = window.letLotteryFirebase?.auth?.currentUser?.uid;
+    if (uid && (key === 'letlottery_history' || key === 'letlottery_session')) {
+        return key + '_' + uid;
+    }
+    return key;
+}
+
 const read = (k, d) => {
     try {
-        return JSON.parse(localStorage.getItem(k)) ?? d;
+        return JSON.parse(localStorage.getItem(storageKey(k))) ?? d;
     } catch {
         return d;
     }
 };
 
 const save = (k, v) =>
-    localStorage.setItem(k, JSON.stringify(v));
+    localStorage.setItem(storageKey(k), JSON.stringify(v));
 
 async function loadJson(name) {
     for (const path of [`./${name}`, `data/${name}`]) {
@@ -84,6 +92,13 @@ async function init() {
     // Held questions stay in the file but are not asked until reviewed.
     questions = [...q, ...rac, ...he, ...[...gened, ...profed].filter(x => !x.held && !String(x.status || '').toLowerCase().startsWith('held'))];
     toolCards = cards;
+
+    // Load only this signed-in learner's cloud records. Older browser-only
+    // records remain untouched and are not transferred between accounts.
+    if (window.letLotteryCloud) {
+        await window.letLotteryCloud.ready;
+        await hydrateCloudAccount();
+    }
 
     renderSubjects();
     renderStats();
@@ -353,6 +368,12 @@ function shuffle(list) {
 function saveAttempt() {
     try {
         save(SESSION, attempt);
+        if (attempt && window.letLotteryCloud) {
+            window.letLotteryCloud.saveActiveAttempt(attempt).catch(error => {
+                console.warn('[LET Subject Lottery] Cloud progress save failed:', error);
+                window.letLotteryCloud.setStatus('Cloud save pending', 'error');
+            });
+        }
     } catch {
         alert('Your progress could not be saved. Browser storage may be full or blocked.');
     }
@@ -387,7 +408,7 @@ function startQuiz() {
 
     const order = {};
     picked.forEach(q => order[q.id] = shuffle(q.options.map(o => o[0])));
-    attempt = { subjectId: currentSubject.id, ids: picked.map(q => q.id), order, picks: {}, index: 0, status: 'in-progress', startedAt: new Date().toISOString() };
+    attempt = { attemptId: 'attempt_' + Date.now() + '_' + Math.random().toString(36).slice(2, 9), subjectId: currentSubject.id, ids: picked.map(q => q.id), order, picks: {}, index: 0, status: 'in-progress', startedAt: new Date().toISOString() };
     saveAttempt();
     openQuiz(attempt);
 }
@@ -532,12 +553,28 @@ function finishQuiz() {
     });
     const percent = Math.round(correct / session.length * 100);
     const h = read('letlottery_history', []);
-    h.unshift({
-        date: today(), subjectId: attempt.subjectId, subject: currentSubject && currentSubject.id === attempt.subjectId ? currentSubject.name : subjects.find(s => s.id === attempt.subjectId).name,
-        score: `${correct}/${session.length} (${percent}%)`, correct, total: session.length, percent, topics
-    });
+    const completedRecord = {
+        attemptId: attempt.attemptId || ('attempt_' + Date.now() + '_' + Math.random().toString(36).slice(2, 9)),
+        date: today(),
+        subjectId: attempt.subjectId,
+        subject: currentSubject && currentSubject.id === attempt.subjectId ? currentSubject.name : subjects.find(s => s.id === attempt.subjectId).name,
+        score: `${correct}/${session.length} (${percent}%)`,
+        correct,
+        total: session.length,
+        percent,
+        topics,
+        startedAt: attempt.startedAt || null,
+        completedAt: new Date().toISOString()
+    };
+    h.unshift(completedRecord);
     save('letlottery_history', h);
-    localStorage.removeItem(SESSION);
+    if (window.letLotteryCloud) {
+        window.letLotteryCloud.completeAttempt(completedRecord).catch(error => {
+            console.warn('[LET Subject Lottery] Cloud score save failed:', error);
+            window.letLotteryCloud.setStatus('Score sync pending', 'error');
+        });
+    }
+    localStorage.removeItem(storageKey(SESSION));
     attempt = null;
     alert(`Finished! You scored ${correct}/${h[0].total} (${percent}%).`);
     showHome();
