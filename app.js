@@ -622,6 +622,7 @@ document.querySelectorAll('[data-area]').forEach(button => {
       }
       return;
     }
+    if (['dailyLottery', 'subjectLibrary', 'myProgress'].includes(area) && $('homeView').classList.contains('hidden')) showHome();
     const target = $(area);
     if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
   });
