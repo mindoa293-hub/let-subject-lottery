@@ -87,3 +87,6 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-
 .signed-in-email{max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:10px;font-weight:800}
 .sign-out-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 10px;color:var(--deep);font:800 10px Nunito;cursor:pointer}
 @media(max-width:560px){.auth-card{padding:24px 19px}.account-controls{gap:5px;margin-left:0}.signed-in-email{max-width:88px;font-size:9px}.sign-out-btn{padding:6px 8px;font-size:9px}.topbar{gap:7px}.tagline{font-size:9px}.brand{font-size:12px}}
+
+/* Learner cloud-sync status */
+.cloud-sync-status{font-size:9px;font-weight:800;color:#82788e;white-space:nowrap}.cloud-sync-status[data-state="ready"]{color:#176b42}.cloud-sync-status[data-state="error"]{color:#a52f45}@media(max-width:560px){.cloud-sync-status{display:none}}
