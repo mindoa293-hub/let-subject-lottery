@@ -8,6 +8,13 @@
   const db = fb.db;
   const serverTimestamp = firebase.firestore.FieldValue.serverTimestamp;
   let currentUser = null;
+  let writeQueue = Promise.resolve();
+
+  function queueWrite(operation) {
+    const result = writeQueue.then(operation);
+    writeQueue = result.catch(() => {});
+    return result;
+  }
   let readyResolve;
   const ready = new Promise(resolve => { readyResolve = resolve; });
   let statusElement = null;
@@ -75,13 +82,13 @@
   async function saveActiveAttempt(attempt) {
     await ready;
     if (!currentUser || !attempt) return;
-    await userRef().collection('progress').doc('active').set({
+    await queueWrite(() => userRef().collection('progress').doc('active').set({
       attempt: attempt,
       subjectId: attempt.subjectId,
       questionIndex: attempt.index,
       status: attempt.status || 'in-progress',
       updatedAt: serverTimestamp()
-    }, { merge: true });
+    }, { merge: true }));
     setStatus('Progress synced', 'ready');
   }
 
@@ -90,11 +97,13 @@
     if (!currentUser || !record) return;
     const root = userRef();
     const id = record.attemptId || ('attempt_' + Date.now());
-    await root.collection('history').doc(id).set({
-      ...record,
-      completedAt: serverTimestamp()
-    }, { merge: true });
-    await root.collection('progress').doc('active').delete();
+    await queueWrite(async () => {
+      await root.collection('history').doc(id).set({
+        ...record,
+        completedAt: serverTimestamp()
+      }, { merge: true });
+      await root.collection('progress').doc('active').delete();
+    });
     setStatus('Score saved to your account', 'ready');
   }
 
