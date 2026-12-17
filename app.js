@@ -109,6 +109,65 @@ async function init() {
     showPage('dailyLottery');
 }
 
+let cloudHydrationInProgress = null;
+
+async function hydrateCloudAccount() {
+    if (!window.letLotteryCloud || !window.letLotteryCloud.getUser()) return;
+    if (cloudHydrationInProgress) return cloudHydrationInProgress;
+
+    cloudHydrationInProgress = (async () => {
+        try {
+            const data = await window.letLotteryCloud.loadAccountData();
+
+            // Prefer an already-saved local attempt. Otherwise restore this
+            // account's private cloud attempt without changing its question order.
+            if (!savedAttempt() && data.activeAttempt) {
+                save(SESSION, data.activeAttempt);
+            }
+
+            // Merge cloud score records into this account's local cache.
+            const localHistory = read('letlottery_history', []);
+            const byId = new Map();
+            [...data.history, ...localHistory].forEach(record => {
+                const key = record.attemptId || [
+                    record.date, record.subjectId, record.score
+                ].join('_');
+                byId.set(key, record);
+            });
+            const merged = [...byId.values()].sort((a, b) =>
+                String(b.date || '').localeCompare(String(a.date || ''))
+            );
+            save('letlottery_history', merged);
+            renderStats();
+            renderHistory();
+            renderSubjects();
+            renderResume();
+            window.letLotteryCloud.setStatus('Cloud progress synced', 'ready');
+        } catch (error) {
+            console.error('[LET Subject Lottery] Could not load learner cloud data:', error);
+            window.letLotteryCloud.setStatus('Cloud sync unavailable', 'error');
+        }
+    })();
+
+    try {
+        await cloudHydrationInProgress;
+    } finally {
+        cloudHydrationInProgress = null;
+    }
+}
+
+window.addEventListener('letlottery-auth-changed', event => {
+    if (event.detail && event.detail.user) {
+        hydrateCloudAccount();
+    } else {
+        // Clear in-memory quiz state on sign-out. Account-specific local data
+        // remains stored under that learner's UID.
+        attempt = null;
+        session = [];
+        index = 0;
+    }
+});
+
 function renderSubjects() {
     const h = read('letlottery_history', []);
     const open = [...document.querySelectorAll('#subjectGroups details[open]')].map(d => d.dataset.id);
