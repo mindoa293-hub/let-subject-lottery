@@ -1549,32 +1549,36 @@
     "subjectId": "S25",
     "topic": "Installation and service",
     "type": "situational",
-    "question": "During installation, a technician cuts copper tubing and notices burrs inside the opening. What should be done before flaring?",
+    "question": "A technician completes the installation of a wall-mounted split air conditioner. During the drainage test, water backs up and leaks from the indoor unit. The drain hose has an upward loop behind the unit. What should the technician do?",
     "options": [
-      "A. Ream or deburr the cut end",
-      "B. Immediately tighten the flare nut",
-      "C. Open the service valves",
-      "D. Charge refrigerant into the tubing"
+      "A. Reroute the drain hose with a continuous downward slope and without kinks or upward loops",
+      "B. Keep the loop but wrap it with thicker insulation",
+      "C. Raise the outdoor end of the hose so water stays inside the hose",
+      "D. Seal the drain outlet and rely on evaporation from the drain pan"
     ],
     "answer": "A",
-    "explanation": "After cutting, remove internal burrs with a reamer or deburring tool before flaring. This helps keep debris out of the system and supports a sound joint.",
+    "explanation": "Condensate must flow away from the indoor unit by gravity. The drain hose should slope continuously downward and should not contain upward loops, kinks, or water traps. After correcting the routing, the technician should perform the manufacturer's drainage test and confirm that water flows freely without leaking.",
     "clues": [
       {
-        "phrase": "burrs inside the opening",
-        "meaning": "Burrs must be removed after cutting."
+        "phrase": "water backs up and leaks from the indoor unit",
+        "meaning": "This indicates that condensate is not draining away properly."
       },
       {
-        "phrase": "before flaring",
-        "meaning": "Deburring is a preparation step before forming the flare."
+        "phrase": "upward loop behind the unit",
+        "meaning": "An upward loop can create a water trap and obstruct gravity drainage."
+      },
+      {
+        "phrase": "What should the technician do?",
+        "meaning": "The correct repair is to correct the drain routing, not conceal or worsen the obstruction."
       }
     ],
     "wrongOptions": {
-      "B": "The flare has not yet been formed, so tightening a flare nut is premature.",
-      "C": "Service valves are not opened as a substitute for preparing tubing.",
-      "D": "Charging must not be done before proper installation and evacuation."
+      "B": "Insulation can reduce condensation on a hose, but it cannot correct an upward loop that traps water.",
+      "C": "Raising the outlet works against gravity drainage and can worsen water backup.",
+      "D": "Sealing the outlet prevents normal drainage and can cause the drain pan to overflow."
     },
-    "difficulty": "Foundation to application",
-    "batch": 1,
-    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+    "difficulty": "Application",
+    "source": "Daikin split-system installation and operation manual, condensate drain piping guidance; see also manufacturer installation instructions requiring a downward slope and avoidance of traps or kinks.",
+    "sourceType": "manufacturer-guidance"
   }
 ]
