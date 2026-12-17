@@ -59,3 +59,8 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-
 .resume-card p{font-size:12px;color:var(--muted);line-height:1.5}
 @keyframes workspaceIn{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.page-view{animation:none}}
+/* Firebase initialization status */
+.firebase-status{font-size:10px;font-weight:800;color:#7b6a89;background:#f4eff9;border:1px solid #e5d9ef;border-radius:999px;padding:6px 9px;white-space:nowrap}
+.firebase-status[data-state="ready"]{color:#176b42;background:#eef9f2;border-color:#cfe9d8}
+.firebase-status[data-state="error"]{color:#a52f45;background:#fff1f3;border-color:#f0cbd2}
+@media(max-width:560px){.firebase-status{font-size:9px;padding:5px 7px}}
