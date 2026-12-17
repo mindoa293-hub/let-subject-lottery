@@ -37,33 +37,35 @@
     "subjectId": "S25",
     "topic": "Safety",
     "type": "situational",
-    "question": "A technician is preparing to pressure-test a repaired refrigerant line. Which gas should be used according to the handout?",
+    "question": "A technician has repaired a refrigerant line and must pressure-test it for leaks before evacuation. Which test gas and setup should be used?",
     "options": [
-      "A. Oxygen",
-      "B. Nitrogen with a regulator",
-      "C. Compressed air",
-      "D. Butane"
+      "A. Oxygen supplied through a pressure regulator",
+      "B. Oxygen-free dry nitrogen supplied through a suitable regulator",
+      "C. Compressed air from a workshop compressor",
+      "D. Dry nitrogen connected directly without a pressure regulator"
     ],
     "answer": "B",
-    "explanation": "Use dry nitrogen with a regulator for pressure testing. The handout specifically warns never to use oxygen or compressed air.",
+    "explanation": "Use oxygen-free dry nitrogen with a suitable pressure regulator, and never exceed the equipment manufacturer's specified test pressure. Oxygen and compressed air must not be used for this refrigeration pressure test because they introduce serious reaction, contamination, and safety risks.",
     "clues": [
       {
-        "phrase": "pressure-test a repaired refrigerant line",
-        "meaning": "This is a pressure-testing task, not a brazing-fuel or refrigerant-charging task."
+        "phrase": "pressure-test it for leaks before evacuation",
+        "meaning": "This is a controlled refrigeration-system pressure test, not a test using ordinary workshop air."
       },
       {
-        "phrase": "according to the handout",
-        "meaning": "The handout identifies nitrogen as the safe test gas."
+        "phrase": "test gas and setup",
+        "meaning": "Both the correct inert gas and a pressure regulator are required."
       }
     ],
     "wrongOptions": {
-      "A": "Oxygen can react dangerously with oil and materials under pressure.",
-      "C": "Compressed air introduces moisture and oxygen into the system.",
-      "D": "Butane is a flammable fuel, not the specified pressure-test gas."
+      "A": "A regulator does not make oxygen safe for refrigeration pressure testing; oxygen can react dangerously with oil and other materials.",
+      "C": "Compressed air introduces oxygen and moisture and is prohibited by the Philippine refrigeration and air-conditioning code of practice for this test.",
+      "D": "Nitrogen must be controlled through a suitable regulator; connecting a cylinder directly can dangerously over-pressurize the system."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
-    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
+    "source": "Philippine Code of Practice for Refrigeration and Air Conditioning, sections 1.4.9–1.4.11 and leak-testing procedure.",
+    "sourceType": "fact-checked"
   },
   {
     "id": "RAC-B1-003",
@@ -543,122 +545,138 @@
     "type": "situational",
     "question": "A refrigerator uses R-600a. What special hazard should the technician consider when servicing this refrigerant?",
     "options": [
-      "A. It is highly radioactive",
-      "B. It is flammable",
-      "C. It contains no pressure",
-      "D. It is safe to expose to an open flame"
+      "A. It is nonflammable and can be handled like every other common refrigerant",
+      "B. It is a flammable hydrocarbon, so ignition sources and service procedures must be controlled",
+      "C. It is corrosive to all copper tubing",
+      "D. It is safe to release into an enclosed room because it is odorless"
     ],
     "answer": "B",
-    "explanation": "R-600a is a hydrocarbon refrigerant and is flammable. Ignition sources must be controlled and proper procedures followed.",
+    "explanation": "R-600a is isobutane, a hydrocarbon refrigerant classified as highly flammable. Servicing requires trained personnel, good ventilation, control of ignition sources, suitable tools and recovery equipment, and the equipment manufacturer's procedures.",
     "clues": [
       {
         "phrase": "R-600a",
-        "meaning": "The handout identifies this refrigerant as a flammable hydrocarbon."
+        "meaning": "This refrigerant is isobutane, a flammable hydrocarbon."
+      },
+      {
+        "phrase": "servicing this refrigerant",
+        "meaning": "The question is about controlling ignition and exposure hazards during service."
       }
     ],
     "wrongOptions": {
-      "A": "R-600a is not radioactive.",
-      "C": "Refrigeration systems operate under pressure; the statement is false.",
-      "D": "Open flames are dangerous around flammable refrigerants."
+      "A": "R-600a must not be treated as a nonflammable refrigerant; its flammability changes the required service precautions.",
+      "C": "Copper tubing is commonly used in refrigeration systems; universal corrosion of copper is not the hazard identified here.",
+      "D": "A refrigerant must never be deliberately released into an enclosed room. Ventilation and leak-response procedures are essential."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
-    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
+    "source": "Association of Home Appliance Manufacturers, Safe Servicing of Cold Appliances; U.S. safety requirements for appliances using flammable refrigerants.",
+    "sourceType": "fact-checked"
   },
   {
     "id": "RAC-B1-019",
     "subjectId": "S25",
     "topic": "Refrigerants",
     "type": "situational",
-    "question": "A technician is servicing a system charged with R-410A. Which practice is specifically important because this refrigerant operates at relatively high pressure?",
+    "question": "A technician is assigned to service an air conditioner designed for R-410A. Which preparation is essential before connecting the service equipment?",
     "options": [
-      "A. Use fittings and tools rated for the system and tighten flare nuts correctly",
-      "B. Replace copper tubing with garden hose",
-      "C. Vent refrigerant before every service",
-      "D. Use oxygen to test for leaks"
+      "A. Select manifold gauges, hoses, recovery equipment, and fittings rated and approved for the unit's refrigerant and pressures",
+      "B. Use any R-22 manifold set as long as its needles return to zero",
+      "C. Use a lower-rated hose and reduce the pressure by partly opening a service valve",
+      "D. Mix a small amount of another refrigerant into the system to lower its operating pressure"
     ],
     "answer": "A",
-    "explanation": "The handout notes that R-410A is a high-pressure refrigerant and calls for appropriately rated fittings and careful flare-nut tightening using a torque wrench.",
+    "explanation": "R-410A systems operate at higher pressures than many older R-22 systems. Service gauges, hoses, recovery equipment, cylinders, and fittings must meet the equipment manufacturer's pressure ratings and refrigerant compatibility requirements. Always follow the unit's nameplate and service instructions.",
     "clues": [
       {
-        "phrase": "R-410A",
-        "meaning": "The handout identifies R-410A as a high-pressure refrigerant."
+        "phrase": "designed for R-410A",
+        "meaning": "The service tools and components must be suitable for this refrigerant and the system's pressure range."
       },
       {
-        "phrase": "high pressure",
-        "meaning": "This makes correctly rated parts and proper tightening important."
+        "phrase": "before connecting the service equipment",
+        "meaning": "The technician must verify equipment ratings before opening the refrigerant circuit."
       }
     ],
     "wrongOptions": {
-      "B": "A garden hose is not a pressure-rated refrigerant line.",
-      "C": "Refrigerant must be recovered, not vented.",
-      "D": "Oxygen must never be used for pressure testing."
+      "B": "A gauge returning to zero does not prove that its pressure range, hoses, seals, or fittings are suitable for R-410A.",
+      "C": "A lower-rated hose remains unsafe; opening a service valve is not a safe way to compensate for an inadequate pressure rating.",
+      "D": "Refrigerants must not be mixed to alter operating pressure. Use only the refrigerant specified for the equipment."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
-    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
+    "source": "Rheem R-410A installation instructions, tools and refrigerant section; equipment manufacturer instructions must govern the actual pressure ratings.",
+    "sourceType": "fact-checked"
   },
   {
     "id": "RAC-B1-020",
     "subjectId": "S25",
     "topic": "Refrigerants",
     "type": "situational",
-    "question": "A company is replacing older equipment that uses an ozone-depleting refrigerant. Which international agreement is associated with phasing out ozone-depleting substances?",
+    "question": "A technician is reviewing why older ozone-depleting refrigerants were phased out internationally. Which agreement established the global phase-out framework for ozone-depleting substances?",
     "options": [
       "A. Montreal Protocol",
       "B. Kigali Amendment",
-      "C. Kyoto Protocol only",
+      "C. Kyoto Protocol",
       "D. Paris Agreement"
     ],
     "answer": "A",
-    "explanation": "The Montreal Protocol, adopted in 1987, is associated with phasing out ozone-depleting substances.",
+    "explanation": "The Montreal Protocol, adopted in 1987, established the international framework to phase out the production and consumption of ozone-depleting substances. The Kigali Amendment is a later amendment that addresses the phasedown of hydrofluorocarbons, which do not deplete the ozone layer but are powerful greenhouse gases.",
     "clues": [
       {
-        "phrase": "ozone-depleting refrigerant",
-        "meaning": "The handout connects ozone-depleting substances with the Montreal Protocol."
+        "phrase": "ozone-depleting refrigerants",
+        "meaning": "The question concerns chemicals that damage the stratospheric ozone layer."
+      },
+      {
+        "phrase": "global phase-out framework",
+        "meaning": "This points to the original Montreal Protocol rather than the later HFC phasedown amendment."
       }
     ],
     "wrongOptions": {
-      "B": "The Kigali Amendment is associated with phasing down HFCs.",
-      "C": "The handout specifically identifies the Montreal Protocol for ozone-depleting substances.",
-      "D": "The Paris Agreement is not the agreement identified in the handout for phasing out CFCs and HCFCs."
+      "B": "The Kigali Amendment is part of the Montreal Protocol and addresses the phasedown of hydrofluorocarbons, not the original phase-out framework for ozone-depleting substances.",
+      "C": "The Kyoto Protocol addresses greenhouse-gas emissions and is not the principal ozone-depleting-substance phase-out agreement.",
+      "D": "The Paris Agreement addresses climate change and national climate commitments, not the original ozone-depleting-substance phase-out framework."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
-    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
+    "source": "United Nations Environment Programme, Ozone Secretariat, The Montreal Protocol on Substances that Deplete the Ozone Layer.",
+    "sourceType": "fact-checked"
   },
   {
     "id": "RAC-B1-021",
     "subjectId": "S25",
     "topic": "Refrigerants",
     "type": "situational",
-    "question": "A technician removes refrigerant from an old unit and places it in a recovery cylinder. What should be checked to avoid overfilling the cylinder?",
+    "question": "A technician is recovering refrigerant into a refillable recovery cylinder. Which check is most important to prevent the cylinder from being overfilled?",
     "options": [
-      "A. Its paint color only",
-      "B. Its weight and safe fill limit",
-      "C. The room temperature only",
-      "D. The length of the charging hose"
+      "A. Confirm that the cylinder's paint color matches the refrigerant",
+      "B. Weigh the cylinder and stay within its marked allowable fill weight and applicable fill limit",
+      "C. Stop only when the cylinder feels heavy when lifted",
+      "D. Fill until the cylinder pressure matches the system pressure"
     ],
     "answer": "B",
-    "explanation": "The recovery cylinder must not be filled beyond its safe limit. Weighing it helps prevent overfilling.",
+    "explanation": "Recovery cylinders have a maximum permitted fill amount. The technician must identify the correct cylinder, know its tare and allowable gross weight, and use a scale while observing the applicable fill limit and cylinder instructions. Never estimate the fill by lifting the cylinder or by matching system pressure.",
     "clues": [
       {
         "phrase": "recovery cylinder",
-        "meaning": "The cylinder has a safe maximum fill limit."
+        "meaning": "The cylinder has a defined safe capacity and allowable fill weight."
       },
       {
-        "phrase": "avoid overfilling",
-        "meaning": "Weighing the cylinder helps control the amount recovered."
+        "phrase": "prevent the cylinder from being overfilled",
+        "meaning": "The amount recovered must be measured by weight against the cylinder's allowable limit."
       }
     ],
     "wrongOptions": {
-      "A": "Paint color alone does not indicate how full the cylinder is.",
-      "C": "Room temperature alone does not establish the cylinder's fill quantity.",
-      "D": "Hose length does not determine cylinder fill level."
+      "A": "Cylinder color alone does not establish how much refrigerant is inside or its allowable fill weight.",
+      "C": "Lifting by hand is an unreliable way to measure refrigerant mass and can cause injury.",
+      "D": "Cylinder pressure changes with temperature and refrigerant conditions; it is not a substitute for weighing the cylinder."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
-    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
+    "source": "Philippine Code of Practice for Refrigeration and Air Conditioning, refrigerant-cylinder safety guidance.",
+    "sourceType": "fact-checked"
   },
   {
     "id": "RAC-B1-022",
@@ -814,25 +832,29 @@
     "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
-    "question": "A technician needs to temporarily crimp and seal a copper process tube during service. Which tool is designed for this task?",
+    "question": "During a permitted service procedure, a technician needs to temporarily close a compatible soft process tube before carrying out an approved permanent closure. Which tool is designed to pinch the tube temporarily?",
     "options": [
       "A. Pinch-off pliers",
-      "B. Anemometer",
-      "C. Torque wrench",
-      "D. Digital thermometer"
+      "B. Tube bender",
+      "C. Swaging tool",
+      "D. Flaring tool"
     ],
     "answer": "A",
-    "explanation": "Pinch-off pliers temporarily crimp and seal copper tubing during service or before brazing.",
+    "explanation": "Pinch-off pliers temporarily compress a suitable soft process tube. They do not create an approved permanent seal by themselves. Follow the equipment service procedure and complete the specified permanent closure method.",
     "clues": [
       {
-        "phrase": "temporarily crimp and seal a copper process tube",
-        "meaning": "This describes the function of pinch-off pliers."
+        "phrase": "temporarily close",
+        "meaning": "The tool is used for temporary isolation, not as the final permanent seal."
+      },
+      {
+        "phrase": "compatible soft process tube",
+        "meaning": "Pinch-off pliers are designed to compress suitable soft tubing."
       }
     ],
     "wrongOptions": {
-      "B": "An anemometer measures air velocity.",
-      "C": "A torque wrench tightens fittings to a specified torque.",
-      "D": "A thermometer measures temperature."
+      "B": "A tube bender forms a controlled bend while helping prevent kinks; it does not close the tube.",
+      "C": "A swaging tool expands a tube end to form a socket for joining.",
+      "D": "A flaring tool forms a conical flare for a flare-nut connection."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
@@ -843,29 +865,35 @@
     "subjectId": "S25",
     "topic": "Tools",
     "type": "situational",
-    "question": "A domestic refrigerator has no service port. A technician needs temporary access to the sealed process tube to check pressure. Which tool may be used as described in the handout?",
+    "question": "A technician finds a domestic refrigerator without a factory-installed service port. The manufacturer's service procedure permits a temporary line-tap valve for a specific recovery operation. What is the safest practice?",
     "options": [
-      "A. Piercing valve or pliers",
-      "B. Swaging tool",
-      "C. Psychrometer",
-      "D. Anemometer"
+      "A. Use a compatible line-tap valve only for the permitted temporary procedure, leak-check it, and remove or replace it as the approved procedure requires",
+      "B. Install any piercing valve and leave it permanently because it is quicker than brazing",
+      "C. Pierce the tube with a sharp tool while the system is running",
+      "D. Loosen a tubing joint to release refrigerant and attach a gauge"
     ],
     "answer": "A",
-    "explanation": "A piercing valve or piercing pliers can puncture a sealed process tube to provide access when no service port is available.",
+    "explanation": "A line-tap or piercing valve can provide temporary access only when the equipment and service procedure permit it. These valves can become leak points and should not be treated as permanent service ports. Follow the approved procedure, recover refrigerant as required, check for leaks, and use an approved permanent access or closure method.",
     "clues": [
       {
-        "phrase": "no service port",
-        "meaning": "The handout describes a piercing valve for access when a service port is absent."
+        "phrase": "manufacturer's service procedure permits",
+        "meaning": "The tool is not automatically suitable for every refrigerator or service task; compatibility and authorization must be confirmed."
+      },
+      {
+        "phrase": "temporary line-tap valve",
+        "meaning": "The access device is temporary and must not be left as an unapproved permanent fitting."
       }
     ],
     "wrongOptions": {
-      "B": "A swaging tool enlarges tubing for a brazed joint.",
-      "C": "A psychrometer assesses humidity-related air properties.",
-      "D": "An anemometer measures air velocity."
+      "B": "The Philippine code of practice says line-tap valves should generally be avoided and, when used, are for temporary use only.",
+      "C": "Piercing a tube while the system is operating can release refrigerant and expose the worker to pressure and cold-injury hazards.",
+      "D": "Loosening a joint deliberately releases refrigerant and is not an acceptable way to create a service connection."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
-    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank"
+    "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
+    "source": "Philippine Code of Practice for Refrigeration and Air Conditioning, section on sealing the system and line-tap valves.",
+    "sourceType": "fact-checked"
   },
   {
     "id": "RAC-B1-029",
@@ -1294,29 +1322,29 @@
     "subjectId": "S25",
     "topic": "Electrical parts",
     "type": "situational",
-    "question": "A compressor hums but fails to start. The technician suspects a defective run capacitor. What does a run capacitor help the motor do?",
+    "question": "A single-phase compressor motor has a run capacitor connected in its auxiliary winding circuit. What is the capacitor's main role while the motor is operating?",
     "options": [
-      "A. Improve running efficiency and support motor operation",
-      "B. Remove moisture from refrigerant",
-      "C. Measure suction pressure",
-      "D. Drain condensate water"
+      "A. Create a phase shift in the auxiliary winding to support smooth motor operation and running torque",
+      "B. Interrupt the supply automatically whenever the compressor reaches normal temperature",
+      "C. Remove moisture from the refrigerant before it reaches the compressor",
+      "D. Reduce the refrigerant pressure before it enters the evaporator"
     ],
     "answer": "A",
-    "explanation": "The run capacitor supports the motor during operation and helps it run efficiently. A failed capacitor can contribute to a humming, non-starting compressor.",
+    "explanation": "In a capacitor-run single-phase motor, the run capacitor creates a phase shift in the auxiliary winding current. This helps produce the rotating magnetic field needed for motor operation and supports running torque. The exact motor design and capacitor specification must match the manufacturer's data.",
     "clues": [
       {
-        "phrase": "compressor hums but fails to start",
-        "meaning": "The handout identifies a bad capacitor as a possible cause of a compressor that hums without starting."
+        "phrase": "run capacitor",
+        "meaning": "A run capacitor remains in the motor circuit during normal operation in a capacitor-run design."
       },
       {
-        "phrase": "run capacitor",
-        "meaning": "The run capacitor supports motor operation."
+        "phrase": "auxiliary winding circuit",
+        "meaning": "The capacitor changes the phase relationship of current in the auxiliary winding."
       }
     ],
     "wrongOptions": {
-      "B": "Moisture removal is performed by a filter drier.",
-      "C": "Suction pressure is measured with a manifold gauge set.",
-      "D": "Condensate drains through a drain line."
+      "B": "A thermal overload protector can interrupt power during an overcurrent or overheating condition; that is not the run capacitor's main role.",
+      "C": "A filter drier removes moisture and contaminants from the refrigerant circuit.",
+      "D": "A capillary tube or other expansion device reduces refrigerant pressure before the evaporator."
     },
     "difficulty": "Foundation to application",
     "batch": 1,
