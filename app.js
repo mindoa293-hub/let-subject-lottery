@@ -82,7 +82,7 @@ async function init() {
 
     subjects = s;
     // Held questions stay in the file but are not asked until reviewed.
-    questions = [...q, ...rac, ...he, ...[...gened, ...profed].filter(x => !x.held)];
+    questions = [...q, ...rac, ...he, ...[...gened, ...profed].filter(x => x.held !== true && !String(x.status || '').toLowerCase().startsWith('held'))];
     toolCards = cards;
 
     renderSubjects();
@@ -376,7 +376,7 @@ function renderResume() {
     }
     const a = savedAttempt();
     btn.classList.toggle('hidden', !a);
-    if (a) btn.textContent = `RESUME CURRENT QUIZ · ${subjects.find(s => s.id === a.subjectId).name} · Question ${a.index + 1} / ${a.ids.length}`;
+    if (a) btn.textContent = `CONTINUE CHALLENGE · ${subjects.find(s => s.id === a.subjectId).name} · Question ${a.index + 1} / ${a.ids.length}`;
 }
 
 function startQuiz() {
@@ -390,7 +390,7 @@ function startQuiz() {
 
     const order = {};
     picked.forEach(q => order[q.id] = shuffle(q.options.map(o => o[0])));
-    attempt = { subjectId: currentSubject.id, ids: picked.map(q => q.id), order, picks: {}, index: 0 };
+    attempt = { subjectId: currentSubject.id, ids: picked.map(q => q.id), order, picks: {}, index: 0, status: 'in-progress', startedAt: new Date().toISOString() };
     saveAttempt();
     openQuiz(attempt);
 }
@@ -398,6 +398,9 @@ function startQuiz() {
 function openQuiz(a) {
     if (!a) return;
     attempt = a;
+    attempt.status = 'in-progress';
+    attempt.resumedAt = new Date().toISOString();
+    saveAttempt();
     const subject = subjects.find(s => s.id === a.subjectId);
     session = a.ids.map(id => questions.find(q => q.id === id));
     index = a.index;
@@ -421,7 +424,9 @@ function renderQuestion() {
     $('nextBtn').classList.add('hidden');
     $('questionCount').textContent = `Question ${index + 1} / ${session.length}`;
     $('topicLabel').textContent = q.topic;
-    $('progressFill').style.width = `${index / session.length * 100}%`;
+    $('progressFill').style.width = `${(index + (attempt.picks[q.id] ? 1 : 0)) / session.length * 100}%`;
+    attempt.index = index;
+    saveAttempt();
     $('questionText').textContent = q.question;
 
     $('options').innerHTML = attempt.order[q.id].map(letter => `
@@ -476,6 +481,7 @@ function submitAnswer(letter) {
     `).join('');
 
     $('feedback').innerHTML = `
+        <div class="section-kicker">5 · LEARNING REVIEW</div>
         <h3 style="color:${correct ? 'var(--green)' : 'var(--red)'}">
             ${correct ? '✓ Correct!' : '✕ Not quite — the correct answer is ' + shown(q, q.answer)}
         </h3>
@@ -543,7 +549,21 @@ function showHome() {
     renderResume();
 }
 
-$('backBtn').addEventListener('click', showHome);
+function pauseQuiz() {
+    if (!attempt) return showHome();
+    attempt.index = index;
+    attempt.status = 'paused';
+    attempt.pausedAt = new Date().toISOString();
+    saveAttempt();
+    showHome();
+    renderResume();
+}
+
+$('backBtn').addEventListener('click', pauseQuiz);
+const pauseBtn = $('pauseBtn');
+if (pauseBtn) pauseBtn.addEventListener('click', pauseQuiz);
+window.addEventListener('pagehide', () => { if (attempt) { attempt.index = index; attempt.status = 'paused'; saveAttempt(); } });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && attempt) { attempt.index = index; saveAttempt(); } });
 
 function renderHistory() {
     const h = read('letlottery_history', []);
