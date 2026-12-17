@@ -82,7 +82,7 @@ async function init() {
 
     subjects = s;
     // Held questions stay in the file but are not asked until reviewed.
-    questions = [...q, ...rac, ...he, ...[...gened, ...profed].filter(x => x.held !== true && !String(x.status || '').toLowerCase().startsWith('held'))];
+    questions = [...q, ...rac, ...he, ...[...gened, ...profed].filter(x => !x.held && !String(x.status || '').toLowerCase().startsWith('held'))];
     toolCards = cards;
 
     renderSubjects();
