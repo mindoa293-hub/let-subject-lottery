@@ -749,6 +749,7 @@ function organizeDashboard() {
 function showPage(area) {
     document.querySelectorAll('[data-page-view]').forEach(view => view.classList.toggle('hidden', view.dataset.pageView !== area));
     document.querySelectorAll('[data-area]').forEach(button => { const active = button.dataset.area === area; button.classList.toggle('active', active); button.setAttribute('aria-current', active ? 'page' : 'false'); });
+    if (area === 'learningReview') refreshLearningReview();
     window.scrollTo({top:0,behavior:'smooth'});
 }
 
