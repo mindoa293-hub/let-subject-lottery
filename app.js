@@ -142,6 +142,7 @@ async function hydrateCloudAccount() {
             renderHistory();
             renderSubjects();
             renderResume();
+            refreshLearningReview();
             window.letLotteryCloud.setStatus('Cloud progress synced', 'ready');
         } catch (error) {
             console.error('[LET Subject Lottery] Could not load learner cloud data:', error);
@@ -532,6 +533,28 @@ function submitAnswer(letter) {
     const q = session[index];
     const correct = letter === q.answer;
     attempt.picks[q.id] = letter;
+
+    // Keep a durable explanation record for every answered question.
+    if (!attempt.reviewItems) attempt.reviewItems = {};
+    const optionText = key => (q.options.find(o => o[0] === key) || '').slice(3);
+    attempt.reviewItems[q.id] = {
+        questionId: q.id,
+        subjectId: q.subjectId,
+        subject: subjects.find(s => s.id === q.subjectId)?.name || q.subjectId,
+        topic: q.topic || '',
+        question: q.question || '',
+        selectedLetter: letter,
+        selectedText: optionText(letter),
+        correctLetter: q.answer,
+        correctText: optionText(q.answer),
+        isCorrect: correct,
+        explanation: q.explanation || '',
+        clues: q.clues || [],
+        wrongOptions: q.wrongOptions || {},
+        options: q.options || [],
+        toolCard: toolCards[q.id] || null,
+        answeredAt: new Date().toISOString()
+    };
     saveAttempt();
 
     document.querySelectorAll('.option').forEach(b => {
@@ -622,6 +645,7 @@ function finishQuiz() {
         total: session.length,
         percent,
         topics,
+        reviewItems: Object.values(attempt.reviewItems || {}),
         startedAt: attempt.startedAt || null,
         completedAt: new Date().toISOString()
     };
@@ -646,6 +670,7 @@ function showHome() {
     renderStats();
     renderSubjects();
     renderResume();
+    refreshLearningReview();
 }
 
 function pauseQuiz() {
@@ -727,8 +752,75 @@ function showPage(area) {
 }
 
 function refreshLearningReview() {
-    const feedback = $('feedback');
-    if (feedback && !feedback.classList.contains('hidden') && feedback.innerHTML.trim()) $('learningReviewContent').innerHTML = feedback.innerHTML;
+    const target = $('learningReviewContent');
+    if (!target) return;
+
+    const records = [];
+    const active = savedAttempt();
+    if (active && active.reviewItems) {
+        Object.values(active.reviewItems).forEach(item => records.push({
+            ...item,
+            attemptId: active.attemptId || 'active',
+            attemptStatus: 'In progress',
+            date: active.startedAt || ''
+        }));
+    }
+
+    read('letlottery_history', []).forEach(record => {
+        (record.reviewItems || []).forEach(item => records.push({
+            ...item,
+            attemptId: record.attemptId || record.date,
+            attemptStatus: 'Completed',
+            date: record.date || record.completedAt || ''
+        }));
+    });
+
+    const unique = new Map();
+    records.forEach(item => unique.set(
+        String(item.attemptId) + '_' + String(item.questionId),
+        item
+    ));
+    const items = [...unique.values()].sort((a, b) =>
+        String(b.answeredAt || b.date || '').localeCompare(String(a.answeredAt || a.date || ''))
+    );
+
+    if (!items.length) {
+        target.innerHTML = '<div class="empty-state"><span>✿</span><strong>No answer review yet</strong><p>Answer questions in Review Challenge. Your explanations and clues will be saved here for later study.</p></div>';
+        return;
+    }
+
+    target.innerHTML = '<div class="learning-review-summary"><strong>' + items.length +
+        ' saved answer' + (items.length === 1 ? '' : 's') +
+        '</strong><p>Includes answers from unfinished and completed challenges. Your review records stay with your signed-in account.</p></div>' +
+        items.map((item, i) => {
+            const clues = (item.clues || []).map(clue =>
+                '<div class="clue"><strong>“' + escapeHtml(clue.phrase) +
+                '”</strong><br><span class="arrow">↓ CLUE POINTS TO ↓</span><br>' +
+                escapeHtml(clue.meaning) + '</div>'
+            ).join('');
+            const wrong = Object.entries(item.wrongOptions || {}).map(([key, explanation]) =>
+                '<div class="wrong"><strong>' + escapeHtml(key) + ':</strong> ' +
+                escapeHtml(explanation) + '</div>'
+            ).join('');
+            const tool = item.toolCard ? buildToolCard(item.toolCard) : '';
+            return '<article class="learning-review-entry">' +
+                '<div class="section-kicker">' + escapeHtml(item.subject || 'LET REVIEW') +
+                ' · ' + escapeHtml(item.topic || 'Topic not specified') + '</div>' +
+                '<h3>Question: ' + escapeHtml(item.question || '') + '</h3>' +
+                '<p><strong>Your answer:</strong> ' + escapeHtml(item.selectedLetter) +
+                '. ' + escapeHtml(item.selectedText) + '</p>' +
+                '<p><strong>Correct answer:</strong> ' + escapeHtml(item.correctLetter) +
+                '. ' + escapeHtml(item.correctText) + '</p>' +
+                '<p><strong>Result:</strong> ' + (item.isCorrect ? '✓ Correct' : '✕ Incorrect') +
+                ' · <small>' + escapeHtml(item.attemptStatus) + ' · ' +
+                escapeHtml(item.date ? String(item.date).slice(0, 10) : '') + '</small></p>' +
+                (item.explanation ? '<p><strong>Why this is the best answer:</strong> ' +
+                    escapeHtml(item.explanation) + '</p>' :
+                    '<p>This item does not yet have a verified explanation.</p>') +
+                (clues ? '<h4>Question clues</h4>' + clues : '') +
+                (wrong ? '<h4>Why other options are less suitable</h4>' + wrong : '') +
+                tool + '</article>';
+        }).join('');
 }
 
 document.querySelectorAll('[data-area]').forEach(button => button.addEventListener('click', () => {
