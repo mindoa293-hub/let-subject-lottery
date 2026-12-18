@@ -20,7 +20,7 @@ The existing live website must remain unchanged while this work is developed on 
 | Refrigeration and Air-Conditioning | 70 | Safety; heat and basic principles; vapor-compression cycle; components; refrigerants and environmental care; tools and instruments; materials; electrical parts; unit types; installation, maintenance and troubleshooting |
 | **Total** | **200** | **One complete IA subject bank** |
 
-The unified file `ia-question-bank.json` currently contains 120 questions: 70 RAC, 24 Metalworks, and 26 Technical Drafting. The app's IA loader reads this one combined file, with the old RAC file retained as a fallback. The bank is still in progress: 80 further questions are needed (46 Metalworks and 34 Technical Drafting) to reach exactly 200. Existing questions will be audited and retained where sound; they will not be blindly duplicated.
+The unified file `ia-question-bank.json` now contains exactly 200 questions: 70 RAC, 70 Metalworks, and 60 Technical Drafting. The app's IA loader reads this one combined file, with the old RAC file retained as a fallback. All three areas remain under the single Industrial Arts subject ID S25 and are mixed in the same review challenge.
 
 ## Mandatory question standard
 
@@ -53,7 +53,7 @@ Visuals are part of the learning content, not decoration.
 - Subject ID for Industrial Arts is `S25`.
 - The current app already supports post-answer learning cards through `tool-cards.json`.
 - The current implementation points every RAC learning card to the same complete `rac-visual-atlas.png`. This is not sufficiently specific for the requested one-item-per-image standard and must be replaced with per-card image references/crops.
-- Current unified IA bank: 70 RAC items, 24 Metalworks items, and 26 Technical Drafting items. The new Metalworks and Drafting items are situational, with four options, explanations, clue breakdowns, and reasons the distractors are less suitable.
+- Current unified IA bank: exactly 200 items — 70 Refrigeration and Air-Conditioning, 70 Metalworks, and 60 Technical Drafting. The new Metalworks and Drafting items are situational, with four options, explanations, clue breakdowns, and distractor rationales.
 - No Metalworks or Drafting question-bank JSON file was found in the current repository tree. Their questions must be authored and appended to `ia-question-bank.json`, rather than creating separate lottery subjects or separate final subject banks.
 - The current RAC atlas is available in the repository. The Drafting and Metalworks handouts provide substantial topic coverage; the supplied Metalworks slide lesson is an additional teaching reference. Their visual content must be inspected and extracted/matched before claiming every item has an original image.
 
