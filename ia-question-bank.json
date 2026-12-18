@@ -2999,9 +2999,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "./visuals/drill-press.svg",
-      "alt": "Bench drill press: A rotating drill bit feeds vertically into a clamped workpiece.",
-      "caption": "Bench drill press. A rotating drill bit feeds vertically into a clamped workpiece."
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Drill%20press%20stands%20at%20a%20workshop%20bench%20with%20tools%20on%20the%20wall%20behind%20it.jpg",
+      "alt": "A real bench drill press with a vertical spindle, chuck, worktable, column, and base in a workshop.",
+      "caption": "Real photograph of a bench drill press.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Drill_press_stands_at_a_workshop_bench_with_tools_on_the_wall_behind_it.jpg",
+      "sourceCredit": "Shixart1985 — Wikimedia Commons (see source page for license)"
     }
   },
   {
@@ -5443,9 +5445,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "./visuals/drill-press.svg",
-      "alt": "Drill press: A rotating drill bit feeds vertically into a clamped workpiece.",
-      "caption": "Drill press. A rotating drill bit feeds vertically into a clamped workpiece."
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Drill%20press%20stands%20at%20a%20workshop%20bench%20with%20tools%20on%20the%20wall%20behind%20it.jpg",
+      "alt": "A real bench drill press with a vertical spindle, chuck, worktable, column, and base in a workshop.",
+      "caption": "Real photograph of a bench drill press.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Drill_press_stands_at_a_workshop_bench_with_tools_on_the_wall_behind_it.jpg",
+      "sourceCredit": "Shixart1985 — Wikimedia Commons (see source page for license)"
     }
   },
   {
@@ -5985,9 +5989,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
     "visual": {
-      "src": "./visuals/french-curve.svg",
-      "alt": "French curve: A variable curve template joins plotted points with a smooth non-circular curve.",
-      "caption": "French curve. A variable curve template joins plotted points with a smooth non-circular curve."
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/French%20Curve%20Drafting%20Set%20(30245400663).jpg",
+      "alt": "A set of physical French curve templates used to draw smooth irregular curves.",
+      "caption": "Real photograph of French curve drafting templates.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:French_Curve_Drafting_Set_(30245400663).jpg",
+      "sourceCredit": "Central Intelligence Agency — public domain"
     }
   },
   {
