@@ -108,9 +108,11 @@
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
     "iaArea": "Refrigeration and Air-Conditioning",
     "visual": {
-      "src": "./visuals/oxy-acetylene-torch.svg",
-      "alt": "Oxy-acetylene torch: A gas-welding torch mixes oxygen and acetylene in a controlled torch body.",
-      "caption": "Oxy-acetylene torch. A gas-welding torch mixes oxygen and acetylene in a controlled torch body."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Oxygen_Acetylene_Torch.jpg",
+      "alt": "A real oxy-acetylene torch in use on metal, with the intense working flame visible.",
+      "caption": "Real photograph of oxy-acetylene torch work.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Oxygen_Acetylene_Torch.jpg",
+      "sourceCredit": "jason.kaechler — CC BY 2.0"
     }
   },
   {
@@ -3429,9 +3431,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
     "visual": {
-      "src": "./visuals/t-square.svg",
-      "alt": "T-square: A long blade and head guide horizontal lines against the drawing-board edge.",
-      "caption": "T-square. A long blade and head guide horizontal lines against the drawing-board edge."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Drafting_board_with_T_Square.jpg",
+      "alt": "A real drafting board with a wooden T-square and a transparent drafting triangle.",
+      "caption": "Real photograph of a T-square positioned on a drafting board.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Drafting_board_with_T_Square.jpg",
+      "sourceCredit": "Swtpc6800 / Michael Holley — Public domain"
     }
   },
   {
@@ -4381,9 +4385,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "./visuals/cold-chisel.svg",
-      "alt": "Cold chisel: A hardened steel chisel has a beveled cutting edge and a striking head that must be kept free of mushrooming.",
-      "caption": "Cold chisel. A hardened steel chisel has a beveled cutting edge and a striking head that must be kept free of mushrooming."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/ColdChisels.jpg",
+      "alt": "Two real metalworking cold chisels shown from side and top; mushrooming at the striking ends is visible.",
+      "caption": "Real photograph of two cold chisels, including mushroomed striking heads.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:ColdChisels.jpg",
+      "sourceCredit": "Graibeard / Glenn McKechnie — CC BY-SA"
     }
   },
   {
@@ -5941,9 +5947,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
     "visual": {
-      "src": "./visuals/t-square.svg",
-      "alt": "T-square: A long blade and head guide horizontal lines against the drawing-board edge.",
-      "caption": "T-square. A long blade and head guide horizontal lines against the drawing-board edge."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Drafting_board_with_T_Square.jpg",
+      "alt": "A real drafting board with a wooden T-square and a transparent drafting triangle.",
+      "caption": "Real photograph of a T-square positioned on a drafting board.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Drafting_board_with_T_Square.jpg",
+      "sourceCredit": "Swtpc6800 / Michael Holley — Public domain"
     }
   },
   {
