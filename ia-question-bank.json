@@ -2572,8 +2572,8 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_welder_using_an_angle_grinder_to_grind_steel.jpg",
-      "alt": "A worker uses a handheld angle grinder to grind a steel workpiece; the grinder body and abrasive disc are visible.",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/A_welder_using_an_angle_grinder_to_grind_steel.jpg",
+      "alt": "A worker uses a handheld angle grinder to grind a steel workpiece; the tool and abrasive disc are visible.",
       "caption": "Real photograph of an angle grinder being used to grind steel.",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:A_welder_using_an_angle_grinder_to_grind_steel.jpg",
       "sourceCredit": "Adygrafix250 — CC BY-SA 4.0"
@@ -2680,7 +2680,14 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Brass_Crimp_Fittings.JPG",
+      "alt": "Several brass plumbing crimp fittings shown individually on a neutral surface.",
+      "caption": "Real photograph of brass fittings; the warm gold-colored copper-zinc alloy is visible.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brass_Crimp_Fittings.JPG",
+      "sourceCredit": "Plumberapple — CC BY 3.0"
+    }
   },
   {
     "id": "MW-B3-005",
@@ -2893,11 +2900,9 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Snips%2C_right-handedness%2C_Cocraft%2C_closed_position.jpg",
-      "alt": "A real pair of compound-leverage sheet-metal snips with long handles and short cutting jaws.",
-      "caption": "Real photograph of sheet-metal snips.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Snips,_right-handedness,_Cocraft,_closed_position.jpg",
-      "sourceCredit": "Jin Zan — CC BY-SA 4.0"
+      "src": "./visuals/aviation-snips.svg",
+      "alt": "Aviation snips: Compound-leverage snips cut thin sheet metal along straight or curved layout lines.",
+      "caption": "Aviation snips. Compound-leverage snips cut thin sheet metal along straight or curved layout lines."
     }
   },
   {
@@ -3041,8 +3046,8 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_welder_using_an_angle_grinder_to_grind_steel.jpg",
-      "alt": "A worker uses a handheld angle grinder to grind a steel workpiece; the grinder body and abrasive disc are visible.",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/A_welder_using_an_angle_grinder_to_grind_steel.jpg",
+      "alt": "A worker uses a handheld angle grinder to grind a steel workpiece; the tool and abrasive disc are visible.",
       "caption": "Real photograph of an angle grinder being used to grind steel.",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:A_welder_using_an_angle_grinder_to_grind_steel.jpg",
       "sourceCredit": "Adygrafix250 — CC BY-SA 4.0"
@@ -3553,7 +3558,7 @@
       "alt": "A real adjustable drafting compass with a pointed center leg and a drawing leg.",
       "caption": "Real photograph of an adjustable drafting compass.",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Anker_compass_wide.jpg",
-      "sourceCredit": "Slashme — CC0"
+      "sourceCredit": "Slashme — CC0 1.0"
     }
   },
   {
@@ -4565,7 +4570,14 @@
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Brass_Crimp_Fittings.JPG",
+      "alt": "Several brass plumbing crimp fittings shown individually on a neutral surface.",
+      "caption": "Real photograph of brass fittings; the warm gold-colored copper-zinc alloy is visible.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brass_Crimp_Fittings.JPG",
+      "sourceCredit": "Plumberapple — CC BY 3.0"
+    }
   },
   {
     "id": "MW-B4-032",
@@ -4596,7 +4608,14 @@
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/2500A_copper_busbars_in_motor_control_panel.jpg",
+      "alt": "Copper busbars inside an electrical motor control panel.",
+      "caption": "Real photograph of copper busbars used to distribute electrical current.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2500A_copper_busbars_in_motor_control_panel.jpg",
+      "sourceCredit": "ToT89 — CC BY-SA 4.0"
+    }
   },
   {
     "id": "MW-B4-033",
@@ -4658,7 +4677,14 @@
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Assorted_bar_stock.jpg",
+      "alt": "Assorted metal bar stock stored on a workshop rack.",
+      "caption": "Real photograph of assorted metal bar stock used in metalworking.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Assorted_bar_stock.jpg",
+      "sourceCredit": "Alister 77 — Public domain"
+    }
   },
   {
     "id": "MW-B4-035",
@@ -5057,11 +5083,9 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mechanical_Protractor_%2830792310221%29.jpg",
-      "alt": "A real mechanical protractor used to measure and lay out angles.",
-      "caption": "Real photograph of a mechanical protractor.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mechanical_Protractor_(30792310221).jpg",
-      "sourceCredit": "Central Intelligence Agency — Public domain"
+      "src": "./visuals/protractor.svg",
+      "alt": "Protractor: A graduated semicircle measures and lays out angles.",
+      "caption": "Protractor. A graduated semicircle measures and lays out angles."
     }
   },
   {
@@ -6081,9 +6105,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
     "visual": {
-      "src": "./visuals/compass.svg",
-      "alt": "Drafting compass: A needle leg anchors the center while the pencil leg draws a circular arc.",
-      "caption": "Drafting compass. A needle leg anchors the center while the pencil leg draws a circular arc."
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anker_compass_wide.jpg",
+      "alt": "A real adjustable drafting compass with a pointed center leg and a drawing leg.",
+      "caption": "Real photograph of an adjustable drafting compass.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anker_compass_wide.jpg",
+      "sourceCredit": "Slashme — CC0 1.0"
     }
   },
   {
