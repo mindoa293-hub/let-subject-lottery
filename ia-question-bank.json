@@ -3888,5 +3888,2485 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "MW-B4-025",
+    "subjectId": "S25",
+    "topic": "Shop safety",
+    "type": "situational",
+    "question": "A learner notices a grinder guard has been removed before a cutting task. What must happen?",
+    "options": [
+      "A. Reinstall the correct guard and inspect the wheel",
+      "B. Proceed with a face shield only",
+      "C. Increase grinding pressure",
+      "D. Ask a partner to hold the work"
+    ],
+    "answer": "A",
+    "explanation": "Machine guarding remains necessary even when personal protective equipment is worn.",
+    "clues": [
+      {
+        "phrase": "guard has been removed",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-026",
+    "subjectId": "S25",
+    "topic": "Shop safety",
+    "type": "situational",
+    "question": "A cold chisel has a mushroomed striking head. What is the safe response?",
+    "options": [
+      "A. Dress the head safely or remove the chisel from service",
+      "B. Strike it lightly",
+      "C. Wrap it in cloth",
+      "D. Heat it until soft"
+    ],
+    "answer": "A",
+    "explanation": "A mushroomed head can release metal fragments when struck.",
+    "clues": [
+      {
+        "phrase": "mushroomed striking head",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-027",
+    "subjectId": "S25",
+    "topic": "Shop safety",
+    "type": "situational",
+    "question": "A worker suspects a leak in an oxy-acetylene hose connection. How should it be checked?",
+    "options": [
+      "A. Use soapy water or an approved leak detector after safe shutdown",
+      "B. Use a match",
+      "C. Use a cigarette lighter",
+      "D. Ignore it if the flame looks normal"
+    ],
+    "answer": "A",
+    "explanation": "Gas leaks must never be tested with a flame; use an approved leak-detection method.",
+    "clues": [
+      {
+        "phrase": "suspects a leak",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-028",
+    "subjectId": "S25",
+    "topic": "Shop safety",
+    "type": "situational",
+    "question": "A student is welding galvanized steel. Which precaution addresses the fumes?",
+    "options": [
+      "A. Use effective local exhaust ventilation and approved preparation procedures",
+      "B. Work in a closed room",
+      "C. Lean over the weld",
+      "D. Use ordinary eyeglasses only"
+    ],
+    "answer": "A",
+    "explanation": "Heating zinc-coated steel can release hazardous fumes, so ventilation and suitable controls are required.",
+    "clues": [
+      {
+        "phrase": "galvanized steel",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-029",
+    "subjectId": "S25",
+    "topic": "Shop safety",
+    "type": "situational",
+    "question": "A learner receives a minor thermal burn during workshop practice. What is the correct immediate response?",
+    "options": [
+      "A. Cool with clean running water and cover with a clean dressing",
+      "B. Apply oil",
+      "C. Rub the burn",
+      "D. Break any blister"
+    ],
+    "answer": "A",
+    "explanation": "Cooling and clean covering are appropriate first aid for a minor burn; serious burns need medical attention.",
+    "clues": [
+      {
+        "phrase": "minor thermal burn",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-030",
+    "subjectId": "S25",
+    "topic": "Metals and alloys",
+    "type": "situational",
+    "question": "A fabricator needs a lightweight sheet for an outdoor cover with good corrosion resistance. Which material is a suitable choice?",
+    "options": [
+      "A. Aluminum sheet",
+      "B. Cast iron plate",
+      "C. High-carbon tool steel",
+      "D. Uncoated mild steel"
+    ],
+    "answer": "A",
+    "explanation": "Aluminum is light and forms a protective oxide layer, making it useful for many outdoor applications.",
+    "clues": [
+      {
+        "phrase": "lightweight ... outdoor cover",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-031",
+    "subjectId": "S25",
+    "topic": "Metals and alloys",
+    "type": "situational",
+    "question": "A stock inspector must identify brass. Which composition is expected?",
+    "options": [
+      "A. Copper and zinc",
+      "B. Copper and tin",
+      "C. Iron and carbon",
+      "D. Aluminum and magnesium"
+    ],
+    "answer": "A",
+    "explanation": "Brass is a copper-zinc alloy; common bronze is copper-tin.",
+    "clues": [
+      {
+        "phrase": "identify brass",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-032",
+    "subjectId": "S25",
+    "topic": "Metals and alloys",
+    "type": "situational",
+    "question": "A designer specifies copper for an electrical bus bar. Which property supports this choice?",
+    "options": [
+      "A. High electrical conductivity",
+      "B. High brittleness",
+      "C. Low density compared with all metals",
+      "D. Magnetic attraction"
+    ],
+    "answer": "A",
+    "explanation": "Copper is widely used for conductors because of its high electrical conductivity.",
+    "clues": [
+      {
+        "phrase": "electrical bus bar",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-033",
+    "subjectId": "S25",
+    "topic": "Metals and alloys",
+    "type": "situational",
+    "question": "A cutting tool must retain hardness at elevated temperatures. Which alloying elements help improve heat resistance in tool steels?",
+    "options": [
+      "A. Tungsten and molybdenum",
+      "B. Zinc and tin",
+      "C. Lead and sulfur",
+      "D. Copper and calcium"
+    ],
+    "answer": "A",
+    "explanation": "Tungsten and molybdenum can improve hot hardness and heat resistance in suitable steels.",
+    "clues": [
+      {
+        "phrase": "elevated temperatures",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-034",
+    "subjectId": "S25",
+    "topic": "Metals and alloys",
+    "type": "situational",
+    "question": "A sample is magnetic and forms reddish-brown rust when damp. How should it be classified?",
+    "options": [
+      "A. Ferrous metal",
+      "B. Non-ferrous metal",
+      "C. Pure aluminum",
+      "D. Brass"
+    ],
+    "answer": "A",
+    "explanation": "Ferrous metals contain iron and are generally magnetic and prone to rusting.",
+    "clues": [
+      {
+        "phrase": "magnetic ... reddish-brown rust",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-035",
+    "subjectId": "S25",
+    "topic": "Properties",
+    "type": "situational",
+    "question": "A sheet is rolled thinner without cracking. Which property permits forming under compressive force?",
+    "options": [
+      "A. Malleability",
+      "B. Ductility",
+      "C. Sonority",
+      "D. Brittleness"
+    ],
+    "answer": "A",
+    "explanation": "Malleability is the ability to be hammered or rolled into sheets.",
+    "clues": [
+      {
+        "phrase": "rolled thinner",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-036",
+    "subjectId": "S25",
+    "topic": "Properties",
+    "type": "situational",
+    "question": "A metal is drawn through a die to produce fine wire. Which property is essential?",
+    "options": [
+      "A. Ductility",
+      "B. Malleability",
+      "C. Hardness",
+      "D. Sonority"
+    ],
+    "answer": "A",
+    "explanation": "Ductility is the ability to undergo tensile deformation and be drawn into wire.",
+    "clues": [
+      {
+        "phrase": "drawn through a die",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-037",
+    "subjectId": "S25",
+    "topic": "Properties",
+    "type": "situational",
+    "question": "A spring returns to its original shape after a moderate load is removed. Which property is shown?",
+    "options": [
+      "A. Elasticity",
+      "B. Plasticity",
+      "C. Brittleness",
+      "D. Fatigue"
+    ],
+    "answer": "A",
+    "explanation": "Elasticity is recovery of original shape within the elastic limit.",
+    "clues": [
+      {
+        "phrase": "returns to its original shape",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-038",
+    "subjectId": "S25",
+    "topic": "Properties",
+    "type": "situational",
+    "question": "A shaft fails after many repeated load cycles although each load is below static strength. What should be investigated?",
+    "options": [
+      "A. Fatigue",
+      "B. Malleability",
+      "C. Anodizing",
+      "D. Sonority"
+    ],
+    "answer": "A",
+    "explanation": "Fatigue is progressive failure from repeated or fluctuating loads.",
+    "clues": [
+      {
+        "phrase": "repeated load cycles",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-039",
+    "subjectId": "S25",
+    "topic": "Heat treatment",
+    "type": "situational",
+    "question": "A gear needs a hard outer layer and a tough core. Which treatment is suitable?",
+    "options": [
+      "A. Case hardening",
+      "B. Annealing only",
+      "C. Soft soldering",
+      "D. Galvanizing"
+    ],
+    "answer": "A",
+    "explanation": "Case hardening produces a hard surface while retaining a tougher core.",
+    "clues": [
+      {
+        "phrase": "hard outer layer ... tough core",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-040",
+    "subjectId": "S25",
+    "topic": "Heat treatment",
+    "type": "situational",
+    "question": "A steel part must be softened to improve machinability. Which treatment is suitable?",
+    "options": [
+      "A. Annealing with slow cooling",
+      "B. Water quenching",
+      "C. Case hardening",
+      "D. Cold working"
+    ],
+    "answer": "A",
+    "explanation": "Annealing generally softens steel and improves workability.",
+    "clues": [
+      {
+        "phrase": "softened ... machinability",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-041",
+    "subjectId": "S25",
+    "topic": "Heat treatment",
+    "type": "situational",
+    "question": "A steel part is heated above its critical range and cooled in still air to refine grain. What process is used?",
+    "options": [
+      "A. Normalizing",
+      "B. Tempering",
+      "C. Electroplating",
+      "D. Soldering"
+    ],
+    "answer": "A",
+    "explanation": "Normalizing involves heating above the critical range followed by still-air cooling.",
+    "clues": [
+      {
+        "phrase": "cooled in still air",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-042",
+    "subjectId": "S25",
+    "topic": "Heat treatment",
+    "type": "situational",
+    "question": "A steel component cracks after a rapid water quench. What is a likely cause?",
+    "options": [
+      "A. Rapid cooling creates high thermal and transformation stresses",
+      "B. Water cools slower than air",
+      "C. Quenching removes all carbon",
+      "D. The steel becomes non-ferrous"
+    ],
+    "answer": "A",
+    "explanation": "Water is a fast quenching medium and may create stresses that crack a part.",
+    "clues": [
+      {
+        "phrase": "rapid water quench",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-043",
+    "subjectId": "S25",
+    "topic": "Measuring tools",
+    "type": "situational",
+    "question": "A machinist needs a precise outside diameter measurement on a small shaft. Which instrument is best?",
+    "options": [
+      "A. Outside micrometer",
+      "B. Steel tape",
+      "C. Try square",
+      "D. Protractor"
+    ],
+    "answer": "A",
+    "explanation": "An outside micrometer is designed for precise external measurements.",
+    "clues": [
+      {
+        "phrase": "outside diameter ... precise",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-044",
+    "subjectId": "S25",
+    "topic": "Measuring tools",
+    "type": "situational",
+    "question": "A technician must check whether two faces meet at 90 degrees. Which tool should be used?",
+    "options": [
+      "A. Try square",
+      "B. Divider",
+      "C. Feeler gauge",
+      "D. Scriber"
+    ],
+    "answer": "A",
+    "explanation": "A try square checks perpendicularity and right angles.",
+    "clues": [
+      {
+        "phrase": "90 degrees",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-045",
+    "subjectId": "S25",
+    "topic": "Measuring tools",
+    "type": "situational",
+    "question": "A mechanic needs to measure a narrow clearance between two fitted parts. Which tool is designed for this?",
+    "options": [
+      "A. Feeler gauge",
+      "B. Center punch",
+      "C. Ball-peen hammer",
+      "D. Hacksaw"
+    ],
+    "answer": "A",
+    "explanation": "Thin feeler-gauge blades measure small gaps and clearances.",
+    "clues": [
+      {
+        "phrase": "narrow clearance",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-046",
+    "subjectId": "S25",
+    "topic": "Measuring tools",
+    "type": "situational",
+    "question": "A layout worker must mark a precise angle on a metal plate. Which instrument lays out the angle?",
+    "options": [
+      "A. Protractor",
+      "B. Micrometer",
+      "C. File card",
+      "D. Bench vise"
+    ],
+    "answer": "A",
+    "explanation": "A protractor measures and lays out angles.",
+    "clues": [
+      {
+        "phrase": "precise angle",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-047",
+    "subjectId": "S25",
+    "topic": "Measuring tools",
+    "type": "situational",
+    "question": "A sheet-metal order specifies a higher gauge number. What does this generally indicate?",
+    "options": [
+      "A. Thinner sheet",
+      "B. Thicker sheet",
+      "C. Greater hardness in every case",
+      "D. Larger sheet area"
+    ],
+    "answer": "A",
+    "explanation": "In common gauge systems a higher number generally indicates thinner sheet; exact thickness depends on material and standard.",
+    "clues": [
+      {
+        "phrase": "higher gauge number",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-048",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A worker needs to cut a thick steel rod using long handles that multiply cutting force. Which tool is appropriate?",
+    "options": [
+      "A. Bolt cutter",
+      "B. Aviation snips",
+      "C. Divider",
+      "D. Scriber"
+    ],
+    "answer": "A",
+    "explanation": "Bolt cutters use leverage to cut rods, chains, bolts, and thick wire within their rated capacity.",
+    "clues": [
+      {
+        "phrase": "thick steel rod ... long handles",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-049",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A drilled hole must be slightly enlarged and smoothed to an accurate diameter. Which tool should be used?",
+    "options": [
+      "A. Reamer",
+      "B. Tap",
+      "C. Die",
+      "D. Cold chisel"
+    ],
+    "answer": "A",
+    "explanation": "A reamer finishes a previously drilled hole to improve size accuracy and surface finish.",
+    "clues": [
+      {
+        "phrase": "enlarged and smoothed",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-050",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A bolt must screw into a newly drilled hole. Which tool cuts the required internal threads?",
+    "options": [
+      "A. Tap",
+      "B. Die",
+      "C. File card",
+      "D. Snips"
+    ],
+    "answer": "A",
+    "explanation": "A tap cuts internal threads in a prepared hole.",
+    "clues": [
+      {
+        "phrase": "internal threads",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-051",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A fabricator needs to shape a rivet head with a metalworking hammer. Which tool is appropriate?",
+    "options": [
+      "A. Ball-peen hammer",
+      "B. Claw hammer",
+      "C. Rubber mallet only",
+      "D. Sledgehammer only"
+    ],
+    "answer": "A",
+    "explanation": "A ball-peen hammer has a flat face and rounded peen for metal shaping and riveting.",
+    "clues": [
+      {
+        "phrase": "shape a rivet head",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-052",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A fastener must be tightened to a specified torque. Which tool provides measured tightening?",
+    "options": [
+      "A. Torque wrench",
+      "B. Adjustable pliers",
+      "C. Cold chisel",
+      "D. Steel rule"
+    ],
+    "answer": "A",
+    "explanation": "A torque wrench applies a specified tightening torque.",
+    "clues": [
+      {
+        "phrase": "specified torque",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-053",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A worker must smooth burrs on a cut steel bar. Which tool is suitable?",
+    "options": [
+      "A. File",
+      "B. Center punch",
+      "C. Torque wrench",
+      "D. Tin snips"
+    ],
+    "answer": "A",
+    "explanation": "A file removes small amounts of metal to smooth and shape edges.",
+    "clues": [
+      {
+        "phrase": "smooth burrs",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-054",
+    "subjectId": "S25",
+    "topic": "Power machines",
+    "type": "situational",
+    "question": "A shop cuts steel pipes to length using a continuous toothed loop blade. Which machine is suitable?",
+    "options": [
+      "A. Metal-cutting bandsaw",
+      "B. Bench grinder",
+      "C. Pan brake",
+      "D. Bench drill press"
+    ],
+    "answer": "A",
+    "explanation": "A metal-cutting bandsaw uses a continuous toothed blade for bars, pipes, and tubing.",
+    "clues": [
+      {
+        "phrase": "continuous toothed loop blade",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-055",
+    "subjectId": "S25",
+    "topic": "Power machines",
+    "type": "situational",
+    "question": "A machinist turns a round bar into a shaft by rotating the workpiece against a cutting tool. Which machine is used?",
+    "options": [
+      "A. Lathe",
+      "B. Milling machine",
+      "C. Drill press",
+      "D. Pan brake"
+    ],
+    "answer": "A",
+    "explanation": "A lathe rotates the workpiece for turning and facing operations.",
+    "clues": [
+      {
+        "phrase": "rotating the workpiece",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-056",
+    "subjectId": "S25",
+    "topic": "Power machines",
+    "type": "situational",
+    "question": "A machinist cuts a flat slot with a rotating multi-tooth cutter while the workpiece is secured on a table. Which machine is suitable?",
+    "options": [
+      "A. Milling machine",
+      "B. Lathe",
+      "C. Bandsaw",
+      "D. Bench grinder"
+    ],
+    "answer": "A",
+    "explanation": "A milling machine uses a rotating cutter to remove material from a workpiece held on a table.",
+    "clues": [
+      {
+        "phrase": "rotating multi-tooth cutter",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-057",
+    "subjectId": "S25",
+    "topic": "Power machines",
+    "type": "situational",
+    "question": "A large drill bit overheats while drilling hard steel. What adjustment is generally appropriate?",
+    "options": [
+      "A. Reduce spindle speed and use suitable cutting fluid",
+      "B. Increase speed and remove lubricant",
+      "C. Hold the work by hand",
+      "D. Use a blunt bit"
+    ],
+    "answer": "A",
+    "explanation": "Large bits and hard steels generally require lower speeds; cutting fluid cools and lubricates.",
+    "clues": [
+      {
+        "phrase": "large drill bit ... overheats",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-058",
+    "subjectId": "S25",
+    "topic": "Power machines",
+    "type": "situational",
+    "question": "An abrasive wheel has a visible crack. What should the operator do?",
+    "options": [
+      "A. Do not use it; replace with a compatible undamaged wheel",
+      "B. Use it at low pressure",
+      "C. Cover the crack with tape",
+      "D. Run it briefly to test it"
+    ],
+    "answer": "A",
+    "explanation": "A cracked wheel can fail catastrophically and must be replaced.",
+    "clues": [
+      {
+        "phrase": "visible crack",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-059",
+    "subjectId": "S25",
+    "topic": "Sheet metal",
+    "type": "situational",
+    "question": "A worker forms a conical transition from flat sheet. Which development method is generally suitable?",
+    "options": [
+      "A. Radial-line development",
+      "B. Parallel-line development only",
+      "C. Isometric projection",
+      "D. Perspective drawing"
+    ],
+    "answer": "A",
+    "explanation": "Radial-line development is used for conical and pyramidal forms.",
+    "clues": [
+      {
+        "phrase": "conical transition",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-060",
+    "subjectId": "S25",
+    "topic": "Sheet metal",
+    "type": "situational",
+    "question": "A sharp sheet edge is folded back on itself for safer handling and stiffness. What is this fold called?",
+    "options": [
+      "A. Hem",
+      "B. Lap seam",
+      "C. Standing seam",
+      "D. Groove weld"
+    ],
+    "answer": "A",
+    "explanation": "A hem folds the sheet edge back to remove the exposed sharp edge and can stiffen it.",
+    "clues": [
+      {
+        "phrase": "folded back on itself",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-061",
+    "subjectId": "S25",
+    "topic": "Sheet metal",
+    "type": "situational",
+    "question": "A bolted sheet-metal joint needs a washer to reduce local bearing pressure. What does the washer do?",
+    "options": [
+      "A. Spreads load over a larger area",
+      "B. Cuts internal threads",
+      "C. Raises the sheet melting point",
+      "D. Replaces the nut"
+    ],
+    "answer": "A",
+    "explanation": "A washer distributes clamping force over a larger bearing area.",
+    "clues": [
+      {
+        "phrase": "reduce local bearing pressure",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-062",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "Two thin overlapping sheets are joined at points between copper electrodes using current and pressure. Which process is this?",
+    "options": [
+      "A. Resistance spot welding",
+      "B. Gas tungsten arc welding",
+      "C. Shielded metal arc welding",
+      "D. Brazing"
+    ],
+    "answer": "A",
+    "explanation": "Resistance spot welding forms localized weld nuggets using current and pressure between electrodes.",
+    "clues": [
+      {
+        "phrase": "copper electrodes ... overlapping sheets",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-063",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A welder uses a non-consumable tungsten electrode, argon shielding, and a separate filler rod. Which process is performed?",
+    "options": [
+      "A. Gas tungsten arc welding",
+      "B. Gas metal arc welding",
+      "C. Flux-cored arc welding",
+      "D. Submerged arc welding"
+    ],
+    "answer": "A",
+    "explanation": "Gas tungsten arc welding uses a non-consumable tungsten electrode and shielding gas, with optional separate filler.",
+    "clues": [
+      {
+        "phrase": "non-consumable tungsten electrode",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-064",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A welder must make an overhead groove weld. Which position designation applies?",
+    "options": [
+      "A. 4G",
+      "B. 1G",
+      "C. 2G",
+      "D. 3G"
+    ],
+    "answer": "A",
+    "explanation": "The 4G designation identifies the overhead groove-welding position.",
+    "clues": [
+      {
+        "phrase": "overhead groove weld",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-065",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "Inspection reveals an unfilled groove melted into the base metal beside the weld bead. Which defect is present?",
+    "options": [
+      "A. Undercut",
+      "B. Porosity",
+      "C. Slag inclusion",
+      "D. Spatter"
+    ],
+    "answer": "A",
+    "explanation": "Undercut is a groove at the weld toe or root left unfilled.",
+    "clues": [
+      {
+        "phrase": "unfilled groove ... beside the weld",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-066",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A weld bead has not bonded to the side wall of the joint. Which defect describes this?",
+    "options": [
+      "A. Lack of fusion",
+      "B. Excessive reinforcement",
+      "C. Spatter",
+      "D. Undercut"
+    ],
+    "answer": "A",
+    "explanation": "Lack of fusion occurs when weld metal fails to fuse with base metal or a previous pass.",
+    "clues": [
+      {
+        "phrase": "not bonded to the side wall",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-067",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "An electrode package is marked E7018. What storage practice is important?",
+    "options": [
+      "A. Keep it dry and follow manufacturer storage instructions",
+      "B. Soak it before welding",
+      "C. Leave it uncovered in humidity",
+      "D. Remove its coating"
+    ],
+    "answer": "A",
+    "explanation": "Moisture control is important for low-hydrogen electrodes; follow manufacturer storage and conditioning instructions.",
+    "clues": [
+      {
+        "phrase": "E7018",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-068",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A completed weld must be checked for internal flaws without destroying the component. Which method is suitable?",
+    "options": [
+      "A. Ultrasonic testing",
+      "B. Bend testing",
+      "C. Tensile test to failure",
+      "D. Hammer fracture"
+    ],
+    "answer": "A",
+    "explanation": "Ultrasonic testing can detect internal discontinuities without destroying the component.",
+    "clues": [
+      {
+        "phrase": "internal flaws without destroying",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-069",
+    "subjectId": "S25",
+    "topic": "Joining",
+    "type": "situational",
+    "question": "A technician joins electrical wires with filler that melts below about 450°C while base wires remain solid. Which process is used?",
+    "options": [
+      "A. Soldering",
+      "B. Brazing",
+      "C. Fusion welding",
+      "D. Forging"
+    ],
+    "answer": "A",
+    "explanation": "Soldering uses filler below about 450°C without melting the base metals.",
+    "clues": [
+      {
+        "phrase": "below about 450°C",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B4-070",
+    "subjectId": "S25",
+    "topic": "Joining",
+    "type": "situational",
+    "question": "A copper tube is joined to brass using silver-based filler that flows into a close-fitting joint while both base metals remain solid. Which process is used?",
+    "options": [
+      "A. Brazing",
+      "B. Soft soldering",
+      "C. Fusion welding",
+      "D. Crimping"
+    ],
+    "answer": "A",
+    "explanation": "Brazing uses filler above about 450°C but below base-metal melting point; capillary action draws it through a prepared joint.",
+    "clues": [
+      {
+        "phrase": "silver-based filler ... base metals remain solid",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "TD-B4-027",
+    "subjectId": "S25",
+    "topic": "Drafting tools",
+    "type": "situational",
+    "question": "A drafter needs horizontal lines and a guide for triangles. Which instrument rests its head against the board edge?",
+    "options": [
+      "A. T-square",
+      "B. Divider",
+      "C. French curve",
+      "D. Erasing shield"
+    ],
+    "answer": "A",
+    "explanation": "A T-square guides horizontal lines and supports triangles.",
+    "clues": [
+      {
+        "phrase": "horizontal lines ... board edge",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-028",
+    "subjectId": "S25",
+    "topic": "Drafting tools",
+    "type": "situational",
+    "question": "A smooth irregular curve must pass through plotted points and is not circular. Which tool is suitable?",
+    "options": [
+      "A. French curve",
+      "B. Triangular scale",
+      "C. Protractor",
+      "D. T-square"
+    ],
+    "answer": "A",
+    "explanation": "A French curve connects plotted points with a smooth non-circular curve.",
+    "clues": [
+      {
+        "phrase": "irregular curve",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-029",
+    "subjectId": "S25",
+    "topic": "Drafting tools",
+    "type": "situational",
+    "question": "A drafter needs to step off equal distances repeatedly along a line. Which pointed instrument is used?",
+    "options": [
+      "A. Divider",
+      "B. Compass",
+      "C. Technical pen",
+      "D. Drafting lamp"
+    ],
+    "answer": "A",
+    "explanation": "A divider transfers measurements and steps off equal intervals.",
+    "clues": [
+      {
+        "phrase": "step off equal distances",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-030",
+    "subjectId": "S25",
+    "topic": "Drafting tools",
+    "type": "situational",
+    "question": "A drawing requires a circular arc with a fixed center and radius. Which tool should be used?",
+    "options": [
+      "A. Compass",
+      "B. Divider",
+      "C. French curve",
+      "D. Dusting brush"
+    ],
+    "answer": "A",
+    "explanation": "A compass draws circles and arcs from a fixed center.",
+    "clues": [
+      {
+        "phrase": "fixed center and radius",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-031",
+    "subjectId": "S25",
+    "topic": "Drafting materials",
+    "type": "situational",
+    "question": "A permanent drawing must resist moisture and tearing and remain dimensionally stable. Which sheet is best?",
+    "options": [
+      "A. Mylar polyester film",
+      "B. Newsprint",
+      "C. Ordinary tracing paper",
+      "D. Cardboard"
+    ],
+    "answer": "A",
+    "explanation": "Mylar is tear-resistant, moisture-resistant, and dimensionally stable.",
+    "clues": [
+      {
+        "phrase": "resist moisture and tearing",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-032",
+    "subjectId": "S25",
+    "topic": "Drafting tools",
+    "type": "situational",
+    "question": "A student must erase one short line without disturbing nearby lines. Which accessory isolates the area?",
+    "options": [
+      "A. Erasing shield",
+      "B. Triangular scale",
+      "C. Drafting machine",
+      "D. Protractor"
+    ],
+    "answer": "A",
+    "explanation": "An erasing shield protects adjacent lines while a selected area is erased.",
+    "clues": [
+      {
+        "phrase": "without disturbing nearby lines",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-033",
+    "subjectId": "S25",
+    "topic": "Drafting tools",
+    "type": "situational",
+    "question": "A drafter needs standardized cutouts for circles, ellipses, and electrical symbols. Which item is useful?",
+    "options": [
+      "A. Drafting templates",
+      "B. Steel rule",
+      "C. Center punch",
+      "D. Feeler gauge"
+    ],
+    "answer": "A",
+    "explanation": "Drafting templates provide standardized shapes and symbols.",
+    "clues": [
+      {
+        "phrase": "circles, ellipses, and electrical symbols",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-034",
+    "subjectId": "S25",
+    "topic": "Drafting tools",
+    "type": "situational",
+    "question": "A drawing requires precise ink lines in standardized widths. Which instrument is designed for this?",
+    "options": [
+      "A. Technical pen",
+      "B. Divider",
+      "C. Protractor",
+      "D. Drafting lamp"
+    ],
+    "answer": "A",
+    "explanation": "Technical pens have precision nibs in standardized sizes.",
+    "clues": [
+      {
+        "phrase": "standardized widths",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-035",
+    "subjectId": "S25",
+    "topic": "Sheet layout",
+    "type": "situational",
+    "question": "A drawing lacks its title, scale, date, drafter, and sheet number. Which part should be completed?",
+    "options": [
+      "A. Title block",
+      "B. Cutting-plane line",
+      "C. Section hatch",
+      "D. Center line"
+    ],
+    "answer": "A",
+    "explanation": "The title block records drawing identification information.",
+    "clues": [
+      {
+        "phrase": "title, scale, date ... sheet number",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-036",
+    "subjectId": "S25",
+    "topic": "Sheet layout",
+    "type": "situational",
+    "question": "A large object must be represented proportionally on a smaller sheet. Which scale type is required?",
+    "options": [
+      "A. Reduction scale",
+      "B. Enlargement scale",
+      "C. Full-size scale",
+      "D. Perspective view"
+    ],
+    "answer": "A",
+    "explanation": "A reduction scale represents the object smaller than actual size while preserving proportions.",
+    "clues": [
+      {
+        "phrase": "smaller sheet",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-037",
+    "subjectId": "S25",
+    "topic": "Sheet layout",
+    "type": "situational",
+    "question": "A metric dimension of 2.4 meters must be written in millimeters. What is correct?",
+    "options": [
+      "A. 2,400 mm",
+      "B. 240 mm",
+      "C. 24 mm",
+      "D. 24,000 mm"
+    ],
+    "answer": "A",
+    "explanation": "One meter equals 1,000 millimeters; 2.4 m equals 2,400 mm.",
+    "clues": [
+      {
+        "phrase": "2.4 meters ... millimeters",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-038",
+    "subjectId": "S25",
+    "topic": "Sheet layout",
+    "type": "situational",
+    "question": "A component measures 8 inches. What is the equivalent in millimeters using 25.4 mm per inch?",
+    "options": [
+      "A. 203.2 mm",
+      "B. 20.32 mm",
+      "C. 2,032 mm",
+      "D. 80 mm"
+    ],
+    "answer": "A",
+    "explanation": "Eight multiplied by 25.4 equals 203.2 millimeters.",
+    "clues": [
+      {
+        "phrase": "8 inches",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-039",
+    "subjectId": "S25",
+    "topic": "Lettering",
+    "type": "situational",
+    "question": "A technical title needs simple uniform strokes that are easy to read. Which lettering style is suitable?",
+    "options": [
+      "A. Gothic",
+      "B. Roman",
+      "C. Old English",
+      "D. Script"
+    ],
+    "answer": "A",
+    "explanation": "Gothic lettering uses uniform strokes suited to clear technical labels.",
+    "clues": [
+      {
+        "phrase": "uniform strokes",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-040",
+    "subjectId": "S25",
+    "topic": "Lettering",
+    "type": "situational",
+    "question": "A drafter is setting lowercase letter height for a, c, e, m, n, and o. Which guideline is used?",
+    "options": [
+      "A. Waist line",
+      "B. Cap line",
+      "C. Drop line",
+      "D. Base line"
+    ],
+    "answer": "A",
+    "explanation": "The waist line controls the height of these lowercase letters.",
+    "clues": [
+      {
+        "phrase": "lowercase letter height",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-041",
+    "subjectId": "S25",
+    "topic": "Alphabet of lines",
+    "type": "situational",
+    "question": "A drawing must show where an imaginary cut passes through an object and the direction of sight. Which line is used?",
+    "options": [
+      "A. Cutting-plane line",
+      "B. Extension line",
+      "C. Border line",
+      "D. Short-break line"
+    ],
+    "answer": "A",
+    "explanation": "A cutting-plane line identifies the cut location and viewing direction.",
+    "clues": [
+      {
+        "phrase": "imaginary cut ... direction of sight",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-042",
+    "subjectId": "S25",
+    "topic": "Alphabet of lines",
+    "type": "situational",
+    "question": "A sectional view exposes solid material. Which pattern identifies the cut surfaces?",
+    "options": [
+      "A. Parallel section lines",
+      "B. Center lines",
+      "C. Hidden dashes",
+      "D. Border lines"
+    ],
+    "answer": "A",
+    "explanation": "Section lines are thin, parallel hatching on cut material.",
+    "clues": [
+      {
+        "phrase": "cut surfaces",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-043",
+    "subjectId": "S25",
+    "topic": "Alphabet of lines",
+    "type": "situational",
+    "question": "A long uniform pipe is shortened in a drawing using a thin ruled line interrupted by zigzags. Which line is this?",
+    "options": [
+      "A. Long-break line",
+      "B. Short-break line",
+      "C. Leader line",
+      "D. Phantom line"
+    ],
+    "answer": "A",
+    "explanation": "A long-break line shortens long uniform objects such as pipes and beams.",
+    "clues": [
+      {
+        "phrase": "long uniform pipe ... zigzags",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-044",
+    "subjectId": "S25",
+    "topic": "Alphabet of lines",
+    "type": "situational",
+    "question": "A mechanism drawing must show an alternate position of a moving lever. Which line type is suitable?",
+    "options": [
+      "A. Phantom line",
+      "B. Dimension line",
+      "C. Border line",
+      "D. Section line"
+    ],
+    "answer": "A",
+    "explanation": "Phantom lines indicate alternate positions of moving parts.",
+    "clues": [
+      {
+        "phrase": "alternate position",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-045",
+    "subjectId": "S25",
+    "topic": "Geometric construction",
+    "type": "situational",
+    "question": "A student must construct a perpendicular bisector accurately. Which method is correct?",
+    "options": [
+      "A. Draw equal-radius arcs from both endpoints and connect their intersections",
+      "B. Estimate the midpoint by eye",
+      "C. Draw random circles",
+      "D. Use a French curve"
+    ],
+    "answer": "A",
+    "explanation": "Equal-radius arcs intersect above and below the segment; connecting them forms the perpendicular bisector.",
+    "clues": [
+      {
+        "phrase": "perpendicular bisector",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-046",
+    "subjectId": "S25",
+    "topic": "Geometric construction",
+    "type": "situational",
+    "question": "A line segment must be divided into five equal parts. Which method is appropriate?",
+    "options": [
+      "A. Step equal intervals with a divider or slanted construction line",
+      "B. Mark random points",
+      "C. Use a center punch",
+      "D. Draw unequal circles"
+    ],
+    "answer": "A",
+    "explanation": "A divider or equally spaced marks on a slanted construction line transfers equal divisions.",
+    "clues": [
+      {
+        "phrase": "five equal parts",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-047",
+    "subjectId": "S25",
+    "topic": "Geometric construction",
+    "type": "situational",
+    "question": "A drafter constructs an angle bisector. What must it do?",
+    "options": [
+      "A. Divide the angle into two equal angles",
+      "B. Make one angle twice the other",
+      "C. Run parallel to one side",
+      "D. Pass through the sheet center"
+    ],
+    "answer": "A",
+    "explanation": "An angle bisector divides an angle into two equal parts.",
+    "clues": [
+      {
+        "phrase": "two equal angles",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-048",
+    "subjectId": "S25",
+    "topic": "Dimensioning",
+    "type": "situational",
+    "question": "A hole is 12 mm in diameter but is labeled R12. What correction is needed?",
+    "options": [
+      "A. Use the diameter symbol before 12",
+      "B. Keep R because it means diameter",
+      "C. Remove the dimension",
+      "D. Use a degree symbol"
+    ],
+    "answer": "A",
+    "explanation": "The diameter symbol identifies diameter; R identifies radius.",
+    "clues": [
+      {
+        "phrase": "diameter ... R12",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-049",
+    "subjectId": "S25",
+    "topic": "Dimensioning",
+    "type": "situational",
+    "question": "A shaft may vary equally above and below its nominal size. Which tolerance type expresses this?",
+    "options": [
+      "A. Bilateral tolerance",
+      "B. Unilateral tolerance",
+      "C. Leader line",
+      "D. Phantom line"
+    ],
+    "answer": "A",
+    "explanation": "Bilateral tolerance permits positive and negative variation from nominal size.",
+    "clues": [
+      {
+        "phrase": "equally above and below",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-050",
+    "subjectId": "S25",
+    "topic": "Dimensioning",
+    "type": "situational",
+    "question": "A crowded drawing needs clearer dimension placement. Which practice is best?",
+    "options": [
+      "A. Place dimensions outside views where possible and avoid crossings",
+      "B. Put all dimensions through the object",
+      "C. Repeat each value several times",
+      "D. Omit extension lines"
+    ],
+    "answer": "A",
+    "explanation": "Clear dimensions are preferably outside the view with minimal crossings and duplication.",
+    "clues": [
+      {
+        "phrase": "crowded drawing",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-051",
+    "subjectId": "S25",
+    "topic": "Orthographic projection",
+    "type": "situational",
+    "question": "A part is shown in first-angle projection. Where is its top view placed relative to the front view?",
+    "options": [
+      "A. Below the front view",
+      "B. Above the front view",
+      "C. Inside the front view",
+      "D. At an arbitrary angle"
+    ],
+    "answer": "A",
+    "explanation": "In first-angle projection the top view is placed below the front view.",
+    "clues": [
+      {
+        "phrase": "first-angle projection",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-052",
+    "subjectId": "S25",
+    "topic": "Orthographic projection",
+    "type": "situational",
+    "question": "A part is shown in third-angle projection. Where is the right-side view placed?",
+    "options": [
+      "A. To the right of the front view",
+      "B. To the left of the front view",
+      "C. Below the front view",
+      "D. Overlapping the front view"
+    ],
+    "answer": "A",
+    "explanation": "In third-angle projection the right-side view is placed to the right of the front view.",
+    "clues": [
+      {
+        "phrase": "third-angle ... right-side view",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-053",
+    "subjectId": "S25",
+    "topic": "Orthographic projection",
+    "type": "situational",
+    "question": "Which set contains the six principal orthographic views?",
+    "options": [
+      "A. Front, rear, top, bottom, left, and right",
+      "B. Front, perspective, isometric, plan, section, detail",
+      "C. North, south, east, west, up, down",
+      "D. Front, top, one-point, two-point, three-point, oblique"
+    ],
+    "answer": "A",
+    "explanation": "The six principal views are front, rear, top, bottom, left side, and right side.",
+    "clues": [
+      {
+        "phrase": "six principal views",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-054",
+    "subjectId": "S25",
+    "topic": "Sectional views",
+    "type": "situational",
+    "question": "A symmetric housing shows its exterior on one half and internal construction on the other. Which section is suitable?",
+    "options": [
+      "A. Half section",
+      "B. Full section",
+      "C. Broken-out section",
+      "D. Revolved section"
+    ],
+    "answer": "A",
+    "explanation": "A half section combines one half exterior and one half sectional view.",
+    "clues": [
+      {
+        "phrase": "exterior on one half ... internal on the other",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-055",
+    "subjectId": "S25",
+    "topic": "Sectional views",
+    "type": "situational",
+    "question": "A bent cutting plane passes through several internal features in one sectional view. Which section is used?",
+    "options": [
+      "A. Offset section",
+      "B. Half section",
+      "C. Removed section",
+      "D. Auxiliary view"
+    ],
+    "answer": "A",
+    "explanation": "An offset section bends the cutting plane to pass through multiple features.",
+    "clues": [
+      {
+        "phrase": "bent cutting plane",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-056",
+    "subjectId": "S25",
+    "topic": "Sectional views",
+    "type": "situational",
+    "question": "A small local area is removed from a view to reveal a cavity while the rest remains exterior. Which method is used?",
+    "options": [
+      "A. Broken-out section",
+      "B. Full section",
+      "C. First-angle projection",
+      "D. Two-point perspective"
+    ],
+    "answer": "A",
+    "explanation": "A broken-out section exposes a limited local interior area.",
+    "clues": [
+      {
+        "phrase": "small local area is removed",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-057",
+    "subjectId": "S25",
+    "topic": "Pictorial drawings",
+    "type": "situational",
+    "question": "A pictorial drawing has three axes with different angles and different foreshortening scales. Which type is it?",
+    "options": [
+      "A. Trimetric",
+      "B. Isometric",
+      "C. Dimetric",
+      "D. Cabinet oblique"
+    ],
+    "answer": "A",
+    "explanation": "Trimetric uses three different axis angles and scales.",
+    "clues": [
+      {
+        "phrase": "different angles and scales",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-058",
+    "subjectId": "S25",
+    "topic": "Pictorial drawings",
+    "type": "situational",
+    "question": "Two axes share equal angles and scales while the third differs. Which axonometric type is this?",
+    "options": [
+      "A. Dimetric",
+      "B. Trimetric",
+      "C. Isometric",
+      "D. One-point perspective"
+    ],
+    "answer": "A",
+    "explanation": "Dimetric has two equal axes or scales and one different axis.",
+    "clues": [
+      {
+        "phrase": "two axes share equal",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-059",
+    "subjectId": "S25",
+    "topic": "Pictorial drawings",
+    "type": "situational",
+    "question": "A pictorial view keeps the front face true shape and draws depth at full scale. Which oblique method is used?",
+    "options": [
+      "A. Cavalier oblique",
+      "B. Cabinet oblique",
+      "C. Isometric",
+      "D. Two-point perspective"
+    ],
+    "answer": "A",
+    "explanation": "Cavalier oblique uses full-scale depth with a true-shape front face.",
+    "clues": [
+      {
+        "phrase": "depth at full scale",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B4-060",
+    "subjectId": "S25",
+    "topic": "Pictorial drawings",
+    "type": "situational",
+    "question": "A tall building is viewed from a low angle and vertical edges converge toward a third vanishing point. Which perspective is suitable?",
+    "options": [
+      "A. Three-point perspective",
+      "B. One-point perspective",
+      "C. Isometric",
+      "D. Cavalier oblique"
+    ],
+    "answer": "A",
+    "explanation": "Three-point perspective uses three vanishing points and suits tall structures viewed from above or below.",
+    "clues": [
+      {
+        "phrase": "third vanishing point",
+        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "This choice does not match the stated task or technical requirement.",
+      "C": "This choice does not match the stated task or technical requirement.",
+      "D": "This choice does not match the stated task or technical requirement."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 4,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
   }
 ]
