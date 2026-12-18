@@ -288,7 +288,7 @@ function showDraw(id, animate = true) {
 
     $('drawBtn').textContent = hasPack
         ? (id === 'S25'
-            ? 'START RAC BATCH 1 →'
+            ? 'START INDUSTRIAL ARTS REVIEW →'
             : 'START AVAILABLE QUESTIONS →')
         : 'QUESTION PACK COMING SOON';
 
