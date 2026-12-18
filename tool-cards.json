@@ -193,5 +193,38 @@
     "image": "./visuals/ohmmeter-multimeter.svg",
     "alt": "A digital multimeter set to resistance measurement mode.",
     "caption": "A digital multimeter set to resistance measurement mode."
+  },
+  "RAC-B2-004": {
+    "name": "Schrader valve core removal tool",
+    "function": "Removes or installs a service-port valve core while the hose connection remains attached when the tool is designed for that operation.",
+    "uses": "Service-port access during evacuation, recovery, and approved service procedures.",
+    "application": "Confirm refrigerant compatibility and service-port type. Attach the tool securely, isolate or control the valve as specified by the tool maker, remove the core, and reinstall it correctly before disconnecting.",
+    "identify": "A compact service tool with a fitting that connects to a Schrader access port and a retractable core-gripping mechanism.",
+    "safety": "Wear eye protection and refrigerant-rated gloves. Use a tool rated for the system pressure and refrigerant. Never loosen a core directly if the procedure could release refrigerant.",
+    "image": "./visuals/schrader-valve-core-tool.svg",
+    "alt": "Schrader valve core removal tool with a service-port connection and retractable core mechanism.",
+    "caption": "Individual technical illustration of a valve-core removal tool."
+  },
+  "RAC-B2-005": {
+    "name": "Air velocity anemometer",
+    "function": "Measures the speed of moving air, often at supply or return grilles.",
+    "uses": "Checking airflow delivery and comparing air velocity during air-conditioning performance assessment.",
+    "application": "Select the correct probe, allow the reading to stabilize, take readings at representative points across the grille, and follow the instrument's averaging procedure.",
+    "identify": "A handheld meter with a small rotating vane or a probe sensor connected to a digital display.",
+    "safety": "Keep fingers and loose clothing away from a moving vane. Do not insert the probe into moving machinery or electrical enclosures.",
+    "image": "./visuals/anemometer.svg",
+    "alt": "Handheld air velocity anemometer with a vane sensor and digital display.",
+    "caption": "Individual technical illustration of an air velocity anemometer."
+  },
+  "RAC-B2-006": {
+    "name": "Wet- and dry-bulb psychrometer",
+    "function": "Uses dry-bulb and wetted-bulb temperature readings to help determine relative humidity and air condition.",
+    "uses": "Assessing room-air humidity and psychrometric conditions during air-conditioning service.",
+    "application": "Keep the wick clean and properly wetted, expose both sensors to representative moving air, wait for stable readings, and use the correct psychrometric chart or instrument calculation.",
+    "identify": "A pair of temperature sensors or thermometers, one fitted with a wetted wick and water reservoir.",
+    "safety": "Use clean water and keep moisture away from electrical equipment. Handle glass thermometers carefully if the instrument uses them.",
+    "image": "./visuals/psychrometer.svg",
+    "alt": "Wet- and dry-bulb psychrometer with two temperature sensors and a wetted wick.",
+    "caption": "Individual technical illustration of a wet- and dry-bulb psychrometer."
   }
 }
