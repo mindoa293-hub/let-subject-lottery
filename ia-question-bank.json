@@ -2645,11 +2645,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/aluminum-sheet.svg",
-      "alt": "Aluminum sheet stock: Aluminum sheet is lightweight and forms a protective oxide layer.",
-      "caption": "Aluminum sheet stock. Aluminum sheet is lightweight and forms a protective oxide layer."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-004",
@@ -2681,13 +2677,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Brass_Crimp_Fittings.JPG",
-      "alt": "Several brass plumbing crimp fittings shown individually on a neutral surface.",
-      "caption": "Real photograph of brass fittings; the warm gold-colored copper-zinc alloy is visible.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brass_Crimp_Fittings.JPG",
-      "sourceCredit": "Plumberapple — CC BY 3.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-005",
@@ -2827,11 +2817,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/vernier-caliper.svg",
-      "alt": "Vernier caliper: Inside jaws and a depth rod allow internal diameter and depth measurements.",
-      "caption": "Vernier caliper. Inside jaws and a depth rod allow internal diameter and depth measurements."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-009",
@@ -2863,11 +2849,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/center-punch.svg",
-      "alt": "Center punch: A hardened point makes a locating dimple to help prevent a drill bit from wandering.",
-      "caption": "Center punch. A hardened point makes a locating dimple to help prevent a drill bit from wandering."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-010",
@@ -2899,11 +2881,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/aviation-snips.svg",
-      "alt": "Aviation snips: Compound-leverage snips cut thin sheet metal along straight or curved layout lines.",
-      "caption": "Aviation snips. Compound-leverage snips cut thin sheet metal along straight or curved layout lines."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-011",
@@ -2935,11 +2913,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/tap.svg",
-      "alt": "Hand tap: A tap cuts internal screw threads in a prepared hole.",
-      "caption": "Hand tap. A tap cuts internal screw threads in a prepared hole."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-012",
@@ -2971,11 +2945,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/metal-file.svg",
-      "alt": "Metal file: A toothed file removes burrs and smooths the edge of a cut steel bar.",
-      "caption": "Metal file. A toothed file removes burrs and smooths the edge of a cut steel bar."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-013",
@@ -3007,13 +2977,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Worker_uses_a_drill_press_in_a_workshop_to_create_holes_in_metal_plates_for_a_project.jpg",
-      "alt": "A worker operates a bench drill press to drill a metal plate; the drill bit, chuck, worktable, and secured workpiece are visible.",
-      "caption": "Real photograph of a bench drill press being used for metalworking.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Worker_uses_a_drill_press_in_a_workshop_to_create_holes_in_metal_plates_for_a_project.jpg",
-      "sourceCredit": "Nenad Stojković — CC BY 2.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-014",
@@ -3045,13 +3009,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/A_welder_using_an_angle_grinder_to_grind_steel.jpg",
-      "alt": "A worker uses a handheld angle grinder to grind a steel workpiece; the tool and abrasive disc are visible.",
-      "caption": "Real photograph of an angle grinder being used to grind steel.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_welder_using_an_angle_grinder_to_grind_steel.jpg",
-      "sourceCredit": "Adygrafix250 — CC BY-SA 4.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-015",
@@ -3083,11 +3041,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/pan-brake.svg",
-      "alt": "Pan and box brake: A clamping bar and bending leaf fold sheet metal into a straight flange.",
-      "caption": "Pan and box brake. A clamping bar and bending leaf fold sheet metal into a straight flange."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-016",
@@ -3119,11 +3073,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/pop-rivet.svg",
-      "alt": "Blind pop rivet: A blind rivet is set from one side using a pull mandrel.",
-      "caption": "Blind pop rivet. A blind rivet is set from one side using a pull mandrel."
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-017",
@@ -3443,13 +3393,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Drafting_board_with_T_Square.jpg",
-      "alt": "A real drafting board with a wooden T-square and a transparent drafting triangle.",
-      "caption": "Real photograph of a T-square positioned on a drafting board.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Drafting_board_with_T_Square.jpg",
-      "sourceCredit": "Swtpc6800 / Michael Holley — Public domain"
-    }
+    "visual": null
   },
   {
     "id": "TD-B3-002",
@@ -3481,11 +3425,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/french-curve.svg",
-      "alt": "French curve: A variable curve template joins plotted points with a smooth non-circular curve.",
-      "caption": "French curve. A variable curve template joins plotted points with a smooth non-circular curve."
-    }
+    "visual": null
   },
   {
     "id": "TD-B3-003",
@@ -3517,11 +3457,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/divider.svg",
-      "alt": "Drafting divider: Two pointed legs transfer measurements and step off equal intervals.",
-      "caption": "Drafting divider. Two pointed legs transfer measurements and step off equal intervals."
-    }
+    "visual": null
   },
   {
     "id": "TD-B3-004",
@@ -3553,13 +3489,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anker_compass_wide.jpg",
-      "alt": "A real adjustable drafting compass with a pointed center leg and a drawing leg.",
-      "caption": "Real photograph of an adjustable drafting compass.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anker_compass_wide.jpg",
-      "sourceCredit": "Slashme — CC0 1.0"
-    }
+    "visual": null
   },
   {
     "id": "TD-B3-005",
@@ -3591,11 +3521,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/mylar-drafting-film.svg",
-      "alt": "Mylar polyester drafting film: A durable, moisture-resistant polyester sheet supports stable technical drawings.",
-      "caption": "Mylar polyester drafting film. A durable, moisture-resistant polyester sheet supports stable technical drawings."
-    }
+    "visual": null
   },
   {
     "id": "TD-B3-006",
@@ -3627,11 +3553,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/erasing-shield.svg",
-      "alt": "Erasing shield: A thin slotted plate protects nearby lines while a selected area is erased.",
-      "caption": "Erasing shield. A thin slotted plate protects nearby lines while a selected area is erased."
-    }
+    "visual": null
   },
   {
     "id": "TD-B3-007",
@@ -4571,13 +4493,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Brass_Crimp_Fittings.JPG",
-      "alt": "Several brass plumbing crimp fittings shown individually on a neutral surface.",
-      "caption": "Real photograph of brass fittings; the warm gold-colored copper-zinc alloy is visible.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brass_Crimp_Fittings.JPG",
-      "sourceCredit": "Plumberapple — CC BY 3.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-032",
@@ -4609,13 +4525,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/2500A_copper_busbars_in_motor_control_panel.jpg",
-      "alt": "Copper busbars inside an electrical motor control panel.",
-      "caption": "Real photograph of copper busbars used to distribute electrical current.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:2500A_copper_busbars_in_motor_control_panel.jpg",
-      "sourceCredit": "ToT89 — CC BY-SA 4.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-033",
@@ -4678,13 +4588,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Assorted_bar_stock.jpg",
-      "alt": "Assorted metal bar stock stored on a workshop rack.",
-      "caption": "Real photograph of assorted metal bar stock used in metalworking.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Assorted_bar_stock.jpg",
-      "sourceCredit": "Alister 77 — Public domain"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-035",
@@ -4974,11 +4878,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/outside-micrometer.svg",
-      "alt": "Outside micrometer: Frame, anvil, spindle, and thimble measure an external diameter.",
-      "caption": "Outside micrometer. Frame, anvil, spindle, and thimble measure an external diameter."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-044",
@@ -5010,11 +4910,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/try-square.svg",
-      "alt": "Try square: A stock and perpendicular blade check a right angle.",
-      "caption": "Try square. A stock and perpendicular blade check a right angle."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-045",
@@ -5046,11 +4942,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/feeler-gauge.svg",
-      "alt": "Feeler gauge: Thin calibrated leaves measure a narrow clearance between two fitted surfaces.",
-      "caption": "Feeler gauge. Thin calibrated leaves measure a narrow clearance between two fitted surfaces."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-046",
@@ -5082,11 +4974,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/protractor.svg",
-      "alt": "Protractor: A graduated semicircle measures and lays out angles.",
-      "caption": "Protractor. A graduated semicircle measures and lays out angles."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-047",
@@ -5118,11 +5006,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/sheet-metal-gauge-thickness.svg",
-      "alt": "Sheet-metal gauge thickness comparison: A higher gauge number generally represents a thinner sheet.",
-      "caption": "Sheet-metal gauge thickness comparison. A higher gauge number generally represents a thinner sheet."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-048",
@@ -5154,13 +5038,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Bolt_Cutter.jpg",
-      "alt": "A real bolt cutter with long handles, compound pivot, and short cutting jaws.",
-      "caption": "Real photograph of a bolt cutter.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bolt_Cutter.jpg",
-      "sourceCredit": "Daniel R. Blume — CC BY-SA 2.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-049",
@@ -5192,13 +5070,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Taper-Pin-Reamer-Straight-Flute.jpg",
-      "alt": "A real straight-flute taper-pin reamer with cutting flutes and a straight shank.",
-      "caption": "Real photograph of a hand reamer.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Taper-Pin-Reamer-Straight-Flute.jpg",
-      "sourceCredit": "PaulStefanik — CC BY-SA 4.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-050",
@@ -5230,11 +5102,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/tap.svg",
-      "alt": "Hand tap: Cutting flutes and threads form internal screw threads in a prepared hole.",
-      "caption": "Hand tap. Cutting flutes and threads form internal screw threads in a prepared hole."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-051",
@@ -5266,11 +5134,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/ball-peen-hammer.svg",
-      "alt": "Ball-peen hammer: The flat face and rounded peen shape metal and form rivet heads.",
-      "caption": "Ball-peen hammer. The flat face and rounded peen shape metal and form rivet heads."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-052",
@@ -5302,11 +5166,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/torque-wrench.svg",
-      "alt": "Torque wrench: A calibrated handle and head apply a specified tightening torque.",
-      "caption": "Torque wrench. A calibrated handle and head apply a specified tightening torque."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-053",
@@ -5338,11 +5198,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/metal-file.svg",
-      "alt": "Metal file: A toothed file removes small amounts of metal to smooth burrs.",
-      "caption": "Metal file. A toothed file removes small amounts of metal to smooth burrs."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-054",
@@ -5374,13 +5230,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Metal_cutting_bandsaw_%2801%29_mod1.jpg",
-      "alt": "A horizontal metal-cutting bandsaw with a continuous blade and workpiece vise.",
-      "caption": "Real photograph of a horizontal metal-cutting bandsaw.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metal_cutting_bandsaw_(01)_mod1.jpg",
-      "sourceCredit": "S.J. de Waard — CC BY 2.5"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-055",
@@ -5412,13 +5262,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Metalworking_lathe.jpg",
-      "alt": "A real metalworking lathe showing the chuck, rotating work area, carriage, and cutting tool.",
-      "caption": "Real photograph of a metalworking lathe.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metalworking_lathe.jpg",
-      "sourceCredit": "Jakub Rychecký — CC BY 2.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-056",
@@ -5450,11 +5294,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/milling-machine.svg",
-      "alt": "Milling machine: A rotating multi-tooth cutter removes material from a secured workpiece.",
-      "caption": "Milling machine. A rotating multi-tooth cutter removes material from a secured workpiece."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-057",
@@ -5486,13 +5326,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Worker_uses_a_drill_press_in_a_workshop_to_create_holes_in_metal_plates_for_a_project.jpg",
-      "alt": "A worker operates a bench drill press to drill a metal plate; the drill bit, chuck, worktable, and secured workpiece are visible.",
-      "caption": "Real photograph of a bench drill press being used for metalworking.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Worker_uses_a_drill_press_in_a_workshop_to_create_holes_in_metal_plates_for_a_project.jpg",
-      "sourceCredit": "Nenad Stojković — CC BY 2.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-058",
@@ -5524,11 +5358,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/cracked-grinding-wheel.svg",
-      "alt": "Cracked abrasive wheel inspection: A cracked wheel must be removed from service and never run as a test.",
-      "caption": "Cracked abrasive wheel inspection. A cracked wheel must be removed from service and never run as a test."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-059",
@@ -5848,11 +5678,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "./visuals/e7018-low-hydrogen-electrode.svg",
-      "alt": "E7018 low-hydrogen welding electrode: The flux coating on a low-hydrogen electrode must be kept dry.",
-      "caption": "E7018 low-hydrogen welding electrode. The flux coating on a low-hydrogen electrode must be kept dry."
-    }
+    "visual": null
   },
   {
     "id": "MW-B4-068",
@@ -5992,13 +5818,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Drafting_board_with_T_Square.jpg",
-      "alt": "A real drafting board with a wooden T-square and a transparent drafting triangle.",
-      "caption": "Real photograph of a T-square positioned on a drafting board.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Drafting_board_with_T_Square.jpg",
-      "sourceCredit": "Swtpc6800 / Michael Holley — Public domain"
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-028",
@@ -6030,13 +5850,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/French_Curve_Drafting_Set_%2830245400663%29.jpg",
-      "alt": "A real transparent French curve drafting template photographed separately on a white background.",
-      "caption": "Real photograph of a French curve template.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:French_Curve_Drafting_Set_(30245400663).jpg",
-      "sourceCredit": "Central Intelligence Agency — public domain"
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-029",
@@ -6068,11 +5882,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/divider.svg",
-      "alt": "Drafting divider: Two pointed legs transfer measurements and step off equal intervals.",
-      "caption": "Drafting divider. Two pointed legs transfer measurements and step off equal intervals."
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-030",
@@ -6104,13 +5914,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anker_compass_wide.jpg",
-      "alt": "A real adjustable drafting compass with a pointed center leg and a drawing leg.",
-      "caption": "Real photograph of an adjustable drafting compass.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Anker_compass_wide.jpg",
-      "sourceCredit": "Slashme — CC0 1.0"
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-031",
@@ -6142,11 +5946,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/mylar-drafting-film.svg",
-      "alt": "Mylar polyester drafting film: A durable, moisture-resistant polyester sheet supports stable technical drawings.",
-      "caption": "Mylar polyester drafting film. A durable, moisture-resistant polyester sheet supports stable technical drawings."
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-032",
@@ -6178,11 +5978,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/erasing-shield.svg",
-      "alt": "Erasing shield: A thin slotted plate protects nearby lines while a selected area is erased.",
-      "caption": "Erasing shield. A thin slotted plate protects nearby lines while a selected area is erased."
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-033",
@@ -6214,11 +6010,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/drafting-templates.svg",
-      "alt": "Drafting templates: Standard cutouts guide repeated circles, ellipses, and symbols.",
-      "caption": "Drafting templates. Standard cutouts guide repeated circles, ellipses, and symbols."
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-034",
@@ -6250,11 +6042,7 @@
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Technical Drafting",
-    "visual": {
-      "src": "./visuals/technical-pen.svg",
-      "alt": "Technical pen: A precision tubular nib produces consistent ink lines.",
-      "caption": "Technical pen. A precision tubular nib produces consistent ink lines."
-    }
+    "visual": null
   },
   {
     "id": "TD-B4-035",
