@@ -2338,5 +2338,1555 @@
     "source": "RAC Complete Handout, section 11.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "MW-B3-001",
+    "subjectId": "S25",
+    "topic": "Safety",
+    "type": "situational",
+    "question": "A learner is about to grind a steel bracket. The grinder has its guard removed, although the learner is wearing a face shield. What should the instructor require before work begins?",
+    "options": [
+      "A. Begin because the face shield replaces the guard",
+      "B. Reinstall the correct guard and inspect the wheel before use",
+      "C. Stand farther away and increase pressure",
+      "D. Ask a classmate to hold the bracket by hand"
+    ],
+    "answer": "B",
+    "explanation": "Personal protective equipment does not replace machine guarding. The guard must be installed, and the wheel inspected and used according to the machine instructions.",
+    "clues": [
+      {
+        "phrase": "guard removed",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A face shield protects the user but does not replace the machine guard.",
+      "C": "Distance does not correct an unsafe machine setup.",
+      "D": "The work must be secured with an appropriate holding method, not held by hand near the wheel."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-002",
+    "subjectId": "S25",
+    "topic": "Safety",
+    "type": "situational",
+    "question": "During gas welding, a learner suspects a leak at a hose connection. Which action is safest?",
+    "options": [
+      "A. Test the connection with a lit match",
+      "B. Tighten the fitting while the torch is burning",
+      "C. Shut down safely and use an approved soapy-water leak test",
+      "D. Ignore the smell if the flame remains stable"
+    ],
+    "answer": "C",
+    "explanation": "Gas connections are checked with soapy water or an approved leak-detection solution, never with a flame. Follow the shutdown procedure before inspection.",
+    "clues": [
+      {
+        "phrase": "suspects a leak",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A flame can ignite escaping fuel gas.",
+      "B": "Working on a leaking connection with a live torch is dangerous.",
+      "D": "A stable flame does not prove the connection is leak-free."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-003",
+    "subjectId": "S25",
+    "topic": "Metals and alloys",
+    "type": "situational",
+    "question": "A fabricator needs a light sheet for an outdoor equipment cover that resists corrosion without adding much weight. Which material is the best initial choice?",
+    "options": [
+      "A. Aluminum sheet",
+      "B. Thick cast iron plate",
+      "C. High-carbon tool steel",
+      "D. Uncoated mild steel"
+    ],
+    "answer": "A",
+    "explanation": "Aluminum is relatively lightweight and naturally forms a protective oxide layer, making it a useful choice for many outdoor covers. Design and environment still determine the final alloy and finish.",
+    "clues": [
+      {
+        "phrase": "light sheet ... outdoor ... resists corrosion",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Cast iron is heavy and brittle for a light cover.",
+      "C": "High-carbon tool steel is unnecessary and not selected for this combination of properties.",
+      "D": "Uncoated mild steel is more vulnerable to rust."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-004",
+    "subjectId": "S25",
+    "topic": "Metals and alloys",
+    "type": "situational",
+    "question": "A student is asked to identify a brass fitting during stock inspection. Which composition should the student expect?",
+    "options": [
+      "A. Copper and zinc",
+      "B. Copper and tin",
+      "C. Iron and carbon",
+      "D. Aluminum and magnesium"
+    ],
+    "answer": "A",
+    "explanation": "Brass is a copper-zinc alloy. Bronze is commonly copper-tin, while steel is primarily iron with controlled carbon.",
+    "clues": [
+      {
+        "phrase": "brass fitting",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Copper and tin describes common bronze.",
+      "C": "Iron and carbon describes carbon steel.",
+      "D": "This is an aluminum alloy family, not brass."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-005",
+    "subjectId": "S25",
+    "topic": "Mechanical properties",
+    "type": "situational",
+    "question": "A metal strip must be drawn through a die to produce a fine wire without breaking. Which property is most important?",
+    "options": [
+      "A. Malleability",
+      "B. Ductility",
+      "C. Brittleness",
+      "D. Sonority"
+    ],
+    "answer": "B",
+    "explanation": "Ductility is the ability to undergo tensile deformation and be drawn into wire. Malleability refers to forming under compressive force, such as hammering into sheet.",
+    "clues": [
+      {
+        "phrase": "drawn through a die ... wire",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Malleability is associated with forming sheets under compression.",
+      "C": "Brittleness means fracture with little deformation.",
+      "D": "Sonority is the ability to produce a ringing sound when struck."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-006",
+    "subjectId": "S25",
+    "topic": "Heat treatment",
+    "type": "situational",
+    "question": "A hardened chisel is too brittle and chips during use. Which follow-up heat treatment should be selected to improve toughness while retaining useful hardness?",
+    "options": [
+      "A. Annealing before any other step",
+      "B. Tempering below the critical temperature",
+      "C. Requenching in the fastest medium",
+      "D. Galvanizing the cutting edge"
+    ],
+    "answer": "B",
+    "explanation": "Tempering is performed after hardening. Reheating below the critical temperature reduces brittleness and improves toughness.",
+    "clues": [
+      {
+        "phrase": "hardened ... too brittle and chips",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Annealing softens metal and is not the usual post-hardening treatment in this situation.",
+      "C": "A faster quench can increase brittleness and cracking risk.",
+      "D": "Galvanizing is a zinc coating, not a heat treatment."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-007",
+    "subjectId": "S25",
+    "topic": "Heat treatment",
+    "type": "situational",
+    "question": "A machinist wants to soften a steel part and improve its workability before further machining. Which process is most appropriate?",
+    "options": [
+      "A. Annealing with slow cooling",
+      "B. Quenching in water",
+      "C. Case hardening",
+      "D. Cold working"
+    ],
+    "answer": "A",
+    "explanation": "Annealing involves heating to the appropriate temperature and cooling slowly. It generally softens steel and improves ductility and workability.",
+    "clues": [
+      {
+        "phrase": "soften ... before further machining",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Water quenching rapidly hardens suitable steels and may increase brittleness.",
+      "C": "Case hardening makes the surface hard while retaining a tougher core.",
+      "D": "Cold working generally increases strength and hardness."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-008",
+    "subjectId": "S25",
+    "topic": "Measuring and layout",
+    "type": "situational",
+    "question": "A technician must measure the inside diameter of a metal tube and then determine its depth. Which instrument can perform both measurements with the appropriate jaws and depth rod?",
+    "options": [
+      "A. Vernier caliper",
+      "B. Steel try square",
+      "C. Feeler gauge",
+      "D. Center punch"
+    ],
+    "answer": "A",
+    "explanation": "A vernier caliper has outside jaws, inside jaws, and a depth rod, allowing several dimensional measurements.",
+    "clues": [
+      {
+        "phrase": "inside diameter ... depth",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A try square checks a right angle.",
+      "C": "A feeler gauge measures small clearances.",
+      "D": "A center punch makes a locating dimple."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-009",
+    "subjectId": "S25",
+    "topic": "Measuring and layout",
+    "type": "situational",
+    "question": "A drill bit repeatedly wanders from the marked center when starting a hole in a steel plate. Which preparation best reduces this problem?",
+    "options": [
+      "A. Make a small locating dimple with a center punch",
+      "B. Polish the entire plate with a file",
+      "C. Use a feeler gauge to mark the center",
+      "D. Begin drilling at the highest available speed"
+    ],
+    "answer": "A",
+    "explanation": "A center punch creates a small dimple that helps locate the drill point and reduces wandering at the start.",
+    "clues": [
+      {
+        "phrase": "drill bit ... wanders from the marked center",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Polishing does not create a locating point.",
+      "C": "A feeler gauge measures gaps and is not used to punch a drill location.",
+      "D": "High speed does not correct poor starting location and may be inappropriate for the material and bit."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-010",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A worker must cut a thin galvanized sheet along a curved layout line. Which hand tool is designed for this task?",
+    "options": [
+      "A. Aviation snips",
+      "B. Cold chisel",
+      "C. Bolt cutter",
+      "D. Ball-peen hammer"
+    ],
+    "answer": "A",
+    "explanation": "Aviation snips use compound leverage to cut thin sheet metal. The appropriate snip direction and blade condition should match the curve and material.",
+    "clues": [
+      {
+        "phrase": "thin ... sheet along a curved layout line",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A cold chisel is struck to shear or chip material, not to make controlled sheet-metal curves.",
+      "C": "Bolt cutters are for thicker rods, chains, and bolts.",
+      "D": "A hammer shapes or strikes metal but does not shear a sheet along a curve."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-011",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A maintenance worker needs to cut an internal thread in a drilled hole so a bolt can be screwed into the component. Which tool is required?",
+    "options": [
+      "A. Die",
+      "B. Tap",
+      "C. Reamer",
+      "D. Divider"
+    ],
+    "answer": "B",
+    "explanation": "A tap cuts internal threads in a prepared hole. A die cuts external threads on a rod or bolt.",
+    "clues": [
+      {
+        "phrase": "internal thread in a drilled hole",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A die cuts external threads.",
+      "C": "A reamer finishes or enlarges a hole to improve size and finish.",
+      "D": "A divider transfers measurements and steps off distances."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-012",
+    "subjectId": "S25",
+    "topic": "Hand tools",
+    "type": "situational",
+    "question": "A mechanic must remove a burr and smooth the edge of a freshly cut steel bar. Which tool is most appropriate?",
+    "options": [
+      "A. File",
+      "B. Center punch",
+      "C. Torque wrench",
+      "D. Tin snips"
+    ],
+    "answer": "A",
+    "explanation": "A file removes small amounts of material to smooth edges and shape surfaces. The work should be secured and the file fitted with a proper handle.",
+    "clues": [
+      {
+        "phrase": "remove a burr and smooth the edge",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A center punch makes a locating mark.",
+      "C": "A torque wrench applies controlled tightening torque.",
+      "D": "Tin snips cut thin sheet metal."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-013",
+    "subjectId": "S25",
+    "topic": "Power tools",
+    "type": "situational",
+    "question": "A learner is drilling a large hole in thick steel using a bench drill press. The drill overheats and squeals. Which adjustment is most appropriate?",
+    "options": [
+      "A. Increase spindle speed and remove cutting fluid",
+      "B. Reduce spindle speed, use suitable cutting fluid, and clamp the work",
+      "C. Hold the work firmly by hand",
+      "D. Push harder until the bit cuts through"
+    ],
+    "answer": "B",
+    "explanation": "Large drill bits and hard steels generally require lower speed. Cutting fluid helps cool and lubricate, and the work must be clamped securely.",
+    "clues": [
+      {
+        "phrase": "large hole ... thick steel ... overheats and squeals",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Higher speed and no lubrication can worsen heat and wear.",
+      "C": "The workpiece must be secured, not held by hand.",
+      "D": "Excessive feed pressure can damage the bit or work and create a safety hazard."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-014",
+    "subjectId": "S25",
+    "topic": "Power tools",
+    "type": "situational",
+    "question": "An angle grinder begins vibrating strongly after a learner installs an abrasive cutting disc. What should happen next?",
+    "options": [
+      "A. Continue but hold the grinder tighter",
+      "B. Increase speed to stabilize the disc",
+      "C. Stop, isolate the tool, and inspect or replace the damaged or unsuitable disc",
+      "D. Remove the guard to reduce vibration"
+    ],
+    "answer": "C",
+    "explanation": "Abnormal vibration may indicate a damaged, incorrectly mounted, or unsuitable disc. Stop and isolate the grinder before inspection; never remove the guard to compensate.",
+    "clues": [
+      {
+        "phrase": "vibrating strongly",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "Holding tighter does not remove the cause and exposes the user to risk.",
+      "B": "Increasing speed can worsen disc failure risk.",
+      "D": "The guard must remain in place."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-015",
+    "subjectId": "S25",
+    "topic": "Sheet metal",
+    "type": "situational",
+    "question": "A sheet-metal worker needs to fold a long, straight flange along a marked line with a crisp bend. Which machine is intended for this operation?",
+    "options": [
+      "A. Pan and box brake",
+      "B. Bench grinder",
+      "C. Drill press",
+      "D. Metal-cutting bandsaw"
+    ],
+    "answer": "A",
+    "explanation": "A pan and box brake clamps sheet metal and bends it along a straight line to form flanges, angles, and box shapes.",
+    "clues": [
+      {
+        "phrase": "fold a long, straight flange",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A bench grinder abrades and sharpens material.",
+      "C": "A drill press produces holes.",
+      "D": "A bandsaw cuts stock rather than forming a flange."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-016",
+    "subjectId": "S25",
+    "topic": "Sheet metal",
+    "type": "situational",
+    "question": "A worker must make a permanent joint between two overlapping thin sheets, accessible from only one side. Which fastener is most suitable?",
+    "options": [
+      "A. Blind (pop) rivet",
+      "B. Ordinary loose washer",
+      "C. Wood screw",
+      "D. Split pin"
+    ],
+    "answer": "A",
+    "explanation": "A blind rivet can be installed from one side and forms a permanent mechanical joint when set with the proper rivet tool.",
+    "clues": [
+      {
+        "phrase": "accessible from only one side",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A washer distributes load but does not fasten the sheets by itself.",
+      "C": "A wood screw is not the specified sheet-metal fastening solution.",
+      "D": "A split pin is used to retain compatible pins or nuts, not join sheet panels."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-017",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A learner is joining two steel plates with a flux-coated consumable electrode and a manually maintained electric arc. Which process is being used?",
+    "options": [
+      "A. Shielded metal arc welding",
+      "B. Gas tungsten arc welding",
+      "C. Resistance spot welding",
+      "D. Submerged arc welding"
+    ],
+    "answer": "A",
+    "explanation": "Shielded metal arc welding uses a consumable flux-coated electrode. The flux provides shielding and forms slag over the weld.",
+    "clues": [
+      {
+        "phrase": "flux-coated consumable electrode",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Gas tungsten arc welding uses a non-consumable tungsten electrode and shielding gas.",
+      "C": "Resistance spot welding joins overlapping sheets using current and electrode pressure.",
+      "D": "Submerged arc welding buries the arc under granular flux and is generally mechanized."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-018",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A welder is working outdoors with a continuously fed hollow wire electrode containing flux. The process is selected because it can operate without an external shielding gas when using the self-shielded wire. Which process is described?",
+    "options": [
+      "A. Flux-cored arc welding",
+      "B. Gas metal arc welding with solid wire",
+      "C. Gas tungsten arc welding",
+      "D. Soldering"
+    ],
+    "answer": "A",
+    "explanation": "Flux-cored arc welding uses tubular wire filled with flux. Some wires are self-shielded, while others require external shielding gas.",
+    "clues": [
+      {
+        "phrase": "hollow wire ... self-shielded",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Gas metal arc welding normally uses solid wire and external shielding gas.",
+      "C": "Gas tungsten arc welding uses a tungsten electrode.",
+      "D": "Soldering melts a low-temperature filler and does not use an arc welding wire."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-019",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A visual inspection finds small rounded cavities on the surface of a completed weld. The welder also reports unstable shielding gas flow. Which defect is most likely?",
+    "options": [
+      "A. Porosity",
+      "B. Undercut",
+      "C. Overlap",
+      "D. Incomplete penetration"
+    ],
+    "answer": "A",
+    "explanation": "Porosity consists of gas pockets trapped in the weld metal. Inadequate shielding, contamination, or poor gas flow can contribute.",
+    "clues": [
+      {
+        "phrase": "rounded cavities ... unstable shielding gas flow",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Undercut is a groove melted into the base metal beside the weld and left unfilled.",
+      "C": "Overlap is weld metal rolling over the base metal without proper fusion.",
+      "D": "Incomplete penetration means the weld does not reach the root of the joint."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-020",
+    "subjectId": "S25",
+    "topic": "Welding",
+    "type": "situational",
+    "question": "A welded joint must be checked for a surface-breaking crack on a clean, nonporous aluminum component. Which nondestructive test is appropriate?",
+    "options": [
+      "A. Liquid penetrant testing",
+      "B. Magnetic particle testing",
+      "C. Spark test",
+      "D. Hardness file test"
+    ],
+    "answer": "A",
+    "explanation": "Liquid penetrant testing can reveal surface-breaking flaws on clean, nonporous materials, including nonmagnetic metals such as aluminum.",
+    "clues": [
+      {
+        "phrase": "surface-breaking crack ... aluminum",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Magnetic particle testing requires a ferromagnetic material.",
+      "C": "A spark test is a rough material-identification method, not a weld crack test.",
+      "D": "A file test gives a rough indication of hardness, not a crack inspection."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-021",
+    "subjectId": "S25",
+    "topic": "Joining processes",
+    "type": "situational",
+    "question": "A refrigeration workshop must join copper tubing to a brass fitting. The process uses a silver-based filler that melts above 450°C while the base metals remain solid. Which process is appropriate?",
+    "options": [
+      "A. Brazing",
+      "B. Soft soldering",
+      "C. Fusion welding",
+      "D. Mechanical crimping"
+    ],
+    "answer": "A",
+    "explanation": "Brazing uses a filler metal that melts above about 450°C but below the melting point of the base metals. Suitable flux helps prevent oxidation and promotes flow.",
+    "clues": [
+      {
+        "phrase": "silver-based filler ... above 450°C",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Soldering uses a filler that melts below about 450°C.",
+      "C": "Fusion welding melts and fuses the base metals.",
+      "D": "Crimping is a mechanical deformation joint, not the described filler-metal process."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-022",
+    "subjectId": "S25",
+    "topic": "Casting and forging",
+    "type": "situational",
+    "question": "A manufacturer needs a large, relatively simple metal casting at low tooling cost. Fine surface detail is not the priority. Which process is a reasonable choice?",
+    "options": [
+      "A. Sand casting",
+      "B. Investment casting",
+      "C. High-pressure die casting",
+      "D. Precision turning"
+    ],
+    "answer": "A",
+    "explanation": "Sand casting is versatile and comparatively inexpensive, making it suitable for many large or less intricate castings.",
+    "clues": [
+      {
+        "phrase": "large ... low tooling cost ... fine detail is not priority",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Investment casting is selected when fine detail and complex shapes justify its cost.",
+      "C": "Die casting uses steel dies and high pressure, commonly for smaller non-ferrous parts and higher production.",
+      "D": "Turning is a machining process, not casting."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-023",
+    "subjectId": "S25",
+    "topic": "Casting and forging",
+    "type": "situational",
+    "question": "A solid steel shaft must be shaped by compressive force rather than poured into a mold. Which manufacturing process is being described?",
+    "options": [
+      "A. Forging",
+      "B. Sand casting",
+      "C. Electroplating",
+      "D. Soldering"
+    ],
+    "answer": "A",
+    "explanation": "Forging shapes solid metal through compressive forces, either hot or cold, using suitable dies or tools.",
+    "clues": [
+      {
+        "phrase": "solid steel shaft ... compressive force",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Casting pours molten metal into a mold cavity.",
+      "C": "Electroplating deposits a thin metal coating using electric current.",
+      "D": "Soldering joins parts using a low-melting filler."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "MW-B3-024",
+    "subjectId": "S25",
+    "topic": "Maintenance",
+    "type": "situational",
+    "question": "A steel frame outdoors shows deep localized cavities where moisture collects beneath washers. Which corrosion form best describes this damage?",
+    "options": [
+      "A. Pitting or crevice corrosion",
+      "B. Uniform corrosion only",
+      "C. Fatigue without corrosion",
+      "D. Work hardening"
+    ],
+    "answer": "A",
+    "explanation": "Pitting creates localized cavities; crevice corrosion occurs in shielded areas where moisture or contaminants are trapped, such as beneath washers.",
+    "clues": [
+      {
+        "phrase": "deep localized cavities ... beneath washers",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Uniform corrosion affects a broad exposed surface relatively evenly.",
+      "C": "Fatigue cracking results from repeated loading, not localized corrosion cavities.",
+      "D": "Work hardening occurs through plastic deformation, not corrosion."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Metalworks Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Metalworks"
+  },
+  {
+    "id": "TD-B3-001",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A drafter needs a long horizontal reference line and a guide for triangles on a drawing board. Which instrument should be positioned against the board edge?",
+    "options": [
+      "A. T-square",
+      "B. Divider",
+      "C. French curve",
+      "D. Erasing shield"
+    ],
+    "answer": "A",
+    "explanation": "A T-square uses its head against the board edge to guide horizontal lines and support triangles for vertical and inclined lines.",
+    "clues": [
+      {
+        "phrase": "long horizontal reference line",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A divider transfers distances and steps off equal intervals.",
+      "C": "A French curve connects irregular curved points.",
+      "D": "An erasing shield isolates a small area during erasing."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-002",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A student must draw a smooth irregular curve through several plotted points that do not form a circle or constant-radius arc. Which tool is most suitable?",
+    "options": [
+      "A. French curve",
+      "B. Triangular scale",
+      "C. Protractor",
+      "D. T-square"
+    ],
+    "answer": "A",
+    "explanation": "A French curve has varying curved edges that help connect plotted points smoothly when a compass cannot produce the required curve.",
+    "clues": [
+      {
+        "phrase": "irregular curve through several plotted points",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A triangular scale reads drawing dimensions at a chosen scale.",
+      "C": "A protractor measures or lays out angles.",
+      "D": "A T-square guides straight horizontal lines."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-003",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A drafter needs to transfer a measured distance repeatedly along a line without reading the ruler each time. Which instrument is designed for this?",
+    "options": [
+      "A. Divider",
+      "B. Compass",
+      "C. Technical pen",
+      "D. Drafting lamp"
+    ],
+    "answer": "A",
+    "explanation": "A divider has two pointed legs and is used to transfer measurements, step off equal distances, and divide lines.",
+    "clues": [
+      {
+        "phrase": "transfer a measured distance repeatedly",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A compass draws circles and arcs using a needle and pencil or pen leg.",
+      "C": "A technical pen produces controlled ink lines.",
+      "D": "A drafting lamp provides task lighting."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-004",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A drawing requires a true circular arc with a fixed center and radius. Which tool should the drafter use?",
+    "options": [
+      "A. Compass",
+      "B. Divider",
+      "C. French curve",
+      "D. Dusting brush"
+    ],
+    "answer": "A",
+    "explanation": "A compass has a needle leg and a pencil or pen leg and is designed to draw circles and arcs from a fixed center.",
+    "clues": [
+      {
+        "phrase": "fixed center and radius",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A divider transfers distances with two needle points but does not draw a pencil arc.",
+      "C": "A French curve is for irregular curves.",
+      "D": "A dusting brush removes crumbs from the drawing sheet."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-005",
+    "subjectId": "S25",
+    "topic": "Tools and materials",
+    "type": "situational",
+    "question": "A drafter is preparing a permanent archive drawing for a humid workshop. The sheet must resist tearing and remain dimensionally stable. Which material best meets the need?",
+    "options": [
+      "A. Mylar polyester film",
+      "B. Thin newsprint",
+      "C. Ordinary tracing paper",
+      "D. Reused cardboard"
+    ],
+    "answer": "A",
+    "explanation": "Mylar polyester film is tear-resistant, moisture-resistant, and dimensionally stable, making it useful for durable archival drawings.",
+    "clues": [
+      {
+        "phrase": "permanent archive ... humid workshop",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Newsprint is fragile and dimensionally unstable.",
+      "C": "Tracing paper is translucent but less durable for this requirement.",
+      "D": "Cardboard is not a standard dimensionally stable drafting medium."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-006",
+    "subjectId": "S25",
+    "topic": "Tools and materials",
+    "type": "situational",
+    "question": "A student has to remove one pencil line without disturbing adjacent construction lines. Which tool should be used with a suitable eraser?",
+    "options": [
+      "A. Erasing shield",
+      "B. Triangular scale",
+      "C. Drafting machine",
+      "D. Protractor"
+    ],
+    "answer": "A",
+    "explanation": "An erasing shield has slots and openings that isolate the exact area to be erased and protect nearby lines.",
+    "clues": [
+      {
+        "phrase": "without disturbing adjacent construction lines",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A scale measures drawing lengths.",
+      "C": "A drafting machine guides drawing instruments and angles.",
+      "D": "A protractor measures angles."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-007",
+    "subjectId": "S25",
+    "topic": "Sheet layout and scales",
+    "type": "situational",
+    "question": "A floor plan must show a 5 m wall as 100 mm on paper. Which drawing scale does this represent?",
+    "options": [
+      "A. 1:5",
+      "B. 1:50",
+      "C. 1:100",
+      "D. 5:1"
+    ],
+    "answer": "B",
+    "explanation": "Convert 5 m to 5,000 mm. The ratio 100:5,000 simplifies to 1:50, so the drawing is a 1:50 reduction.",
+    "clues": [
+      {
+        "phrase": "5 m ... 100 mm",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A 1:5 scale would show 5,000 mm as 1,000 mm.",
+      "C": "A 1:100 scale would show 5,000 mm as 50 mm.",
+      "D": "A 5:1 scale enlarges rather than reduces."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-008",
+    "subjectId": "S25",
+    "topic": "Sheet layout and scales",
+    "type": "situational",
+    "question": "A student must prepare a sheet one size larger than A3 while retaining the ISO A-series proportions. Which paper size should be selected?",
+    "options": [
+      "A. A2",
+      "B. A4",
+      "C. A5",
+      "D. A0"
+    ],
+    "answer": "A",
+    "explanation": "A2 is the next larger ISO A-series size above A3. Each adjacent size doubles or halves the area while preserving the same aspect ratio.",
+    "clues": [
+      {
+        "phrase": "one size larger than A3",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A4 is smaller than A3.",
+      "C": "A5 is smaller than A4 and A3.",
+      "D": "A0 is much larger and is not the next size above A3."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-009",
+    "subjectId": "S25",
+    "topic": "Sheet layout and scales",
+    "type": "situational",
+    "question": "A detail drawing is much smaller than the actual component, but the drafter wants the builder to read actual dimensions directly from the dimension annotations. What should the drafter do?",
+    "options": [
+      "A. State the drawing scale and provide the required numerical dimensions; do not rely on measuring the print",
+      "B. Omit dimensions because the scale is printed",
+      "C. Change every dimension to match the paper length",
+      "D. Use a perspective view instead of dimensions"
+    ],
+    "answer": "A",
+    "explanation": "The scale communicates the proportional relationship, but manufacturing dimensions must be stated numerically. Printed drawings may be resized, so dimensions should not be taken by measuring the paper.",
+    "clues": [
+      {
+        "phrase": "builder to read actual dimensions directly",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Scale alone is not a substitute for required dimensions.",
+      "C": "Changing dimension values to paper lengths would misstate the part size.",
+      "D": "Perspective views are not a replacement for dimensioned working drawings."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-010",
+    "subjectId": "S25",
+    "topic": "Pencil grades and lettering",
+    "type": "situational",
+    "question": "A drafter wants very light initial construction lines that can be erased easily after the final object lines are completed. Which pencil grade is most appropriate?",
+    "options": [
+      "A. 6H",
+      "B. 6B",
+      "C. 2B",
+      "D. Soft charcoal"
+    ],
+    "answer": "A",
+    "explanation": "Hard pencil grades such as 6H produce light, thin lines suitable for initial layout and construction. Soft grades make darker, more smudgable marks.",
+    "clues": [
+      {
+        "phrase": "very light initial construction lines",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "6B is very soft and dark.",
+      "C": "2B is softer and darker than the hard construction grades.",
+      "D": "Charcoal is not suitable for precise technical construction lines."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-011",
+    "subjectId": "S25",
+    "topic": "Pencil grades and lettering",
+    "type": "situational",
+    "question": "A drawing's final visible object outlines look faint after the drafter used a hard 5H pencil for every line. Which correction best follows the handout?",
+    "options": [
+      "A. Use a darker, suitable grade such as HB for visible object lines",
+      "B. Use 9H for all outlines",
+      "C. Use a kneaded eraser to darken the lines",
+      "D. Replace all object lines with center lines"
+    ],
+    "answer": "A",
+    "explanation": "The handout recommends a darker grade such as HB for thick visible object and border lines; hard grades are better for light construction work.",
+    "clues": [
+      {
+        "phrase": "visible object outlines look faint",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "9H produces very light lines and worsens the problem.",
+      "C": "An eraser lightens graphite; it does not darken lines.",
+      "D": "Center lines have a different convention and purpose."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-012",
+    "subjectId": "S25",
+    "topic": "Alphabet of lines",
+    "type": "situational",
+    "question": "A machine drawing shows an edge that cannot be seen from the front view but must be represented so the machinist understands the hidden feature. Which line type should be used?",
+    "options": [
+      "A. Hidden line",
+      "B. Visible object line",
+      "C. Dimension line",
+      "D. Border line"
+    ],
+    "answer": "A",
+    "explanation": "Hidden lines use short, uniform dashes to represent edges and surfaces concealed from the current view.",
+    "clues": [
+      {
+        "phrase": "cannot be seen from the front view",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Visible object lines show edges visible in that view.",
+      "C": "Dimension lines communicate measurements.",
+      "D": "Border lines frame the drawing sheet."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-013",
+    "subjectId": "S25",
+    "topic": "Alphabet of lines",
+    "type": "situational",
+    "question": "A cylindrical shaft is drawn in side view. The drafter wants to identify its longitudinal axis and center. Which line convention is appropriate?",
+    "options": [
+      "A. Center line",
+      "B. Hidden line",
+      "C. Leader line",
+      "D. Short-break line"
+    ],
+    "answer": "A",
+    "explanation": "A center line uses an alternating long-and-short dash pattern to indicate axes and centers of symmetrical or cylindrical features.",
+    "clues": [
+      {
+        "phrase": "longitudinal axis and center",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A hidden line represents concealed edges, not an axis.",
+      "C": "A leader line connects a note to a feature.",
+      "D": "A short-break line indicates a local break or shortened view."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-014",
+    "subjectId": "S25",
+    "topic": "Alphabet of lines",
+    "type": "situational",
+    "question": "A drawing note must point to a specific hole and state its diameter. Which line should connect the note to the feature?",
+    "options": [
+      "A. Leader line",
+      "B. Center line",
+      "C. Cutting-plane line",
+      "D. Section line"
+    ],
+    "answer": "A",
+    "explanation": "A leader line connects a note, specification, or part number to a particular feature, usually with an arrowhead or dot.",
+    "clues": [
+      {
+        "phrase": "note must point to a specific hole",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A center line marks an axis or center.",
+      "C": "A cutting-plane line indicates where an imaginary cut passes through the object.",
+      "D": "Section lines hatch material exposed by a cut."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-015",
+    "subjectId": "S25",
+    "topic": "Dimensioning",
+    "type": "situational",
+    "question": "A component drawing contains a diameter dimension for a circular hole. Which symbol should precede the numerical value?",
+    "options": [
+      "A. Diameter symbol",
+      "B. Radius letter R",
+      "C. Degree symbol",
+      "D. Plus-minus symbol only"
+    ],
+    "answer": "A",
+    "explanation": "A diameter dimension is identified by the diameter symbol. The radius letter R is used for an arc or radius dimension.",
+    "clues": [
+      {
+        "phrase": "diameter dimension for a circular hole",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "R denotes a radius, not a diameter.",
+      "C": "The degree symbol identifies angular measurement.",
+      "D": "Plus-minus indicates tolerance and does not identify diameter."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-016",
+    "subjectId": "S25",
+    "topic": "Dimensioning",
+    "type": "situational",
+    "question": "A drafter places the same overall length dimension in two different locations on a working drawing. Why should this generally be corrected?",
+    "options": [
+      "A. Repeated dimensions can create conflicting information if one is later changed",
+      "B. Every dimension must appear twice",
+      "C. Duplicate dimensions improve scale accuracy",
+      "D. Dimensions should always cross extension lines"
+    ],
+    "answer": "A",
+    "explanation": "The handout advises avoiding repeated dimensions. Duplicates can become inconsistent during revision and create uncertainty for manufacturing or construction.",
+    "clues": [
+      {
+        "phrase": "same overall length dimension ... two different locations",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Repeating every dimension is not a drafting rule.",
+      "C": "Scale accuracy is not improved by duplicate values.",
+      "D": "Dimensioning should be clear and avoid unnecessary crossings."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-017",
+    "subjectId": "S25",
+    "topic": "Orthographic projection",
+    "type": "situational",
+    "question": "A fabricator needs separate front, top, and right-side views of a bracket so each face can be measured without perspective distortion. Which drawing method should be used?",
+    "options": [
+      "A. Orthographic projection",
+      "B. One-point perspective",
+      "C. Freehand pictorial sketch only",
+      "D. Bird's-eye perspective"
+    ],
+    "answer": "A",
+    "explanation": "Orthographic projection uses multiple perpendicular views to represent the object's dimensions and shape without perspective convergence.",
+    "clues": [
+      {
+        "phrase": "separate front, top, and right-side views",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "One-point perspective is a pictorial view with depth lines converging to one vanishing point.",
+      "C": "A freehand pictorial sketch is not a precise multi-view working drawing.",
+      "D": "A bird's-eye view is a high-angle pictorial view."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-018",
+    "subjectId": "S25",
+    "topic": "Orthographic projection",
+    "type": "situational",
+    "question": "A component has an inclined face whose true size and shape cannot be seen in the regular front, top, or side views. What should the drafter add?",
+    "options": [
+      "A. Auxiliary view",
+      "B. Border line",
+      "C. Phantom line",
+      "D. Title block"
+    ],
+    "answer": "A",
+    "explanation": "An auxiliary view is projected to show the true size and shape of an inclined surface that is foreshortened in the principal views.",
+    "clues": [
+      {
+        "phrase": "inclined face ... true size and shape",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A border line frames the sheet.",
+      "C": "A phantom line shows alternate positions or adjacent details.",
+      "D": "A title block contains drawing identification information."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-019",
+    "subjectId": "S25",
+    "topic": "Sectional views",
+    "type": "situational",
+    "question": "A complex housing contains internal passages that are difficult to understand from hidden lines alone. The drafter shows the object as if it were cut through its full length. Which view is appropriate?",
+    "options": [
+      "A. Full sectional view",
+      "B. Isometric view only",
+      "C. Exterior elevation only",
+      "D. Phantom view"
+    ],
+    "answer": "A",
+    "explanation": "A full section uses an imaginary cutting plane through the object to expose internal details, with section lines showing the cut material.",
+    "clues": [
+      {
+        "phrase": "cut through its full length",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "An isometric view is pictorial and may not clearly expose internal passages.",
+      "C": "An exterior elevation does not reveal the cut interior.",
+      "D": "A phantom line indicates alternate positions or adjacent details."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-020",
+    "subjectId": "S25",
+    "topic": "Pictorial drawings",
+    "type": "situational",
+    "question": "A product designer wants a pictorial drawing where the front face keeps its true shape and the depth axis recedes at half scale. Which oblique type is described?",
+    "options": [
+      "A. Cabinet oblique",
+      "B. Cavalier oblique",
+      "C. Isometric projection",
+      "D. Three-point perspective"
+    ],
+    "answer": "A",
+    "explanation": "Cabinet oblique keeps the front face in true shape and draws depth at half scale, reducing distortion compared with full-scale depth.",
+    "clues": [
+      {
+        "phrase": "front face ... depth axis ... half scale",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Cavalier oblique uses full-scale depth.",
+      "C": "Isometric uses three equal axes and equal foreshortening, not a true front face.",
+      "D": "Three-point perspective uses three vanishing points."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-021",
+    "subjectId": "S25",
+    "topic": "Pictorial drawings",
+    "type": "situational",
+    "question": "An architect wants a street-level illustration in which the horizontal edges of a building recede toward two separate points on the horizon. Which method is appropriate?",
+    "options": [
+      "A. Two-point perspective",
+      "B. One-point perspective",
+      "C. Isometric projection",
+      "D. First-angle orthographic projection"
+    ],
+    "answer": "A",
+    "explanation": "Two-point perspective shows a vertical corner toward the viewer, with horizontal edges converging toward two vanishing points.",
+    "clues": [
+      {
+        "phrase": "two separate points on the horizon",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "One-point perspective uses one vanishing point for depth lines.",
+      "C": "Isometric projection uses parallel axes and does not converge lines to vanishing points.",
+      "D": "First-angle projection is an orthographic view arrangement, not perspective."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-022",
+    "subjectId": "S25",
+    "topic": "Architectural drafting",
+    "type": "situational",
+    "question": "A contractor needs to see the arrangement of rooms, walls, doors, and windows as if looking down from above. Which architectural drawing should be consulted?",
+    "options": [
+      "A. Floor plan",
+      "B. Exterior elevation",
+      "C. Building section",
+      "D. Detail perspective"
+    ],
+    "answer": "A",
+    "explanation": "A floor plan is a top view showing the layout of rooms, walls, doors, and other building features.",
+    "clues": [
+      {
+        "phrase": "arrangement of rooms ... looking down from above",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "An elevation shows an exterior or interior face from the side.",
+      "C": "A section shows the building as if cut through.",
+      "D": "A detail perspective is not the standard top-view layout drawing."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-023",
+    "subjectId": "S25",
+    "topic": "Architectural drafting",
+    "type": "situational",
+    "question": "A drafter must show how a building appears from the street, including the height and arrangement of windows and doors on the front face. Which drawing is required?",
+    "options": [
+      "A. Front elevation",
+      "B. Floor plan",
+      "C. Site plan only",
+      "D. Reflected ceiling plan"
+    ],
+    "answer": "A",
+    "explanation": "An elevation represents a building face from the side, showing vertical arrangement and appearance of features.",
+    "clues": [
+      {
+        "phrase": "appears from the street ... front face",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A floor plan is a top view of the layout.",
+      "C": "A site plan shows the building's position on the property.",
+      "D": "A reflected ceiling plan shows ceiling features."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-024",
+    "subjectId": "S25",
+    "topic": "Care and maintenance",
+    "type": "situational",
+    "question": "A student cleans a plastic drafting triangle using lacquer thinner, and the surface becomes cloudy. Which maintenance practice should have been followed?",
+    "options": [
+      "A. Use a soft damp cloth and mild soap or an alcohol-free cleaner",
+      "B. Use stronger solvent to remove the cloudiness",
+      "C. Scrape the surface with a metal file",
+      "D. Heat the triangle until the plastic clears"
+    ],
+    "answer": "A",
+    "explanation": "Harsh solvents such as acetone and lacquer thinner can damage or cloud plastic drafting tools. Use mild cleaning methods.",
+    "clues": [
+      {
+        "phrase": "plastic drafting triangle ... lacquer thinner",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Stronger solvents may worsen the damage.",
+      "C": "A file scratches and removes material from the instrument.",
+      "D": "Heating can deform or damage the plastic."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-025",
+    "subjectId": "S25",
+    "topic": "Care and maintenance",
+    "type": "situational",
+    "question": "A technical pen is left uncapped after an ink drawing session. The next day its nib is clogged. What routine would have prevented this?",
+    "options": [
+      "A. Flush the nib promptly with warm water or an appropriate pen cleaner and replace the cap",
+      "B. Store the pen uncapped to dry",
+      "C. Scrape the nib with a knife",
+      "D. Immerse the entire pen in lacquer thinner"
+    ],
+    "answer": "A",
+    "explanation": "Technical pen nibs should be cleaned promptly after use with warm water or a suitable ultrasonic pen cleaner, then capped tightly.",
+    "clues": [
+      {
+        "phrase": "left uncapped ... nib is clogged",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Leaving it uncapped allows ink to dry in the nib.",
+      "C": "A knife can damage the precision nib.",
+      "D": "Lacquer thinner can damage pen components and is not the recommended cleaner."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
+  },
+  {
+    "id": "TD-B3-026",
+    "subjectId": "S25",
+    "topic": "Computer-aided drafting",
+    "type": "situational",
+    "question": "A design team needs to revise a machine-part drawing frequently, keep object and hidden lines on separate editable groups, and print updated versions. Which approach is most suitable?",
+    "options": [
+      "A. Computer-aided drafting using layers",
+      "B. Freehand sketching as the only record",
+      "C. Photocopying an uneditable image",
+      "D. Redrawing every sheet without saving source files"
+    ],
+    "answer": "A",
+    "explanation": "Computer-aided drafting supports precise 2D and 3D drawings, editable geometry, layers for line types, and repeatable printing.",
+    "clues": [
+      {
+        "phrase": "revise ... separate editable groups ... print updated versions",
+        "meaning": "This detail identifies the task, condition, or drawing convention being tested."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Freehand sketching alone does not provide the required precision and editability.",
+      "C": "A photocopy is not an editable drawing source.",
+      "D": "Redrawing without source files is inefficient and increases error risk."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 3,
+    "source": "Technical Drafting Complete Handout, user-provided PDF.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Technical Drafting"
   }
 ]
