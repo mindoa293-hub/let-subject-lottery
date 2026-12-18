@@ -81,7 +81,7 @@ async function init() {
     const [s, q, rac, cards, gened, profed, he] = await Promise.all([
         loadJson('subjects.json'),
         loadJson('demo-questions.json'),
-        loadJson('rac-batch-1.json').catch(() => []),
+        loadJson('ia-question-bank.json').catch(() => loadJson('rac-batch-1.json').catch(() => [])),
         loadJson('tool-cards.json').catch(() => ({})),
         loadJson('gened-reviewer.json').catch(() => []),
         loadJson('profed-reviewer.json').catch(() => []),
