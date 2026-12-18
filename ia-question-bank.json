@@ -2707,7 +2707,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/wire-drawing-process.svg",
+      "alt": "Wire drawing through a tapered die, showing a thicker rod becoming a thinner wire",
+      "caption": "Wire drawing: the metal is pulled through a die to reduce its diameter. Ductility is the ability to deform into wire without breaking."
+    }
   },
   {
     "id": "MW-B3-006",
@@ -2774,7 +2779,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/annealing-process.svg",
+      "alt": "Three-stage annealing process: heat, soak, and slow furnace cooling",
+      "caption": "Annealing: heat the steel to the specified temperature, hold it, then cool it slowly in the furnace to soften it and improve workability."
+    }
   },
   {
     "id": "MW-B3-008",
@@ -3273,7 +3283,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/brazed-lap-joint.svg",
+      "alt": "Cross-section of a brazed lap joint with filler metal flowing between two solid base-metal tubes",
+      "caption": "Brazing: the filler metal melts and flows into the close-fitting joint; the copper and brass base metals remain solid."
+    }
   },
   {
     "id": "MW-B3-022",
@@ -3340,7 +3355,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/closed-die-forging.svg",
+      "alt": "Heated metal billet compressed between shaped upper and lower forging dies",
+      "caption": "Closed-die forging shapes heated metal by compressive force between dies; the metal is not poured into a mold."
+    }
   },
   {
     "id": "MW-B3-024",
@@ -3371,7 +3391,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/pitting-corrosion.svg",
+      "alt": "Metal cross-section with small deep localized corrosion pits",
+      "caption": "Pitting corrosion creates localized, often deep cavities rather than uniform loss across the whole surface."
+    }
   },
   {
     "id": "TD-B3-001",
@@ -3829,7 +3854,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/center-line-convention.svg",
+      "alt": "Cylindrical shaft with a long-dash short-dash center line through its axis",
+      "caption": "A center line uses a repeating long-dash and short-dash pattern to locate the axis or center of a cylindrical part."
+    }
   },
   {
     "id": "TD-B3-014",
@@ -4040,7 +4070,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/full-section-view.svg",
+      "alt": "Full sectional view of a housing with hatched cut material and an open internal bore",
+      "caption": "A full section uses a cutting plane passing completely through the object to reveal its internal construction."
+    }
   },
   {
     "id": "TD-B3-020",
@@ -4411,7 +4446,12 @@
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/welding-fume-extraction.svg",
+      "alt": "Local exhaust hood positioned near a welding area to capture fumes at their source",
+      "caption": "Galvanized-steel welding can release hazardous zinc-containing fumes. Local exhaust ventilation captures fumes near the weld; suitable respiratory protection and safe procedures are also required."
+    }
   },
   {
     "id": "MW-B4-029",
@@ -4757,7 +4797,12 @@
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/case-hardening.svg",
+      "alt": "Cross-section of steel showing a hard outer case around a tougher core",
+      "caption": "Case hardening produces a wear-resistant hard surface while retaining a tougher core."
+    }
   },
   {
     "id": "MW-B4-040",
