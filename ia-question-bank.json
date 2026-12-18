@@ -5121,9 +5121,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "./visuals/bolt-cutter.svg",
-      "alt": "Bolt cutter: Long handles and compound jaws apply leverage to cut suitable rods or bolts.",
-      "caption": "Bolt cutter. Long handles and compound jaws apply leverage to cut suitable rods or bolts."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Bolt_Cutter.jpg",
+      "alt": "A real bolt cutter with long handles, compound pivot, and short cutting jaws.",
+      "caption": "Real photograph of a bolt cutter.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bolt_Cutter.jpg",
+      "sourceCredit": "Daniel R. Blume — CC BY-SA 2.0"
     }
   },
   {
@@ -5157,9 +5159,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "./visuals/reamer.svg",
-      "alt": "Hand reamer: Fluted cutting edges finish a previously drilled hole accurately.",
-      "caption": "Hand reamer. Fluted cutting edges finish a previously drilled hole accurately."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Taper-Pin-Reamer-Straight-Flute.jpg",
+      "alt": "A real straight-flute taper-pin reamer with cutting flutes and a straight shank.",
+      "caption": "Real photograph of a hand reamer.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Taper-Pin-Reamer-Straight-Flute.jpg",
+      "sourceCredit": "PaulStefanik — CC BY-SA 4.0"
     }
   },
   {
@@ -5337,9 +5341,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "./visuals/metal-cutting-bandsaw.svg",
-      "alt": "Metal-cutting bandsaw: A continuous toothed blade travels around wheels to cut stock.",
-      "caption": "Metal-cutting bandsaw. A continuous toothed blade travels around wheels to cut stock."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Metal_cutting_bandsaw_%2801%29_mod1.jpg",
+      "alt": "A horizontal metal-cutting bandsaw with a continuous blade and workpiece vise.",
+      "caption": "Real photograph of a horizontal metal-cutting bandsaw.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metal_cutting_bandsaw_(01)_mod1.jpg",
+      "sourceCredit": "S.J. de Waard — CC BY 2.5"
     }
   },
   {
@@ -5373,9 +5379,11 @@
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
     "visual": {
-      "src": "./visuals/lathe.svg",
-      "alt": "Metalworking lathe: The workpiece rotates while a cutting tool produces cylindrical features.",
-      "caption": "Metalworking lathe. The workpiece rotates while a cutting tool produces cylindrical features."
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Metalworking_lathe.jpg",
+      "alt": "A real metalworking lathe showing the chuck, rotating work area, carriage, and cutting tool.",
+      "caption": "Real photograph of a metalworking lathe.",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Metalworking_lathe.jpg",
+      "sourceCredit": "Jakub Rychecký — CC BY 2.0"
     }
   },
   {
