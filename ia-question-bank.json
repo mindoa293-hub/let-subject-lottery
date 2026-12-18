@@ -1892,11 +1892,7 @@
     "source": "RAC Complete Handout, section 5.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Refrigeration and Air-Conditioning",
-    "visual": {
-      "src": "./visuals/schrader-valve-core-tool.svg",
-      "alt": "Valve-core removal tool: A service tool removes or installs a Schrader valve core while maintaining a hose connection when designed for that procedure.",
-      "caption": "Valve-core removal tool. A service tool removes or installs a Schrader valve core while maintaining a hose connection when designed for that procedure."
-    }
+    "visual": null
   },
   {
     "id": "RAC-B2-005",
@@ -1929,11 +1925,7 @@
     "source": "RAC Complete Handout, section 5.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Refrigeration and Air-Conditioning",
-    "visual": {
-      "src": "./visuals/anemometer.svg",
-      "alt": "Air velocity anemometer: A vane or hot-wire anemometer measures air velocity at a supply grille.",
-      "caption": "Air velocity anemometer. A vane or hot-wire anemometer measures air velocity at a supply grille."
-    }
+    "visual": null
   },
   {
     "id": "RAC-B2-006",
@@ -1966,11 +1958,7 @@
     "source": "RAC Complete Handout, section 5.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Refrigeration and Air-Conditioning",
-    "visual": {
-      "src": "./visuals/psychrometer.svg",
-      "alt": "Wet- and dry-bulb psychrometer: Two temperature sensors, one with a wetted wick, help determine relative humidity.",
-      "caption": "Wet- and dry-bulb psychrometer. Two temperature sensors, one with a wetted wick, help determine relative humidity."
-    }
+    "visual": null
   },
   {
     "id": "RAC-B2-007",
@@ -2571,13 +2559,7 @@
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
     "iaArea": "Metalworks",
-    "visual": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/A_welder_using_an_angle_grinder_to_grind_steel.jpg",
-      "alt": "A worker uses a handheld angle grinder to grind a steel workpiece; the tool and abrasive disc are visible.",
-      "caption": "Real photograph of an angle grinder being used to grind steel.",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_welder_using_an_angle_grinder_to_grind_steel.jpg",
-      "sourceCredit": "Adygrafix250 — CC BY-SA 4.0"
-    }
+    "visual": null
   },
   {
     "id": "MW-B3-002",
