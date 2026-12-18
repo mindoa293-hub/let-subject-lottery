@@ -90,3 +90,45 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-
 
 /* Learner cloud-sync status */
 .cloud-sync-status{font-size:9px;font-weight:800;color:#82788e;white-space:nowrap}.cloud-sync-status[data-state="ready"]{color:#176b42}.cloud-sync-status[data-state="error"]{color:#a52f45}@media(max-width:560px){.cloud-sync-status{display:none}}
+
+
+/* Question-specific TLE illustrations — shown in answer review only. */
+.question-visual {
+    margin: 18px 0;
+    padding: 14px;
+    border: 1px solid rgba(118, 83, 184, .22);
+    border-radius: 16px;
+    background: #fbf8ff;
+    text-align: center;
+}
+.question-visual img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    max-height: 360px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+.question-visual figcaption,
+.tool-card-caption {
+    margin: 8px auto 0;
+    color: #625879;
+    font-size: .9rem;
+    line-height: 1.5;
+}
+.tool-card-figure {
+    display: block;
+    margin: 12px 0;
+    padding: 10px;
+    border-radius: 14px;
+    background: #fbf8ff;
+    text-align: center;
+}
+.tool-card-figure img {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    max-height: 280px;
+    object-fit: contain;
+    margin: 0 auto;
+}

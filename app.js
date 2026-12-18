@@ -20,6 +20,14 @@ function escapeHtml(value) {
     })[char]);
 }
 
+function buildQuestionVisual(visual) {
+    if (!visual || !visual.src) return '';
+    return '<figure class="question-visual">' +
+        '<img src="' + escapeHtml(visual.src) + '" alt="' + escapeHtml(visual.alt || 'Technical learning illustration') + '" loading="lazy">' +
+        (visual.caption ? '<figcaption>' + escapeHtml(visual.caption) + '</figcaption>' : '') +
+        '</figure>';
+}
+
 function buildToolCard(card) {
     if (!card) return '';
 
@@ -36,10 +44,8 @@ function buildToolCard(card) {
     return '<section class="tool-learning-card" aria-label="Tool learning card">' +
         '<div class="tool-card-kicker">🌸 TLE / RAC VISUAL LEARNING CARD</div>' +
         '<h3>' + escapeHtml(card.name) + '</h3>' +
-        '<a class="tool-card-figure" href="./rac-visual-atlas.png" target="_blank" rel="noopener">' +
-        '<img src="./rac-visual-atlas.png" alt="RAC visual atlas reference for ' + escapeHtml(card.name) + '" loading="lazy">' +
-        '</a>' +
-        '<p class="tool-card-caption">Open the RAC visual atlas to inspect the illustrated tool references.</p>' +
+        (card.image ? '<figure class="tool-card-figure"><img src="' + escapeHtml(card.image) + '" alt="' + escapeHtml(card.alt || card.name + ' technical illustration') + '" loading="lazy">' +
+            (card.caption ? '<figcaption class="tool-card-caption">' + escapeHtml(card.caption) + '</figcaption>' : '') + '</figure>' : '') +
         details +
         '<div class="tool-safety"><strong>⚠ Safety reminders</strong><p>' +
         escapeHtml(card.safety) + '</p></div></section>';
@@ -554,6 +560,7 @@ function submitAnswer(letter) {
         wrongOptions: q.wrongOptions || {},
         options: q.options || [],
         toolCard: toolCards[q.id] || null,
+        visual: q.visual || null,
         answeredAt: new Date().toISOString()
     };
     saveAttempt();
@@ -595,6 +602,7 @@ function submitAnswer(letter) {
         <p>${q.explanation ? '<strong>Why this answer?</strong> ' + q.explanation : 'This answer comes from the reviewer answer key. It is not verified yet and has no explanation yet.'}</p>
         ${q.source ? '<p><small>Source: ' + escapeHtml(q.source) + '</small></p>' : ''}
 
+        ${buildQuestionVisual(q.visual)}
         ${toolCards[q.id] ? buildToolCard(toolCards[q.id]) : ''}
 
         ${clues ? '<h3>Question Clue Breakdown</h3><p>These exact phrases in the question point toward the concept:</p>' + clues : ''}
@@ -805,6 +813,7 @@ function refreshLearningReview() {
                 escapeHtml(explanation) + '</div>'
             ).join('');
             const tool = item.toolCard ? buildToolCard(item.toolCard) : '';
+            const visual = buildQuestionVisual(item.visual);
             return '<article class="learning-review-entry">' +
                 '<div class="section-kicker">' + escapeHtml(item.subject || 'LET REVIEW') +
                 ' · ' + escapeHtml(item.topic || 'Topic not specified') + '</div>' +
@@ -819,6 +828,7 @@ function refreshLearningReview() {
                 (item.explanation ? '<p><strong>Why this is the best answer:</strong> ' +
                     escapeHtml(item.explanation) + '</p>' :
                     '<p>This item does not yet have a verified explanation.</p>') +
+                visual +
                 (clues ? '<h4>Question clues</h4>' + clues : '') +
                 (wrong ? '<h4>Why other options are less suitable</h4>' + wrong : '') +
                 tool + '</article>';

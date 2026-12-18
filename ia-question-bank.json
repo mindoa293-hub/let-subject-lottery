@@ -67,7 +67,12 @@
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
     "source": "Philippine Code of Practice for Refrigeration and Air Conditioning, sections 1.4.9–1.4.11 and leak-testing procedure.",
     "sourceType": "fact-checked",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/nitrogen-pressure-test.svg",
+      "alt": "Nitrogen pressure-test setup: An oxygen-free dry nitrogen cylinder connects through a suitable regulator for a controlled leak test.",
+      "caption": "Nitrogen pressure-test setup. An oxygen-free dry nitrogen cylinder connects through a suitable regulator for a controlled leak test."
+    }
   },
   {
     "id": "RAC-B1-003",
@@ -101,7 +106,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/oxy-acetylene-torch.svg",
+      "alt": "Oxy-acetylene torch: A gas-welding torch mixes oxygen and acetylene in a controlled torch body.",
+      "caption": "Oxy-acetylene torch. A gas-welding torch mixes oxygen and acetylene in a controlled torch body."
+    }
   },
   {
     "id": "RAC-B1-004",
@@ -165,7 +175,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/recovery-machine-cylinder.svg",
+      "alt": "Refrigerant recovery equipment: A recovery machine transfers refrigerant into an approved recovery cylinder without venting.",
+      "caption": "Refrigerant recovery equipment. A recovery machine transfers refrigerant into an approved recovery cylinder without venting."
+    }
   },
   {
     "id": "RAC-B1-006",
@@ -361,7 +376,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/evaporator-coil.svg",
+      "alt": "Evaporator coil: The indoor heat exchanger absorbs heat as refrigerant evaporates.",
+      "caption": "Evaporator coil. The indoor heat exchanger absorbs heat as refrigerant evaporates."
+    }
   },
   {
     "id": "RAC-B1-012",
@@ -395,7 +415,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/condenser-coil.svg",
+      "alt": "Condenser coil: The outdoor heat exchanger rejects heat from refrigerant to the surrounding air.",
+      "caption": "Condenser coil. The outdoor heat exchanger rejects heat from refrigerant to the surrounding air."
+    }
   },
   {
     "id": "RAC-B1-013",
@@ -425,7 +450,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/compressor.svg",
+      "alt": "Hermetic refrigeration compressor: The compressor shell contains the motor and compression mechanism.",
+      "caption": "Hermetic refrigeration compressor. The compressor shell contains the motor and compression mechanism."
+    }
   },
   {
     "id": "RAC-B1-014",
@@ -459,7 +489,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/capillary-tube.svg",
+      "alt": "Capillary tube: A narrow fixed-bore tube creates a pressure drop before the evaporator.",
+      "caption": "Capillary tube. A narrow fixed-bore tube creates a pressure drop before the evaporator."
+    }
   },
   {
     "id": "RAC-B1-015",
@@ -493,7 +528,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/thermostatic-expansion-valve.svg",
+      "alt": "Thermostatic expansion valve: A sensing bulb and valve regulate refrigerant flow into the evaporator.",
+      "caption": "Thermostatic expansion valve. A sensing bulb and valve regulate refrigerant flow into the evaporator."
+    }
   },
   {
     "id": "RAC-B1-016",
@@ -523,7 +563,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/filter-drier.svg",
+      "alt": "Refrigeration filter drier: A sealed canister contains desiccant to remove moisture and particles.",
+      "caption": "Refrigeration filter drier. A sealed canister contains desiccant to remove moisture and particles."
+    }
   },
   {
     "id": "RAC-B1-017",
@@ -553,7 +598,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/accumulator.svg",
+      "alt": "Suction-line accumulator: A vessel helps prevent liquid refrigerant from returning directly to the compressor.",
+      "caption": "Suction-line accumulator. A vessel helps prevent liquid refrigerant from returning directly to the compressor."
+    }
   },
   {
     "id": "RAC-B1-018",
@@ -625,7 +675,12 @@
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
     "source": "Rheem R-410A installation instructions, tools and refrigerant section; equipment manufacturer instructions must govern the actual pressure ratings.",
     "sourceType": "fact-checked",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/manifold-gauge-set.svg",
+      "alt": "Manifold gauge set: Low- and high-side gauges connect through service hoses to the system.",
+      "caption": "Manifold gauge set. Low- and high-side gauges connect through service hoses to the system."
+    }
   },
   {
     "id": "RAC-B1-020",
@@ -697,7 +752,12 @@
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
     "source": "Philippine Code of Practice for Refrigeration and Air Conditioning, refrigerant-cylinder safety guidance.",
     "sourceType": "fact-checked",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/recovery-machine-cylinder.svg",
+      "alt": "Recovery cylinder and transfer equipment: Recovered refrigerant is transferred to a suitable cylinder without overfilling it.",
+      "caption": "Recovery cylinder and transfer equipment. Recovered refrigerant is transferred to a suitable cylinder without overfilling it."
+    }
   },
   {
     "id": "RAC-B1-022",
@@ -1233,7 +1293,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/soft-drawn-copper-tubing.svg",
+      "alt": "Soft-drawn copper tubing: Flexible copper tubing is used for refrigerant lines and can be bent and flared.",
+      "caption": "Soft-drawn copper tubing. Flexible copper tubing is used for refrigerant lines and can be bent and flared."
+    }
   },
   {
     "id": "RAC-B1-039",
@@ -1263,7 +1328,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/condensate-drain-pipe.svg",
+      "alt": "Condensate drain pipe and hose: A sloped drain pipe or hose carries condensate away from the indoor drain pan.",
+      "caption": "Condensate drain pipe and hose. A sloped drain pipe or hose carries condensate away from the indoor drain pan."
+    }
   },
   {
     "id": "RAC-B1-040",
@@ -1293,7 +1363,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/silver-brazing-rod.svg",
+      "alt": "Silver brazing rods: Silver-based brazing filler rods are used for suitable copper and brass joints.",
+      "caption": "Silver brazing rods. Silver-based brazing filler rods are used for suitable copper and brass joints."
+    }
   },
   {
     "id": "RAC-B1-041",
@@ -1327,7 +1402,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/foam-pipe-insulation.svg",
+      "alt": "Closed-cell foam pipe insulation: Foam insulation reduces heat gain and condensation on cold suction lines.",
+      "caption": "Closed-cell foam pipe insulation. Foam insulation reduces heat gain and condensation on cold suction lines."
+    }
   },
   {
     "id": "RAC-B1-042",
@@ -1357,7 +1437,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/rubber-vibration-pad.svg",
+      "alt": "Rubber vibration isolation pad: Rubber pads reduce vibration transmitted from equipment to its support.",
+      "caption": "Rubber vibration isolation pad. Rubber pads reduce vibration transmitted from equipment to its support."
+    }
   },
   {
     "id": "RAC-B1-043",
@@ -1391,7 +1476,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/run-capacitor.svg",
+      "alt": "Air-conditioner run capacitor: A cylindrical capacitor provides phase shift for a single-phase motor auxiliary winding.",
+      "caption": "Air-conditioner run capacitor. A cylindrical capacitor provides phase shift for a single-phase motor auxiliary winding."
+    }
   },
   {
     "id": "RAC-B1-044",
@@ -1425,7 +1515,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/thermal-overload-protector.svg",
+      "alt": "Compressor thermal overload protector: A thermal protector opens the compressor circuit when current or temperature becomes excessive.",
+      "caption": "Compressor thermal overload protector. A thermal protector opens the compressor circuit when current or temperature becomes excessive."
+    }
   },
   {
     "id": "RAC-B1-045",
@@ -1489,7 +1584,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/window-air-conditioner.svg",
+      "alt": "Window-type air conditioner: One cabinet places the evaporator toward the room and condenser outdoors.",
+      "caption": "Window-type air conditioner. One cabinet places the evaporator toward the room and condenser outdoors."
+    }
   },
   {
     "id": "RAC-B1-047",
@@ -1523,7 +1623,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/portable-air-conditioner.svg",
+      "alt": "Portable air conditioner: A freestanding unit uses a flexible exhaust hose to discharge warm air outdoors.",
+      "caption": "Portable air conditioner. A freestanding unit uses a flexible exhaust hose to discharge warm air outdoors."
+    }
   },
   {
     "id": "RAC-B1-048",
@@ -1557,7 +1662,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/ceiling-cassette-air-conditioner.svg",
+      "alt": "Ceiling cassette air conditioner: A recessed ceiling unit distributes conditioned air in multiple directions.",
+      "caption": "Ceiling cassette air conditioner. A recessed ceiling unit distributes conditioned air in multiple directions."
+    }
   },
   {
     "id": "RAC-B1-049",
@@ -1591,7 +1701,12 @@
     "difficulty": "Foundation to application",
     "batch": 1,
     "status": "RAC Batch 1 of 4 — 50 questions; not the complete 200-question subject bank",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/ducted-air-conditioning.svg",
+      "alt": "Ducted air-conditioning system: A concealed air handler supplies cooled air through ducts to room diffusers.",
+      "caption": "Ducted air-conditioning system. A concealed air handler supplies cooled air through ducts to room diffusers."
+    }
   },
   {
     "id": "RAC-B1-050",
@@ -1701,7 +1816,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 4.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/recovery-machine-cylinder.svg",
+      "alt": "Recovery cylinder and transfer equipment: A recovery machine transfers refrigerant into an approved cylinder without venting.",
+      "caption": "Recovery cylinder and transfer equipment. A recovery machine transfers refrigerant into an approved cylinder without venting."
+    }
   },
   {
     "id": "RAC-B2-003",
@@ -1769,7 +1889,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 5.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/schrader-valve-core-tool.svg",
+      "alt": "Valve-core removal tool: A service tool removes or installs a Schrader valve core while maintaining a hose connection when designed for that procedure.",
+      "caption": "Valve-core removal tool. A service tool removes or installs a Schrader valve core while maintaining a hose connection when designed for that procedure."
+    }
   },
   {
     "id": "RAC-B2-005",
@@ -1801,7 +1926,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 5.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/anemometer.svg",
+      "alt": "Air velocity anemometer: A vane or hot-wire anemometer measures air velocity at a supply grille.",
+      "caption": "Air velocity anemometer. A vane or hot-wire anemometer measures air velocity at a supply grille."
+    }
   },
   {
     "id": "RAC-B2-006",
@@ -1833,7 +1963,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 5.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/psychrometer.svg",
+      "alt": "Wet- and dry-bulb psychrometer: Two temperature sensors, one with a wetted wick, help determine relative humidity.",
+      "caption": "Wet- and dry-bulb psychrometer. Two temperature sensors, one with a wetted wick, help determine relative humidity."
+    }
   },
   {
     "id": "RAC-B2-007",
@@ -1869,7 +2004,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 5.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/swaging-tool.svg",
+      "alt": "Swaging tool: A tapered mandrel expands the end of a copper tube so another tube can fit inside.",
+      "caption": "Swaging tool. A tapered mandrel expands the end of a copper tube so another tube can fit inside."
+    }
   },
   {
     "id": "RAC-B2-008",
@@ -1905,7 +2045,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 6.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/outdoor-wall-bracket.svg",
+      "alt": "Outdoor-unit wall mounting bracket: A metal wall bracket supports the outdoor unit and transfers its load to the building.",
+      "caption": "Outdoor-unit wall mounting bracket. A metal wall bracket supports the outdoor unit and transfers its load to the building."
+    }
   },
   {
     "id": "RAC-B2-009",
@@ -1941,7 +2086,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 6.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/foam-pipe-insulation.svg",
+      "alt": "Closed-cell foam pipe insulation: Foam sleeves reduce heat gain and condensation on a cold suction line.",
+      "caption": "Closed-cell foam pipe insulation. Foam sleeves reduce heat gain and condensation on a cold suction line."
+    }
   },
   {
     "id": "RAC-B2-010",
@@ -1977,7 +2127,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 7.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/run-capacitor.svg",
+      "alt": "Air-conditioner run capacitor: A cylindrical capacitor provides phase shift for a single-phase motor auxiliary winding.",
+      "caption": "Air-conditioner run capacitor. A cylindrical capacitor provides phase shift for a single-phase motor auxiliary winding."
+    }
   },
   {
     "id": "RAC-B2-011",
@@ -2013,7 +2168,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 7.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/compressor-terminal-resistance.svg",
+      "alt": "Compressor terminal resistance test: Common, run, and start terminals are checked with resistance measurements.",
+      "caption": "Compressor terminal resistance test. Common, run, and start terminals are checked with resistance measurements."
+    }
   },
   {
     "id": "RAC-B2-012",
@@ -2049,7 +2209,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 7.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/contactor.svg",
+      "alt": "Air-conditioner contactor: An electromagnetic contactor opens and closes the power circuit to compressor or fan loads.",
+      "caption": "Air-conditioner contactor. An electromagnetic contactor opens and closes the power circuit to compressor or fan loads."
+    }
   },
   {
     "id": "RAC-B2-013",
@@ -2085,7 +2250,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 8.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/ceiling-cassette-air-conditioner.svg",
+      "alt": "Ceiling cassette air conditioner: A recessed unit distributes air in several directions from the suspended ceiling.",
+      "caption": "Ceiling cassette air conditioner. A recessed unit distributes air in several directions from the suspended ceiling."
+    }
   },
   {
     "id": "RAC-B2-014",
@@ -2121,7 +2291,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 8.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/ducted-air-conditioning.svg",
+      "alt": "Ducted air-conditioning system: A concealed air handler supplies cooled air through ducts and diffusers.",
+      "caption": "Ducted air-conditioning system. A concealed air handler supplies cooled air through ducts and diffusers."
+    }
   },
   {
     "id": "RAC-B2-015",
@@ -2157,7 +2332,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 9.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/flare-preparation-sequence.svg",
+      "alt": "Copper tube flare preparation sequence: A square cut, deburring, correct tube projection, and proper flare formation prepare the tube end.",
+      "caption": "Copper tube flare preparation sequence. A square cut, deburring, correct tube projection, and proper flare formation prepare the tube end."
+    }
   },
   {
     "id": "RAC-B2-016",
@@ -2193,7 +2373,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 9.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/vapor-compression-cycle.svg",
+      "alt": "Vapor-compression refrigeration cycle: Refrigerant circulates through compressor, condenser, expansion device, and evaporator.",
+      "caption": "Vapor-compression refrigeration cycle. Refrigerant circulates through compressor, condenser, expansion device, and evaporator."
+    }
   },
   {
     "id": "RAC-B2-017",
@@ -2265,7 +2450,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 10.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/condenser-coil.svg",
+      "alt": "Outdoor condenser coil: Dust buildup restricts airflow and reduces heat rejection from the condenser.",
+      "caption": "Outdoor condenser coil. Dust buildup restricts airflow and reduces heat rejection from the condenser."
+    }
   },
   {
     "id": "RAC-B2-019",
@@ -2301,7 +2491,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 11.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/condenser-coil.svg",
+      "alt": "Outdoor condenser coil: A clean, unobstructed condenser coil allows air to carry heat away from the refrigerant.",
+      "caption": "Outdoor condenser coil. A clean, unobstructed condenser coil allows air to carry heat away from the refrigerant."
+    }
   },
   {
     "id": "RAC-B2-020",
@@ -2337,7 +2532,12 @@
     "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
     "source": "RAC Complete Handout, section 11.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Refrigeration and Air-Conditioning"
+    "iaArea": "Refrigeration and Air-Conditioning",
+    "visual": {
+      "src": "./visuals/condensate-drain-pipe.svg",
+      "alt": "Condensate drain pipe: A clear, correctly sloped drain line carries water away from the indoor drain pan.",
+      "caption": "Condensate drain pipe. A clear, correctly sloped drain line carries water away from the indoor drain pan."
+    }
   },
   {
     "id": "MW-B3-001",
@@ -2368,7 +2568,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/angle-grinder-guard.svg",
+      "alt": "Angle grinder with guard: The guard partially encloses the abrasive disc to reduce exposure to fragments and sparks.",
+      "caption": "Angle grinder with guard. The guard partially encloses the abrasive disc to reduce exposure to fragments and sparks."
+    }
   },
   {
     "id": "MW-B3-002",
@@ -2399,7 +2604,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/oxy-acetylene-torch.svg",
+      "alt": "Oxy-acetylene torch and hose connection: Gas welding uses a torch connected to oxygen and acetylene hoses; leaks must never be checked with flame.",
+      "caption": "Oxy-acetylene torch and hose connection. Gas welding uses a torch connected to oxygen and acetylene hoses; leaks must never be checked with flame."
+    }
   },
   {
     "id": "MW-B3-003",
@@ -2430,7 +2640,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/aluminum-sheet.svg",
+      "alt": "Aluminum sheet stock: Aluminum sheet is lightweight and forms a protective oxide layer.",
+      "caption": "Aluminum sheet stock. Aluminum sheet is lightweight and forms a protective oxide layer."
+    }
   },
   {
     "id": "MW-B3-004",
@@ -2492,7 +2707,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/wire-drawing-process.svg",
+      "alt": "Wire drawing through a tapered die, showing a thicker rod becoming a thinner wire",
+      "caption": "Wire drawing: the metal is pulled through a die to reduce its diameter. Ductility is the ability to deform into wire without breaking."
+    }
   },
   {
     "id": "MW-B3-006",
@@ -2523,7 +2743,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/tempering-heat-treatment.svg",
+      "alt": "Tempering heat-treatment sequence: After hardening, steel is reheated below the critical temperature to reduce brittleness and improve toughness.",
+      "caption": "Tempering heat-treatment sequence. After hardening, steel is reheated below the critical temperature to reduce brittleness and improve toughness."
+    }
   },
   {
     "id": "MW-B3-007",
@@ -2554,7 +2779,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/annealing-process.svg",
+      "alt": "Three-stage annealing process: heat, soak, and slow furnace cooling",
+      "caption": "Annealing: heat the steel to the specified temperature, hold it, then cool it slowly in the furnace to soften it and improve workability."
+    }
   },
   {
     "id": "MW-B3-008",
@@ -2585,7 +2815,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/vernier-caliper.svg",
+      "alt": "Vernier caliper: Inside jaws and a depth rod allow internal diameter and depth measurements.",
+      "caption": "Vernier caliper. Inside jaws and a depth rod allow internal diameter and depth measurements."
+    }
   },
   {
     "id": "MW-B3-009",
@@ -2616,7 +2851,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/center-punch.svg",
+      "alt": "Center punch: A hardened point makes a locating dimple to help prevent a drill bit from wandering.",
+      "caption": "Center punch. A hardened point makes a locating dimple to help prevent a drill bit from wandering."
+    }
   },
   {
     "id": "MW-B3-010",
@@ -2647,7 +2887,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/aviation-snips.svg",
+      "alt": "Aviation snips: Compound-leverage snips cut thin sheet metal along straight or curved layout lines.",
+      "caption": "Aviation snips. Compound-leverage snips cut thin sheet metal along straight or curved layout lines."
+    }
   },
   {
     "id": "MW-B3-011",
@@ -2678,7 +2923,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/tap.svg",
+      "alt": "Hand tap: A tap cuts internal screw threads in a prepared hole.",
+      "caption": "Hand tap. A tap cuts internal screw threads in a prepared hole."
+    }
   },
   {
     "id": "MW-B3-012",
@@ -2709,7 +2959,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/metal-file.svg",
+      "alt": "Metal file: A toothed file removes burrs and smooths the edge of a cut steel bar.",
+      "caption": "Metal file. A toothed file removes burrs and smooths the edge of a cut steel bar."
+    }
   },
   {
     "id": "MW-B3-013",
@@ -2740,7 +2995,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/drill-press.svg",
+      "alt": "Bench drill press: A rotating drill bit feeds vertically into a clamped workpiece.",
+      "caption": "Bench drill press. A rotating drill bit feeds vertically into a clamped workpiece."
+    }
   },
   {
     "id": "MW-B3-014",
@@ -2771,7 +3031,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/angle-grinder-guard.svg",
+      "alt": "Angle grinder and guard: A guarded abrasive disc cuts or grinds metal; a vibrating or damaged disc must be replaced.",
+      "caption": "Angle grinder and guard. A guarded abrasive disc cuts or grinds metal; a vibrating or damaged disc must be replaced."
+    }
   },
   {
     "id": "MW-B3-015",
@@ -2802,7 +3067,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/pan-brake.svg",
+      "alt": "Pan and box brake: A clamping bar and bending leaf fold sheet metal into a straight flange.",
+      "caption": "Pan and box brake. A clamping bar and bending leaf fold sheet metal into a straight flange."
+    }
   },
   {
     "id": "MW-B3-016",
@@ -2833,7 +3103,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/pop-rivet.svg",
+      "alt": "Blind pop rivet: A blind rivet is set from one side using a pull mandrel.",
+      "caption": "Blind pop rivet. A blind rivet is set from one side using a pull mandrel."
+    }
   },
   {
     "id": "MW-B3-017",
@@ -2864,7 +3139,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/shielded-metal-arc-welding.svg",
+      "alt": "Shielded metal arc welding: A flux-coated consumable electrode creates an electric arc and protective slag.",
+      "caption": "Shielded metal arc welding. A flux-coated consumable electrode creates an electric arc and protective slag."
+    }
   },
   {
     "id": "MW-B3-018",
@@ -2895,7 +3175,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/flux-cored-arc-welding.svg",
+      "alt": "Flux-cored arc welding: A tubular wire contains flux and may be self-shielded without external gas.",
+      "caption": "Flux-cored arc welding. A tubular wire contains flux and may be self-shielded without external gas."
+    }
   },
   {
     "id": "MW-B3-019",
@@ -2926,7 +3211,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/weld-porosity-defect.svg",
+      "alt": "Weld porosity: Rounded gas cavities trapped in weld metal are characteristic of porosity.",
+      "caption": "Weld porosity. Rounded gas cavities trapped in weld metal are characteristic of porosity."
+    }
   },
   {
     "id": "MW-B3-020",
@@ -2957,7 +3247,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/dye-penetrant-testing.svg",
+      "alt": "Liquid penetrant testing: Penetrant enters a surface-breaking crack and developer reveals the indication.",
+      "caption": "Liquid penetrant testing. Penetrant enters a surface-breaking crack and developer reveals the indication."
+    }
   },
   {
     "id": "MW-B3-021",
@@ -2988,7 +3283,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/brazed-lap-joint.svg",
+      "alt": "Cross-section of a brazed lap joint with filler metal flowing between two solid base-metal tubes",
+      "caption": "Brazing: the filler metal melts and flows into the close-fitting joint; the copper and brass base metals remain solid."
+    }
   },
   {
     "id": "MW-B3-022",
@@ -3019,7 +3319,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/sand-casting-mold.svg",
+      "alt": "Sand casting mold: Molten metal fills a sand mold cavity through a sprue.",
+      "caption": "Sand casting mold. Molten metal fills a sand mold cavity through a sprue."
+    }
   },
   {
     "id": "MW-B3-023",
@@ -3050,7 +3355,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/closed-die-forging.svg",
+      "alt": "Heated metal billet compressed between shaped upper and lower forging dies",
+      "caption": "Closed-die forging shapes heated metal by compressive force between dies; the metal is not poured into a mold."
+    }
   },
   {
     "id": "MW-B3-024",
@@ -3081,7 +3391,12 @@
     "batch": 3,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/pitting-corrosion.svg",
+      "alt": "Metal cross-section with small deep localized corrosion pits",
+      "caption": "Pitting corrosion creates localized, often deep cavities rather than uniform loss across the whole surface."
+    }
   },
   {
     "id": "TD-B3-001",
@@ -3112,7 +3427,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/t-square.svg",
+      "alt": "T-square: A long blade and head guide horizontal lines against the drawing-board edge.",
+      "caption": "T-square. A long blade and head guide horizontal lines against the drawing-board edge."
+    }
   },
   {
     "id": "TD-B3-002",
@@ -3143,7 +3463,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/french-curve.svg",
+      "alt": "French curve: A variable curve template joins plotted points with a smooth non-circular curve.",
+      "caption": "French curve. A variable curve template joins plotted points with a smooth non-circular curve."
+    }
   },
   {
     "id": "TD-B3-003",
@@ -3174,7 +3499,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/divider.svg",
+      "alt": "Drafting divider: Two pointed legs transfer measurements and step off equal intervals.",
+      "caption": "Drafting divider. Two pointed legs transfer measurements and step off equal intervals."
+    }
   },
   {
     "id": "TD-B3-004",
@@ -3205,7 +3535,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/compass.svg",
+      "alt": "Drafting compass: A needle leg anchors the center while the pencil leg draws a circular arc.",
+      "caption": "Drafting compass. A needle leg anchors the center while the pencil leg draws a circular arc."
+    }
   },
   {
     "id": "TD-B3-005",
@@ -3236,7 +3571,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/mylar-drafting-film.svg",
+      "alt": "Mylar polyester drafting film: A durable, moisture-resistant polyester sheet supports stable technical drawings.",
+      "caption": "Mylar polyester drafting film. A durable, moisture-resistant polyester sheet supports stable technical drawings."
+    }
   },
   {
     "id": "TD-B3-006",
@@ -3267,7 +3607,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/erasing-shield.svg",
+      "alt": "Erasing shield: A thin slotted plate protects nearby lines while a selected area is erased.",
+      "caption": "Erasing shield. A thin slotted plate protects nearby lines while a selected area is erased."
+    }
   },
   {
     "id": "TD-B3-007",
@@ -3298,7 +3643,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/reduction-scale.svg",
+      "alt": "Reduction scale: A 1:50 scale represents 5 meters as 100 millimeters on paper.",
+      "caption": "Reduction scale. A 1:50 scale represents 5 meters as 100 millimeters on paper."
+    }
   },
   {
     "id": "TD-B3-008",
@@ -3329,7 +3679,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/iso-a-series-paper-sizes.svg",
+      "alt": "ISO A-series drawing sheet sizes: The ISO A-series keeps the same proportions as sheet size increases.",
+      "caption": "ISO A-series drawing sheet sizes. The ISO A-series keeps the same proportions as sheet size increases."
+    }
   },
   {
     "id": "TD-B3-009",
@@ -3360,7 +3715,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/dimension-annotation-scale.svg",
+      "alt": "Dimension annotations and drawing scale: Dimension annotations state actual measurements; do not measure the printed drawing to infer size.",
+      "caption": "Dimension annotations and drawing scale. Dimension annotations state actual measurements; do not measure the printed drawing to infer size."
+    }
   },
   {
     "id": "TD-B3-010",
@@ -3422,7 +3782,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/pencil-line-weights.svg",
+      "alt": "Drafting pencil grades and line weights: Harder pencils create light construction lines; softer grades create darker object outlines.",
+      "caption": "Drafting pencil grades and line weights. Harder pencils create light construction lines; softer grades create darker object outlines."
+    }
   },
   {
     "id": "TD-B3-012",
@@ -3453,7 +3818,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/hidden-line.svg",
+      "alt": "Hidden line convention: Short uniform dashes represent edges hidden from the current view.",
+      "caption": "Hidden line convention. Short uniform dashes represent edges hidden from the current view."
+    }
   },
   {
     "id": "TD-B3-013",
@@ -3484,7 +3854,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/center-line-convention.svg",
+      "alt": "Cylindrical shaft with a long-dash short-dash center line through its axis",
+      "caption": "A center line uses a repeating long-dash and short-dash pattern to locate the axis or center of a cylindrical part."
+    }
   },
   {
     "id": "TD-B3-014",
@@ -3515,7 +3890,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/leader-line.svg",
+      "alt": "Leader line and note: A leader line connects a note or specification to a particular feature.",
+      "caption": "Leader line and note. A leader line connects a note or specification to a particular feature."
+    }
   },
   {
     "id": "TD-B3-015",
@@ -3546,7 +3926,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/diameter-symbol.svg",
+      "alt": "Diameter and radius notation: The diameter symbol identifies the full width of a circular feature.",
+      "caption": "Diameter and radius notation. The diameter symbol identifies the full width of a circular feature."
+    }
   },
   {
     "id": "TD-B3-016",
@@ -3577,7 +3962,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/dimension-placement.svg",
+      "alt": "Clear dimension placement: Clear dimension placement avoids duplicate values and crossing lines.",
+      "caption": "Clear dimension placement. Clear dimension placement avoids duplicate values and crossing lines."
+    }
   },
   {
     "id": "TD-B3-017",
@@ -3608,7 +3998,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/six-orthographic-views.svg",
+      "alt": "Orthographic projection views: Orthographic views show the object in flat projections without perspective distortion.",
+      "caption": "Orthographic projection views. Orthographic views show the object in flat projections without perspective distortion."
+    }
   },
   {
     "id": "TD-B3-018",
@@ -3639,7 +4034,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/auxiliary-view.svg",
+      "alt": "Auxiliary view of an inclined surface: An auxiliary view shows the true size and shape of an inclined face.",
+      "caption": "Auxiliary view of an inclined surface. An auxiliary view shows the true size and shape of an inclined face."
+    }
   },
   {
     "id": "TD-B3-019",
@@ -3670,7 +4070,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/full-section-view.svg",
+      "alt": "Full sectional view of a housing with hatched cut material and an open internal bore",
+      "caption": "A full section uses a cutting plane passing completely through the object to reveal its internal construction."
+    }
   },
   {
     "id": "TD-B3-020",
@@ -3701,7 +4106,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/cabinet-oblique.svg",
+      "alt": "Cabinet oblique projection: The front face remains true shape while receding depth is reduced.",
+      "caption": "Cabinet oblique projection. The front face remains true shape while receding depth is reduced."
+    }
   },
   {
     "id": "TD-B3-021",
@@ -3732,7 +4142,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/two-point-perspective.svg",
+      "alt": "Two-point perspective: Horizontal edges converge toward two vanishing points.",
+      "caption": "Two-point perspective. Horizontal edges converge toward two vanishing points."
+    }
   },
   {
     "id": "TD-B3-022",
@@ -3763,7 +4178,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/architectural-floor-plan.svg",
+      "alt": "Architectural floor plan: A floor plan is a top view showing rooms, walls, doors, and windows.",
+      "caption": "Architectural floor plan. A floor plan is a top view showing rooms, walls, doors, and windows."
+    }
   },
   {
     "id": "TD-B3-023",
@@ -3794,7 +4214,12 @@
     "batch": 3,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/architectural-elevation.svg",
+      "alt": "Architectural front elevation: An elevation shows the building exterior from one side.",
+      "caption": "Architectural front elevation. An elevation shows the building exterior from one side."
+    }
   },
   {
     "id": "TD-B3-024",
@@ -3906,19 +4331,24 @@
     "clues": [
       {
         "phrase": "guard has been removed",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “guard has been removed” points to Reinstall the correct guard and inspect the wheel. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A grinder must have its manufacturer-approved guard in place; a face shield is additional protection, not a substitute.",
+      "C": "More pressure can overload the wheel and increase kickback or breakage risk.",
+      "D": "A helper holding the work does not restore the missing machine guard and may expose another person to danger."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/angle-grinder-guard.svg",
+      "alt": "Angle grinder with guard: The guard partially encloses the abrasive disc to reduce exposure to fragments and sparks.",
+      "caption": "Angle grinder with guard. The guard partially encloses the abrasive disc to reduce exposure to fragments and sparks."
+    }
   },
   {
     "id": "MW-B4-026",
@@ -3937,19 +4367,24 @@
     "clues": [
       {
         "phrase": "mushroomed striking head",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “mushroomed striking head” points to Dress the head safely or remove the chisel from service. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A light blow can still eject fragments from a damaged, mushroomed head; the defect must be corrected before use.",
+      "C": "Cloth does not contain flying metal fragments and may catch between the hammer and chisel.",
+      "D": "Heating the chisel can alter its heat treatment and does not safely remove the mushroomed head."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/cold-chisel.svg",
+      "alt": "Cold chisel: A hardened steel chisel has a beveled cutting edge and a striking head that must be kept free of mushrooming.",
+      "caption": "Cold chisel. A hardened steel chisel has a beveled cutting edge and a striking head that must be kept free of mushrooming."
+    }
   },
   {
     "id": "MW-B4-027",
@@ -3958,23 +4393,23 @@
     "type": "situational",
     "question": "A worker suspects a leak in an oxy-acetylene hose connection. How should it be checked?",
     "options": [
-      "A. Use soapy water or an approved leak detector after safe shutdown",
+      "A. Apply an approved leak-detection solution following the equipment's safe leak-check procedure",
       "B. Use a match",
       "C. Use a cigarette lighter",
       "D. Ignore it if the flame looks normal"
     ],
     "answer": "A",
-    "explanation": "Gas leaks must never be tested with a flame; use an approved leak-detection method.",
+    "explanation": "Gas leaks must never be tested with a flame. Use an approved leak-detection solution or detector and follow the regulator and torch manufacturer's safe leak-check procedure.",
     "clues": [
       {
-        "phrase": "suspects a leak",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "phrase": "suspects a leak in an oxy-acetylene hose connection",
+        "meaning": "This calls for a controlled leak-detection method. A flame is an ignition source, so the connection must be checked with an approved solution or detector under the equipment's safe procedure."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A match can ignite escaping fuel gas and cause a fire or explosion; it is never an acceptable leak-detection method.",
+      "C": "A cigarette lighter is also an open flame and can ignite the leaking gas.",
+      "D": "A normal-looking flame does not prove a hose connection is leak-free; a leak can accumulate before becoming visible."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -3999,19 +4434,24 @@
     "clues": [
       {
         "phrase": "galvanized steel",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “galvanized steel” points to Use effective local exhaust ventilation and approved preparation procedures. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Local exhaust captures welding fumes near their source; galvanized coatings require appropriate fume controls and procedures.",
+      "C": "A closed room allows hazardous zinc-containing fumes to accumulate.",
+      "D": "Leaning over the weld increases direct exposure to the fume plume; ordinary glasses do not control inhalation."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/welding-fume-extraction.svg",
+      "alt": "Local exhaust hood positioned near a welding area to capture fumes at their source",
+      "caption": "Galvanized-steel welding can release hazardous zinc-containing fumes. Local exhaust ventilation captures fumes near the weld; suitable respiratory protection and safe procedures are also required."
+    }
   },
   {
     "id": "MW-B4-029",
@@ -4030,13 +4470,13 @@
     "clues": [
       {
         "phrase": "minor thermal burn",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “minor thermal burn” points to Cool with clean running water and cover with a clean dressing. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "This is the recommended immediate cooling and protection approach for a minor thermal burn; seek medical help for serious burns.",
+      "C": "Oil traps heat and can contaminate the injured skin.",
+      "D": "Rubbing further damages injured tissue and does not cool the burn."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4061,19 +4501,24 @@
     "clues": [
       {
         "phrase": "lightweight ... outdoor cover",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “lightweight ... outdoor cover” points to Aluminum sheet. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Aluminum has lower density than steel and forms a protective oxide film, making it a suitable lightweight outdoor sheet in many conditions.",
+      "C": "Cast iron is comparatively heavy and brittle for a thin outdoor cover.",
+      "D": "High-carbon tool steel is unnecessarily heavy and intended for hard-wearing tools, not a lightweight cover."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/aluminum-sheet.svg",
+      "alt": "Aluminum sheet stock: Aluminum sheet is lightweight and forms a protective oxide layer.",
+      "caption": "Aluminum sheet stock. Aluminum sheet is lightweight and forms a protective oxide layer."
+    }
   },
   {
     "id": "MW-B4-031",
@@ -4092,13 +4537,13 @@
     "clues": [
       {
         "phrase": "identify brass",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “identify brass” points to Copper and zinc. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Brass is copper alloyed mainly with zinc; this is the defining composition asked for.",
+      "C": "Copper and tin identify the common composition of bronze, not brass.",
+      "D": "Iron and carbon describe steel or cast iron families, not brass."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4123,13 +4568,13 @@
     "clues": [
       {
         "phrase": "electrical bus bar",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “electrical bus bar” points to High electrical conductivity. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Copper is selected for bus bars because it conducts electric current efficiently and has good electrical performance.",
+      "C": "Brittleness is not the property that makes copper useful as an electrical conductor.",
+      "D": "Copper is not the lowest-density metal; low density is not the reason for choosing it here."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4154,13 +4599,13 @@
     "clues": [
       {
         "phrase": "elevated temperatures",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “elevated temperatures” points to Tungsten and molybdenum. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Tungsten and molybdenum are strong carbide-forming alloy additions used in many hot-work and high-speed tool steels to retain hardness at elevated temperatures.",
+      "C": "Zinc and tin are not the principal alloying additions for hot hardness in tool steels.",
+      "D": "Lead and sulfur can impair steel toughness or machinability; they do not provide the stated hot-hardness benefit."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4185,13 +4630,13 @@
     "clues": [
       {
         "phrase": "magnetic ... reddish-brown rust",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “magnetic ... reddish-brown rust” points to Ferrous metal. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Iron-containing metals are classified as ferrous; the magnetic response and reddish-brown rust are consistent clues.",
+      "C": "Non-ferrous metals do not have iron as their principal base metal, so this sample's iron-like behavior points away from that group.",
+      "D": "Pure aluminum is non-ferrous and forms a dull oxide rather than the described reddish-brown iron rust."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4216,13 +4661,13 @@
     "clues": [
       {
         "phrase": "rolled thinner",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “rolled thinner” points to Malleability. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Malleability is the ability to deform under compression into thin sheet without fracture.",
+      "C": "Ductility describes tensile drawing into wire, not primarily rolling into sheet.",
+      "D": "Sonority is the ability to produce a ringing sound when struck."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4247,13 +4692,13 @@
     "clues": [
       {
         "phrase": "drawn through a die",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “drawn through a die” points to Ductility. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Ductility allows a metal to undergo tensile deformation and be drawn through a die into wire.",
+      "C": "Malleability concerns forming sheet under compressive force, not drawing wire.",
+      "D": "Hardness measures resistance to indentation, scratching, or wear; it does not describe wire-forming ability."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4278,13 +4723,13 @@
     "clues": [
       {
         "phrase": "returns to its original shape",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “returns to its original shape” points to Elasticity. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Elasticity is the ability to recover the original shape after the load is removed, provided the elastic limit is not exceeded.",
+      "C": "Plasticity is permanent deformation that remains after the load is removed.",
+      "D": "Brittleness describes fracture with little deformation, not reversible spring action."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4309,13 +4754,13 @@
     "clues": [
       {
         "phrase": "repeated load cycles",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “repeated load cycles” points to Fatigue. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Fatigue is the relevant failure mechanism when repeated stress cycles cause cracking even though each load is below static strength.",
+      "C": "Malleability is a forming property and does not explain cyclic service failure.",
+      "D": "Anodizing is a surface treatment for certain metals, not a repeated-load failure mechanism."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4340,19 +4785,24 @@
     "clues": [
       {
         "phrase": "hard outer layer ... tough core",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “hard outer layer ... tough core” points to Case hardening. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Case hardening creates a harder wear-resistant surface while preserving a comparatively tougher core.",
+      "C": "Annealing generally softens steel and does not create the required hard case.",
+      "D": "Soft soldering joins parts with low-melting filler; it is not a steel surface-hardening treatment."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/case-hardening.svg",
+      "alt": "Cross-section of steel showing a hard outer case around a tougher core",
+      "caption": "Case hardening produces a wear-resistant hard surface while retaining a tougher core."
+    }
   },
   {
     "id": "MW-B4-040",
@@ -4371,13 +4821,13 @@
     "clues": [
       {
         "phrase": "softened ... machinability",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “softened ... machinability” points to Annealing with slow cooling. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Annealing with controlled slow cooling generally softens steel and can improve machinability by reducing hardness and internal stresses.",
+      "C": "Water quenching rapidly hardens suitable steels and may increase brittleness rather than soften them.",
+      "D": "Case hardening is intended to harden the surface, opposite to the requested overall softening."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4402,13 +4852,13 @@
     "clues": [
       {
         "phrase": "cooled in still air",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “cooled in still air” points to Normalizing. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Normalizing heats steel above its critical range and allows it to cool in still air, refining and making the structure more uniform.",
+      "C": "Tempering is normally performed after hardening to reduce brittleness; it is not the described air-cooling treatment.",
+      "D": "Electroplating deposits a metal coating using electrical current and does not refine steel grain by heat treatment."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
@@ -4433,19 +4883,24 @@
     "clues": [
       {
         "phrase": "rapid water quench",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “rapid water quench” points to Rapid cooling creates high thermal and transformation stresses. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Rapid quenching can create steep temperature gradients and transformation stresses; these stresses may crack a steel component.",
+      "C": "Water is generally a faster quenching medium than still air, so this reverses the cooling comparison.",
+      "D": "Quenching does not remove all carbon from steel; carbon content remains a material-composition property."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/water-quenching.svg",
+      "alt": "Water quenching of steel: Rapid water cooling can create steep temperature gradients and transformation stresses.",
+      "caption": "Water quenching of steel. Rapid water cooling can create steep temperature gradients and transformation stresses."
+    }
   },
   {
     "id": "MW-B4-043",
@@ -4464,19 +4919,24 @@
     "clues": [
       {
         "phrase": "outside diameter ... precise",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “outside diameter ... precise” points to Outside micrometer. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "An outside micrometer is designed for precise measurement of external diameters and small thicknesses.",
+      "C": "A steel tape is intended for longer, less precise measurements and is unsuitable for a small precision shaft diameter.",
+      "D": "A try square checks squareness and right angles rather than measuring an outside diameter."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/outside-micrometer.svg",
+      "alt": "Outside micrometer: Frame, anvil, spindle, and thimble measure an external diameter.",
+      "caption": "Outside micrometer. Frame, anvil, spindle, and thimble measure an external diameter."
+    }
   },
   {
     "id": "MW-B4-044",
@@ -4495,19 +4955,24 @@
     "clues": [
       {
         "phrase": "90 degrees",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “90 degrees” points to Try square. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A try square checks whether adjacent faces or edges are perpendicular at 90 degrees.",
+      "C": "A divider transfers distances and steps off intervals; it does not check a right angle directly.",
+      "D": "A feeler gauge measures small gaps or clearances between parts."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/try-square.svg",
+      "alt": "Try square: A stock and perpendicular blade check a right angle.",
+      "caption": "Try square. A stock and perpendicular blade check a right angle."
+    }
   },
   {
     "id": "MW-B4-045",
@@ -4526,19 +4991,24 @@
     "clues": [
       {
         "phrase": "narrow clearance",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “narrow clearance” points to Feeler gauge. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Feeler-gauge leaves are thin calibrated blades intended to measure narrow gaps and clearances.",
+      "C": "A center punch makes an indentation to locate a drill; it is not a clearance-measuring instrument.",
+      "D": "A ball-peen hammer shapes or strikes metal and cannot measure a narrow gap accurately."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/feeler-gauge.svg",
+      "alt": "Feeler gauge: Thin calibrated leaves measure a narrow clearance between two fitted surfaces.",
+      "caption": "Feeler gauge. Thin calibrated leaves measure a narrow clearance between two fitted surfaces."
+    }
   },
   {
     "id": "MW-B4-046",
@@ -4557,19 +5027,24 @@
     "clues": [
       {
         "phrase": "precise angle",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “precise angle” points to Protractor. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A protractor measures and lays out a specified angle on the workpiece.",
+      "C": "A micrometer measures small linear dimensions, not angular layout.",
+      "D": "A file card cleans debris from file teeth; it does not measure angles."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/protractor.svg",
+      "alt": "Protractor: A graduated semicircle measures and lays out angles.",
+      "caption": "Protractor. A graduated semicircle measures and lays out angles."
+    }
   },
   {
     "id": "MW-B4-047",
@@ -4588,19 +5063,24 @@
     "clues": [
       {
         "phrase": "higher gauge number",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “higher gauge number” points to Thinner sheet. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "In common sheet-metal gauge systems, a higher gauge number generally corresponds to a thinner sheet; the exact thickness depends on the material and standard.",
+      "C": "A higher gauge number does not generally mean thicker sheet; the common gauge relationship runs in the opposite direction.",
+      "D": "Gauge number alone does not establish hardness; hardness depends on material and processing."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/sheet-metal-gauge-thickness.svg",
+      "alt": "Sheet-metal gauge thickness comparison: A higher gauge number generally represents a thinner sheet.",
+      "caption": "Sheet-metal gauge thickness comparison. A higher gauge number generally represents a thinner sheet."
+    }
   },
   {
     "id": "MW-B4-048",
@@ -4619,19 +5099,24 @@
     "clues": [
       {
         "phrase": "thick steel rod ... long handles",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “thick steel rod ... long handles” points to Bolt cutter. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Bolt cutters use long handles and compound leverage to cut suitable rods, bolts, chains, and thick wire within the tool's rated capacity.",
+      "C": "Aviation snips are intended for cutting sheet metal, not a thick steel rod.",
+      "D": "A divider transfers measurements and marks intervals; it has no cutting jaws for rod stock."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/bolt-cutter.svg",
+      "alt": "Bolt cutter: Long handles and compound jaws apply leverage to cut suitable rods or bolts.",
+      "caption": "Bolt cutter. Long handles and compound jaws apply leverage to cut suitable rods or bolts."
+    }
   },
   {
     "id": "MW-B4-049",
@@ -4650,19 +5135,24 @@
     "clues": [
       {
         "phrase": "enlarged and smoothed",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “enlarged and smoothed” points to Reamer. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A reamer finishes a previously drilled hole to improve its diameter accuracy and surface finish.",
+      "C": "A tap cuts internal screw threads; it does not simply finish a smooth cylindrical hole.",
+      "D": "A die cuts external threads on a rod or bolt, not the inside diameter of a plain hole."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/reamer.svg",
+      "alt": "Hand reamer: Fluted cutting edges finish a previously drilled hole accurately.",
+      "caption": "Hand reamer. Fluted cutting edges finish a previously drilled hole accurately."
+    }
   },
   {
     "id": "MW-B4-050",
@@ -4681,19 +5171,24 @@
     "clues": [
       {
         "phrase": "internal threads",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “internal threads” points to Tap. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A tap cuts internal threads in a drilled or prepared hole so a bolt can engage.",
+      "C": "A die cuts external threads on the outside of a rod or bolt.",
+      "D": "A file card cleans a file and has no thread-cutting function."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/tap.svg",
+      "alt": "Hand tap: Cutting flutes and threads form internal screw threads in a prepared hole.",
+      "caption": "Hand tap. Cutting flutes and threads form internal screw threads in a prepared hole."
+    }
   },
   {
     "id": "MW-B4-051",
@@ -4712,19 +5207,24 @@
     "clues": [
       {
         "phrase": "shape a rivet head",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “shape a rivet head” points to Ball-peen hammer. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A ball-peen hammer's rounded peen is designed for metal shaping and riveting operations.",
+      "C": "A claw hammer is primarily designed for driving and pulling nails in carpentry.",
+      "D": "A rubber mallet provides softer impact and is not the normal tool for forming a metal rivet head."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/ball-peen-hammer.svg",
+      "alt": "Ball-peen hammer: The flat face and rounded peen shape metal and form rivet heads.",
+      "caption": "Ball-peen hammer. The flat face and rounded peen shape metal and form rivet heads."
+    }
   },
   {
     "id": "MW-B4-052",
@@ -4743,19 +5243,24 @@
     "clues": [
       {
         "phrase": "specified torque",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “specified torque” points to Torque wrench. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A torque wrench measures or limits applied tightening torque so a fastener can meet its specified value.",
+      "C": "Adjustable pliers grip or turn parts but do not provide a calibrated torque reading.",
+      "D": "A cold chisel cuts or chips metal and is unrelated to controlled fastener tightening."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/torque-wrench.svg",
+      "alt": "Torque wrench: A calibrated handle and head apply a specified tightening torque.",
+      "caption": "Torque wrench. A calibrated handle and head apply a specified tightening torque."
+    }
   },
   {
     "id": "MW-B4-053",
@@ -4774,19 +5279,24 @@
     "clues": [
       {
         "phrase": "smooth burrs",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “smooth burrs” points to File. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A file removes small amounts of metal in a controlled way to smooth burrs and refine an edge.",
+      "C": "A center punch makes a locating indentation and does not smooth an edge.",
+      "D": "A torque wrench applies measured turning force to fasteners, not material-removal finishing."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/metal-file.svg",
+      "alt": "Metal file: A toothed file removes small amounts of metal to smooth burrs.",
+      "caption": "Metal file. A toothed file removes small amounts of metal to smooth burrs."
+    }
   },
   {
     "id": "MW-B4-054",
@@ -4805,19 +5315,24 @@
     "clues": [
       {
         "phrase": "continuous toothed loop blade",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “continuous toothed loop blade” points to Metal-cutting bandsaw. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A metal-cutting bandsaw uses a continuous loop of toothed blade and is suitable for cutting pipe and bar stock to length.",
+      "C": "A bench grinder is for grinding and sharpening, not making a controlled length cut through pipe.",
+      "D": "A pan brake bends sheet metal and does not cut pipe stock."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/metal-cutting-bandsaw.svg",
+      "alt": "Metal-cutting bandsaw: A continuous toothed blade travels around wheels to cut stock.",
+      "caption": "Metal-cutting bandsaw. A continuous toothed blade travels around wheels to cut stock."
+    }
   },
   {
     "id": "MW-B4-055",
@@ -4836,19 +5351,24 @@
     "clues": [
       {
         "phrase": "rotating the workpiece",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “rotating the workpiece” points to Lathe. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A lathe rotates the workpiece while a cutting tool removes material to produce cylindrical features such as shafts.",
+      "C": "A milling machine generally rotates the cutter while the workpiece is fed against it; it is not the described turning setup.",
+      "D": "A drill press rotates a drill to make holes rather than turn an external shaft profile."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/lathe.svg",
+      "alt": "Metalworking lathe: The workpiece rotates while a cutting tool produces cylindrical features.",
+      "caption": "Metalworking lathe. The workpiece rotates while a cutting tool produces cylindrical features."
+    }
   },
   {
     "id": "MW-B4-056",
@@ -4867,19 +5387,24 @@
     "clues": [
       {
         "phrase": "rotating multi-tooth cutter",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “rotating multi-tooth cutter” points to Milling machine. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A milling machine uses a rotating multi-tooth cutter while the workpiece is secured and fed on a table.",
+      "C": "A lathe normally rotates the workpiece, making it suited to cylindrical turning rather than the described slot milling.",
+      "D": "A bandsaw cuts stock with a continuous blade; it does not use a rotating multi-tooth milling cutter."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/milling-machine.svg",
+      "alt": "Milling machine: A rotating multi-tooth cutter removes material from a secured workpiece.",
+      "caption": "Milling machine. A rotating multi-tooth cutter removes material from a secured workpiece."
+    }
   },
   {
     "id": "MW-B4-057",
@@ -4898,19 +5423,24 @@
     "clues": [
       {
         "phrase": "large drill bit ... overheats",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “large drill bit ... overheats” points to Reduce spindle speed and use suitable cutting fluid. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Reducing spindle speed and applying suitable cutting fluid lowers heat generation and helps lubricate the cutting zone when drilling hard steel with a large bit.",
+      "C": "Increasing speed and removing lubricant generally raises heat and worsens the overheating problem.",
+      "D": "The workpiece must be secured; holding it by hand risks the drill catching and spinning the work."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/drill-press.svg",
+      "alt": "Drill press: A rotating drill bit feeds vertically into a clamped workpiece.",
+      "caption": "Drill press. A rotating drill bit feeds vertically into a clamped workpiece."
+    }
   },
   {
     "id": "MW-B4-058",
@@ -4929,19 +5459,24 @@
     "clues": [
       {
         "phrase": "visible crack",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “visible crack” points to Do not use it; replace with a compatible undamaged wheel. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A visibly cracked abrasive wheel must be taken out of service and replaced with a compatible, undamaged wheel; inspection and mounting rules still apply.",
+      "C": "Low pressure cannot make a cracked wheel structurally safe; it may still burst at operating speed.",
+      "D": "Tape cannot restore the wheel's structural integrity or safely contain fragments."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/cracked-grinding-wheel.svg",
+      "alt": "Cracked abrasive wheel inspection: A cracked wheel must be removed from service and never run as a test.",
+      "caption": "Cracked abrasive wheel inspection. A cracked wheel must be removed from service and never run as a test."
+    }
   },
   {
     "id": "MW-B4-059",
@@ -4960,19 +5495,24 @@
     "clues": [
       {
         "phrase": "conical transition",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “conical transition” points to Radial-line development. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Radial-line development is used for cones and pyramids because their surface generators radiate from an apex.",
+      "C": "Parallel-line development is used for prisms and cylinders with parallel generators, not a conical surface.",
+      "D": "Isometric projection is a pictorial representation method, not a sheet-metal surface-development method."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/radial-line-cone-development.svg",
+      "alt": "Radial-line development of a cone: The cone's surface generators radiate from its apex in the flat pattern.",
+      "caption": "Radial-line development of a cone. The cone's surface generators radiate from its apex in the flat pattern."
+    }
   },
   {
     "id": "MW-B4-060",
@@ -4991,19 +5531,24 @@
     "clues": [
       {
         "phrase": "folded back on itself",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “folded back on itself” points to Hem. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A hem folds the sheet edge back onto itself, removing the exposed sharp edge and often increasing edge stiffness.",
+      "C": "A lap seam joins overlapping sheets; it is not simply the folded-back edge treatment described.",
+      "D": "A standing seam is a raised seam used to join or stiffen adjacent sheet panels."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/sheet-metal-hem.svg",
+      "alt": "Sheet-metal hem fold: A hem folds the sheet edge back onto itself to cover the sharp edge.",
+      "caption": "Sheet-metal hem fold. A hem folds the sheet edge back onto itself to cover the sharp edge."
+    }
   },
   {
     "id": "MW-B4-061",
@@ -5022,19 +5567,24 @@
     "clues": [
       {
         "phrase": "reduce local bearing pressure",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “reduce local bearing pressure” points to Spreads load over a larger area. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A washer spreads the clamping load over a larger bearing area and can help protect the sheet surface.",
+      "C": "Internal threads are cut with a tap, not created by a washer.",
+      "D": "A washer does not change the melting point of the sheet metal."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/washer-load-distribution.svg",
+      "alt": "Washer load distribution: A washer spreads the fastener's clamping force over a larger bearing area.",
+      "caption": "Washer load distribution. A washer spreads the fastener's clamping force over a larger bearing area."
+    }
   },
   {
     "id": "MW-B4-062",
@@ -5053,19 +5603,24 @@
     "clues": [
       {
         "phrase": "copper electrodes ... overlapping sheets",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “copper electrodes ... overlapping sheets” points to Resistance spot welding. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Resistance spot welding uses current and pressure between opposed electrodes to form localized weld nuggets, commonly on overlapping sheet metal.",
+      "C": "Gas tungsten arc welding uses a tungsten arc and shielding gas rather than opposed resistance-welding electrodes squeezing overlapping sheets.",
+      "D": "Shielded metal arc welding uses a flux-coated consumable electrode and an arc, not the described copper-electrode resistance process."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/resistance-spot-welding.svg",
+      "alt": "Resistance spot welding: Opposed electrodes apply pressure and current to form a localized weld nugget.",
+      "caption": "Resistance spot welding. Opposed electrodes apply pressure and current to form a localized weld nugget."
+    }
   },
   {
     "id": "MW-B4-063",
@@ -5084,19 +5639,24 @@
     "clues": [
       {
         "phrase": "non-consumable tungsten electrode",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “non-consumable tungsten electrode” points to Gas tungsten arc welding. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Gas tungsten arc welding uses a non-consumable tungsten electrode and inert shielding gas; filler may be added separately when needed.",
+      "C": "Gas metal arc welding uses a continuously fed consumable wire electrode, not a non-consumable tungsten electrode.",
+      "D": "Flux-cored arc welding uses a tubular flux-filled wire electrode, not a separate tungsten electrode."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/gas-tungsten-arc-welding.svg",
+      "alt": "Gas tungsten arc welding: A non-consumable tungsten electrode and shielding gas protect the weld pool.",
+      "caption": "Gas tungsten arc welding. A non-consumable tungsten electrode and shielding gas protect the weld pool."
+    }
   },
   {
     "id": "MW-B4-064",
@@ -5115,19 +5675,24 @@
     "clues": [
       {
         "phrase": "overhead groove weld",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “overhead groove weld” points to 4G. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "The 4G designation identifies the overhead position for a groove weld in common welding position terminology.",
+      "C": "1G is the flat groove-welding position, not overhead.",
+      "D": "2G is the horizontal groove-welding position, not overhead."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/welding-position-4g.svg",
+      "alt": "4G overhead groove-welding position: The 4G designation identifies the overhead groove-welding position.",
+      "caption": "4G overhead groove-welding position. The 4G designation identifies the overhead groove-welding position."
+    }
   },
   {
     "id": "MW-B4-065",
@@ -5146,19 +5711,24 @@
     "clues": [
       {
         "phrase": "unfilled groove ... beside the weld",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “unfilled groove ... beside the weld” points to Undercut. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Undercut is a groove melted into the base metal near the weld toe or root that is left unfilled.",
+      "C": "Porosity consists of gas cavities or pores in the weld metal, not a groove along the weld edge.",
+      "D": "Slag inclusion is nonmetallic slag trapped in the weld, not an unfilled groove at the toe."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/weld-undercut-defect.svg",
+      "alt": "Weld undercut defect: Undercut is an unfilled groove melted into base metal beside the weld bead.",
+      "caption": "Weld undercut defect. Undercut is an unfilled groove melted into base metal beside the weld bead."
+    }
   },
   {
     "id": "MW-B4-066",
@@ -5177,19 +5747,24 @@
     "clues": [
       {
         "phrase": "not bonded to the side wall",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “not bonded to the side wall” points to Lack of fusion. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Lack of fusion means the weld metal has not properly fused with the joint sidewall, root, or previous weld pass.",
+      "C": "Excessive reinforcement is excess weld metal height; it does not describe a sidewall that remains unbonded.",
+      "D": "Spatter is scattered droplets around the weld and does not identify an unfused joint interface."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/lack-of-fusion-defect.svg",
+      "alt": "Lack-of-fusion weld defect: Weld metal has failed to fuse with the joint sidewall or previous pass.",
+      "caption": "Lack-of-fusion weld defect. Weld metal has failed to fuse with the joint sidewall or previous pass."
+    }
   },
   {
     "id": "MW-B4-067",
@@ -5208,19 +5783,24 @@
     "clues": [
       {
         "phrase": "E7018",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “E7018” points to Keep it dry and follow manufacturer storage instructions. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Low-hydrogen E7018 electrodes must be kept dry and stored or reconditioned according to the manufacturer's specified temperature and exposure limits.",
+      "C": "Soaking an electrode introduces moisture and can cause hydrogen-related weld cracking.",
+      "D": "Leaving the package open in humid air allows moisture absorption and defeats low-hydrogen control."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/e7018-low-hydrogen-electrode.svg",
+      "alt": "E7018 low-hydrogen welding electrode: The flux coating on a low-hydrogen electrode must be kept dry.",
+      "caption": "E7018 low-hydrogen welding electrode. The flux coating on a low-hydrogen electrode must be kept dry."
+    }
   },
   {
     "id": "MW-B4-068",
@@ -5239,19 +5819,24 @@
     "clues": [
       {
         "phrase": "internal flaws without destroying",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “internal flaws without destroying” points to Ultrasonic testing. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Ultrasonic testing is a nondestructive method that can detect internal discontinuities without destroying the component.",
+      "C": "A bend test is a destructive or semi-destructive mechanical test and does not preserve the tested specimen unchanged.",
+      "D": "A tensile test to failure intentionally loads the specimen until it breaks, so it is destructive."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/ultrasonic-testing.svg",
+      "alt": "Ultrasonic nondestructive testing: A probe sends sound waves into a component and receives reflections from internal flaws.",
+      "caption": "Ultrasonic nondestructive testing. A probe sends sound waves into a component and receives reflections from internal flaws."
+    }
   },
   {
     "id": "MW-B4-069",
@@ -5270,19 +5855,24 @@
     "clues": [
       {
         "phrase": "below about 450°C",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “below about 450°C” points to Soldering. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Soldering uses a filler metal that melts below about 450°C while the base metals remain solid, matching the stated joining method.",
+      "C": "Brazing uses filler metal that melts above about 450°C while the base metals remain solid.",
+      "D": "Fusion welding melts the base metal at the joint, contrary to the condition that the wires remain solid."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/soldering-brazing-joint.svg",
+      "alt": "Soldered joint cross-section: Soldering melts the filler while the base metals remain solid.",
+      "caption": "Soldered joint cross-section. Soldering melts the filler while the base metals remain solid."
+    }
   },
   {
     "id": "MW-B4-070",
@@ -5301,19 +5891,24 @@
     "clues": [
       {
         "phrase": "silver-based filler ... base metals remain solid",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “silver-based filler ... base metals remain solid” points to Brazing. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Brazing uses a filler above about 450°C but below the base metals' melting temperatures; capillary action draws the filler through a close-fitting joint.",
+      "C": "Soft soldering uses lower-melting filler, generally below about 450°C, so it does not match the stated silver-brazing temperature range.",
+      "D": "Fusion welding melts the base metal at the joint, whereas the situation explicitly keeps both base metals solid."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Metalworks Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Metalworks"
+    "iaArea": "Metalworks",
+    "visual": {
+      "src": "./visuals/soldering-brazing-joint.svg",
+      "alt": "Brazed joint cross-section: Brazing melts the higher-temperature filler while the base metals remain solid.",
+      "caption": "Brazed joint cross-section. Brazing melts the higher-temperature filler while the base metals remain solid."
+    }
   },
   {
     "id": "TD-B4-027",
@@ -5332,19 +5927,24 @@
     "clues": [
       {
         "phrase": "horizontal lines ... board edge",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “horizontal lines ... board edge” points to T-square. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A divider has two pointed legs for transferring or stepping off distances; it does not guide horizontal drawing lines against the board edge.",
+      "C": "A French curve is used to draw smooth irregular curves, not horizontal lines or triangle guides.",
+      "D": "An erasing shield isolates a small area during erasing; it is not a line-drawing guide."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/t-square.svg",
+      "alt": "T-square: A long blade and head guide horizontal lines against the drawing-board edge.",
+      "caption": "T-square. A long blade and head guide horizontal lines against the drawing-board edge."
+    }
   },
   {
     "id": "TD-B4-028",
@@ -5363,19 +5963,24 @@
     "clues": [
       {
         "phrase": "irregular curve",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “irregular curve” points to French curve. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A triangular scale measures drawing proportions; its straight edges do not create the smooth irregular curve described.",
+      "C": "A protractor measures or lays out angles rather than connecting arbitrary plotted points with a flowing curve.",
+      "D": "A T-square guides horizontal lines and triangles but cannot produce a non-circular irregular curve."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/french-curve.svg",
+      "alt": "French curve: A variable curve template joins plotted points with a smooth non-circular curve.",
+      "caption": "French curve. A variable curve template joins plotted points with a smooth non-circular curve."
+    }
   },
   {
     "id": "TD-B4-029",
@@ -5394,19 +5999,24 @@
     "clues": [
       {
         "phrase": "step off equal distances",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “step off equal distances” points to Divider. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A divider has two pointed legs and transfers a set distance repeatedly along a line.",
+      "C": "A compass has one needle point and one pencil or lead leg for circles and arcs, not stepping off distances with two points.",
+      "D": "A technical pen produces ink lines; it does not transfer or step off measured intervals."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/divider.svg",
+      "alt": "Drafting divider: Two pointed legs transfer measurements and step off equal intervals.",
+      "caption": "Drafting divider. Two pointed legs transfer measurements and step off equal intervals."
+    }
   },
   {
     "id": "TD-B4-030",
@@ -5425,19 +6035,24 @@
     "clues": [
       {
         "phrase": "fixed center and radius",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “fixed center and radius” points to Compass. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A compass maintains a fixed center point and radius while drawing circles and circular arcs.",
+      "C": "A divider has two pointed legs for transferring distances and does not draw a continuous pencil arc.",
+      "D": "A French curve creates non-circular curves through plotted points rather than a true circular arc."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/compass.svg",
+      "alt": "Drafting compass: A needle leg anchors the center while the pencil leg draws a circular arc.",
+      "caption": "Drafting compass. A needle leg anchors the center while the pencil leg draws a circular arc."
+    }
   },
   {
     "id": "TD-B4-031",
@@ -5456,19 +6071,24 @@
     "clues": [
       {
         "phrase": "resist moisture and tearing",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “resist moisture and tearing” points to Mylar polyester film. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Mylar polyester drafting film is durable, moisture-resistant, and dimensionally stable, making it appropriate for a permanent drawing.",
+      "C": "Newsprint is thin and fragile and is not dimensionally stable enough for a permanent technical record.",
+      "D": "Ordinary tracing paper is more vulnerable to moisture and tearing than polyester drafting film."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/mylar-drafting-film.svg",
+      "alt": "Mylar polyester drafting film: A durable, moisture-resistant polyester sheet supports stable technical drawings.",
+      "caption": "Mylar polyester drafting film. A durable, moisture-resistant polyester sheet supports stable technical drawings."
+    }
   },
   {
     "id": "TD-B4-032",
@@ -5487,19 +6107,24 @@
     "clues": [
       {
         "phrase": "without disturbing nearby lines",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “without disturbing nearby lines” points to Erasing shield. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "An erasing shield has slots or openings that expose only the selected area, protecting nearby lines from accidental erasure.",
+      "C": "A triangular scale measures drawing dimensions at a chosen scale; it does not isolate an erasing area.",
+      "D": "A drafting machine guides drawing lines and angles; it is not an erasing mask."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/erasing-shield.svg",
+      "alt": "Erasing shield: A thin slotted plate protects nearby lines while a selected area is erased.",
+      "caption": "Erasing shield. A thin slotted plate protects nearby lines while a selected area is erased."
+    }
   },
   {
     "id": "TD-B4-033",
@@ -5518,19 +6143,24 @@
     "clues": [
       {
         "phrase": "circles, ellipses, and electrical symbols",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “circles, ellipses, and electrical symbols” points to Drafting templates. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Drafting templates contain standardized cutouts for repeatable circles, ellipses, and symbols.",
+      "C": "A steel rule measures straight lengths but does not provide standardized shape cutouts.",
+      "D": "A center punch marks a drilling location on metal and is unrelated to drawing templates."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/drafting-templates.svg",
+      "alt": "Drafting templates: Standard cutouts guide repeated circles, ellipses, and symbols.",
+      "caption": "Drafting templates. Standard cutouts guide repeated circles, ellipses, and symbols."
+    }
   },
   {
     "id": "TD-B4-034",
@@ -5549,19 +6179,24 @@
     "clues": [
       {
         "phrase": "standardized widths",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “standardized widths” points to Technical pen. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A technical pen has a precision nib designed to produce consistent ink-line widths for technical drawings.",
+      "C": "A divider transfers distances and does not draw ink lines.",
+      "D": "A protractor measures and lays out angles but does not control ink-line thickness."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/technical-pen.svg",
+      "alt": "Technical pen: A precision tubular nib produces consistent ink lines.",
+      "caption": "Technical pen. A precision tubular nib produces consistent ink lines."
+    }
   },
   {
     "id": "TD-B4-035",
@@ -5580,19 +6215,24 @@
     "clues": [
       {
         "phrase": "title, scale, date ... sheet number",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “title, scale, date ... sheet number” points to Title block. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "The title block contains drawing identification data such as title, scale, date, drafter, and sheet number.",
+      "C": "A cutting-plane line indicates where an object is imagined to be cut for a sectional view.",
+      "D": "Section hatching identifies surfaces intersected by the cutting plane, not drawing identification data."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/title-block.svg",
+      "alt": "Technical drawing title block: The title block groups drawing title, scale, date, drafter, and sheet identification.",
+      "caption": "Technical drawing title block. The title block groups drawing title, scale, date, drafter, and sheet identification."
+    }
   },
   {
     "id": "TD-B4-036",
@@ -5611,19 +6251,24 @@
     "clues": [
       {
         "phrase": "smaller sheet",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “smaller sheet” points to Reduction scale. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A reduction scale represents an actual object at a smaller proportional size so it fits on the drawing sheet.",
+      "C": "An enlargement scale makes a small object appear larger than actual size, the opposite of the requirement.",
+      "D": "A full-size scale represents the object at its actual dimensions and would not reduce it."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/reduction-scale.svg",
+      "alt": "Reduction scale: The drawing remains proportional while smaller than the real object.",
+      "caption": "Reduction scale. The drawing remains proportional while smaller than the real object."
+    }
   },
   {
     "id": "TD-B4-037",
@@ -5642,19 +6287,24 @@
     "clues": [
       {
         "phrase": "2.4 meters ... millimeters",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “2.4 meters ... millimeters” points to 2,400 mm. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "There are 1,000 millimeters in one meter, so 2.4 meters converts to 2,400 millimeters.",
+      "C": "240 millimeters equals 0.24 meter, so it is ten times too small.",
+      "D": "24 millimeters equals 0.024 meter, far below the given 2.4 meters."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/metric-conversion.svg",
+      "alt": "Metric length conversion: One meter equals one thousand millimeters; 2.4 meters equals 2,400 millimeters.",
+      "caption": "Metric length conversion. One meter equals one thousand millimeters; 2.4 meters equals 2,400 millimeters."
+    }
   },
   {
     "id": "TD-B4-038",
@@ -5673,19 +6323,24 @@
     "clues": [
       {
         "phrase": "8 inches",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “8 inches” points to 203.2 mm. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Eight inches multiplied by 25.4 millimeters per inch equals 203.2 millimeters.",
+      "C": "20.32 millimeters is one-tenth of the correct conversion and reflects a decimal-place error.",
+      "D": "2,032 millimeters is ten times the correct conversion because the decimal point is misplaced."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/inch-conversion.svg",
+      "alt": "Inch-to-millimeter conversion: Eight inches multiplied by 25.4 millimeters per inch equals 203.2 millimeters.",
+      "caption": "Inch-to-millimeter conversion. Eight inches multiplied by 25.4 millimeters per inch equals 203.2 millimeters."
+    }
   },
   {
     "id": "TD-B4-039",
@@ -5704,19 +6359,24 @@
     "clues": [
       {
         "phrase": "uniform strokes",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “uniform strokes” points to Gothic. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Gothic technical lettering uses simple, uniform strokes and is commonly selected for clear, legible technical labels.",
+      "C": "Roman lettering has contrasting thick and thin strokes and serifs, unlike the simple uniform-stroke requirement.",
+      "D": "Old English lettering is ornate and decorative, reducing clarity for ordinary technical titles."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/gothic-lettering.svg",
+      "alt": "Gothic technical lettering: Simple uniform strokes support clear technical labels.",
+      "caption": "Gothic technical lettering. Simple uniform strokes support clear technical labels."
+    }
   },
   {
     "id": "TD-B4-040",
@@ -5735,19 +6395,24 @@
     "clues": [
       {
         "phrase": "lowercase letter height",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “lowercase letter height” points to Waist line. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "The waist line sets the height of lowercase letters such as a, c, e, m, n, and o.",
+      "C": "The cap line marks the top height of capital letters, not the lowercase body height described.",
+      "D": "A drop line is not the standard guide for the x-height of these lowercase letters."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/lettering-waistline.svg",
+      "alt": "Lettering guide lines: The waist line controls lowercase body height between the cap and base lines.",
+      "caption": "Lettering guide lines. The waist line controls lowercase body height between the cap and base lines."
+    }
   },
   {
     "id": "TD-B4-041",
@@ -5766,19 +6431,24 @@
     "clues": [
       {
         "phrase": "imaginary cut ... direction of sight",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “imaginary cut ... direction of sight” points to Cutting-plane line. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A cutting-plane line marks the location of an imaginary cut and uses arrows to show the direction of sight for the section.",
+      "C": "An extension line extends from a feature to show the limits of a dimension.",
+      "D": "A border line frames the drawing sheet or drawing area and does not identify an internal cut."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/cutting-plane-section.svg",
+      "alt": "Cutting-plane line: The cutting-plane line marks the imaginary cut and indicates viewing direction.",
+      "caption": "Cutting-plane line. The cutting-plane line marks the imaginary cut and indicates viewing direction."
+    }
   },
   {
     "id": "TD-B4-042",
@@ -5797,19 +6467,24 @@
     "clues": [
       {
         "phrase": "cut surfaces",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “cut surfaces” points to Parallel section lines. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Section lines are thin, usually parallel hatch marks used to identify material cut by the section plane.",
+      "C": "Center lines identify axes, centers, or symmetry and do not hatch cut material.",
+      "D": "Hidden lines show edges or features not visible in the current view; they do not represent sectioned surfaces."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/cutting-plane-section.svg",
+      "alt": "Section hatching: Parallel section lines identify material intersected by the cutting plane.",
+      "caption": "Section hatching. Parallel section lines identify material intersected by the cutting plane."
+    }
   },
   {
     "id": "TD-B4-043",
@@ -5828,19 +6503,24 @@
     "clues": [
       {
         "phrase": "long uniform pipe ... zigzags",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “long uniform pipe ... zigzags” points to Long-break line. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A long-break line is used to shorten long uniform objects such as pipes or beams in a drawing.",
+      "C": "A short-break line typically shows a small local break with an irregular freehand appearance rather than the conventional long ruled zigzag.",
+      "D": "A leader line connects a note or dimension to a specific feature."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/long-break-line.svg",
+      "alt": "Long-break line: A long-break line shortens a long uniform object such as a pipe.",
+      "caption": "Long-break line. A long-break line shortens a long uniform object such as a pipe."
+    }
   },
   {
     "id": "TD-B4-044",
@@ -5859,19 +6539,24 @@
     "clues": [
       {
         "phrase": "alternate position",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “alternate position” points to Phantom line. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Phantom lines show alternate positions of moving parts or repeated positions in a mechanism drawing.",
+      "C": "A dimension line gives the measured size or distance between extension lines.",
+      "D": "A border line frames the sheet or drawing view and does not represent a moving part's alternate position."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/phantom-line.svg",
+      "alt": "Phantom line: Phantom lines show alternate positions of moving parts.",
+      "caption": "Phantom line. Phantom lines show alternate positions of moving parts."
+    }
   },
   {
     "id": "TD-B4-045",
@@ -5890,19 +6575,24 @@
     "clues": [
       {
         "phrase": "perpendicular bisector",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “perpendicular bisector” points to Draw equal-radius arcs from both endpoints and connect their intersections. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Equal-radius arcs from both endpoints intersect at points equidistant from the endpoints; joining those intersections constructs the perpendicular bisector.",
+      "C": "Estimating by eye does not guarantee equal halves or a true 90-degree relationship.",
+      "D": "Random circles have no controlled equal radius or geometric relationship to the segment endpoints."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/perpendicular-bisector.svg",
+      "alt": "Perpendicular bisector construction: Equal-radius arcs create a line that bisects a segment at 90 degrees.",
+      "caption": "Perpendicular bisector construction. Equal-radius arcs create a line that bisects a segment at 90 degrees."
+    }
   },
   {
     "id": "TD-B4-046",
@@ -5921,19 +6611,24 @@
     "clues": [
       {
         "phrase": "five equal parts",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “five equal parts” points to Step equal intervals with a divider or slanted construction line. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Equal intervals stepped with a divider or transferred from an equally spaced slanted construction line create five equal divisions accurately.",
+      "C": "Random points cannot ensure equal spacing or accurate division.",
+      "D": "A center punch is a metalworking marking tool, not a geometric construction method for a drawing."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/equal-segment-division.svg",
+      "alt": "Dividing a line into five equal parts: Equal intervals create five equal divisions along a segment.",
+      "caption": "Dividing a line into five equal parts. Equal intervals create five equal divisions along a segment."
+    }
   },
   {
     "id": "TD-B4-047",
@@ -5952,19 +6647,24 @@
     "clues": [
       {
         "phrase": "two equal angles",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “two equal angles” points to Divide the angle into two equal angles. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "An angle bisector divides the original angle into two congruent angles of equal measure.",
+      "C": "Making one angle twice the other does not bisect the original angle.",
+      "D": "A line parallel to one side does not necessarily pass through the vertex or split the angle equally."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/angle-bisector.svg",
+      "alt": "Angle bisector construction: An angle bisector divides an angle into two equal angles.",
+      "caption": "Angle bisector construction. An angle bisector divides an angle into two equal angles."
+    }
   },
   {
     "id": "TD-B4-048",
@@ -5983,19 +6683,24 @@
     "clues": [
       {
         "phrase": "diameter ... R12",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “diameter ... R12” points to Use the diameter symbol before 12. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "The diameter symbol identifies a circular feature's diameter; R is reserved for radius.",
+      "C": "R denotes radius, not diameter, so retaining it would misstate the hole size.",
+      "D": "Removing the dimension leaves the hole size unspecified and does not correct the notation."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/diameter-symbol.svg",
+      "alt": "Diameter and radius notation: The diameter symbol denotes a full circle width; R denotes radius.",
+      "caption": "Diameter and radius notation. The diameter symbol denotes a full circle width; R denotes radius."
+    }
   },
   {
     "id": "TD-B4-049",
@@ -6014,19 +6719,24 @@
     "clues": [
       {
         "phrase": "equally above and below",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “equally above and below” points to Bilateral tolerance. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Bilateral tolerance permits variation on both sides of the nominal dimension, typically with plus and minus limits.",
+      "C": "Unilateral tolerance permits variation in only one direction from the nominal size.",
+      "D": "A leader line connects a note to a feature and is not a tolerance type."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/bilateral-tolerance.svg",
+      "alt": "Bilateral tolerance: A bilateral tolerance permits variation above and below the nominal dimension.",
+      "caption": "Bilateral tolerance. A bilateral tolerance permits variation above and below the nominal dimension."
+    }
   },
   {
     "id": "TD-B4-050",
@@ -6045,19 +6755,24 @@
     "clues": [
       {
         "phrase": "crowded drawing",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “crowded drawing” points to Place dimensions outside views where possible and avoid crossings. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Placing dimensions outside views where practical and avoiding crossings improves legibility and reduces ambiguity.",
+      "C": "Running dimensions through the object can obscure geometry and make the drawing difficult to interpret.",
+      "D": "Repeating values can create conflicting or redundant dimensions if revisions are made."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/dimension-placement.svg",
+      "alt": "Clear dimension placement: Dimensions are placed clearly outside views where possible, with extension lines.",
+      "caption": "Clear dimension placement. Dimensions are placed clearly outside views where possible, with extension lines."
+    }
   },
   {
     "id": "TD-B4-051",
@@ -6076,19 +6791,24 @@
     "clues": [
       {
         "phrase": "first-angle projection",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “first-angle projection” points to Below the front view. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "In first-angle projection, the top view is placed below the front view because the object is imagined between the observer and the projection plane.",
+      "C": "Placing the top view above the front view is the third-angle arrangement, not first-angle.",
+      "D": "Views should not overlap; overlapping destroys clear projection relationships."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/orthographic-first-angle.svg",
+      "alt": "First-angle orthographic projection: The top view is placed below the front view in first-angle projection.",
+      "caption": "First-angle orthographic projection. The top view is placed below the front view in first-angle projection."
+    }
   },
   {
     "id": "TD-B4-052",
@@ -6107,19 +6827,24 @@
     "clues": [
       {
         "phrase": "third-angle ... right-side view",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “third-angle ... right-side view” points to To the right of the front view. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "In third-angle projection, the right-side view is placed to the right of the front view, matching the side from which it is viewed.",
+      "C": "Placing the right-side view to the left of the front view is the first-angle arrangement.",
+      "D": "The view below the front view is the bottom view in third-angle layout, not the right-side view."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/orthographic-third-angle.svg",
+      "alt": "Third-angle orthographic projection: The right-side view is placed to the right of the front view in third-angle projection.",
+      "caption": "Third-angle orthographic projection. The right-side view is placed to the right of the front view in third-angle projection."
+    }
   },
   {
     "id": "TD-B4-053",
@@ -6138,19 +6863,24 @@
     "clues": [
       {
         "phrase": "six principal views",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “six principal views” points to Front, rear, top, bottom, left, and right. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "The six principal orthographic views are front, rear, top, bottom, left-side, and right-side views.",
+      "C": "This list mixes pictorial, sectional, and plan terms rather than naming the six principal orthographic directions.",
+      "D": "Compass directions are geographic orientation terms and do not name standard orthographic views."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/six-orthographic-views.svg",
+      "alt": "Six principal orthographic views: The six principal views are front, rear, top, bottom, left, and right.",
+      "caption": "Six principal orthographic views. The six principal views are front, rear, top, bottom, left, and right."
+    }
   },
   {
     "id": "TD-B4-054",
@@ -6169,19 +6899,24 @@
     "clues": [
       {
         "phrase": "exterior on one half ... internal on the other",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “exterior on one half ... internal on the other” points to Half section. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A half section is suited to a symmetrical part, showing exterior form on one half and interior construction on the other.",
+      "C": "A full section exposes the entire cut interior and does not retain one exterior half in the described combined view.",
+      "D": "A broken-out section reveals only a local interior area rather than dividing a symmetrical view into two halves."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/half-section.svg",
+      "alt": "Half-section view: One half shows the exterior while the other half reveals internal construction.",
+      "caption": "Half-section view. One half shows the exterior while the other half reveals internal construction."
+    }
   },
   {
     "id": "TD-B4-055",
@@ -6200,19 +6935,24 @@
     "clues": [
       {
         "phrase": "bent cutting plane",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “bent cutting plane” points to Offset section. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "An offset section bends the cutting plane so it passes through several important internal features in one view.",
+      "C": "A half section is mainly used for symmetrical objects and does not describe a jogged cutting plane.",
+      "D": "A removed section is drawn separately from the main view and does not define the bent cutting-plane path."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/offset-section.svg",
+      "alt": "Offset section: A bent cutting plane passes through several internal features.",
+      "caption": "Offset section. A bent cutting plane passes through several internal features."
+    }
   },
   {
     "id": "TD-B4-056",
@@ -6231,19 +6971,24 @@
     "clues": [
       {
         "phrase": "small local area is removed",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “small local area is removed” points to Broken-out section. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "A broken-out section removes a small local portion of a view to reveal an interior cavity while leaving the rest of the exterior view intact.",
+      "C": "A full section cuts through the entire object and exposes the full sectional interior.",
+      "D": "First-angle projection is an orthographic view arrangement, not a local cutaway technique."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/broken-out-section.svg",
+      "alt": "Broken-out section: A local cutaway reveals a cavity while the rest remains an exterior view.",
+      "caption": "Broken-out section. A local cutaway reveals a cavity while the rest remains an exterior view."
+    }
   },
   {
     "id": "TD-B4-057",
@@ -6262,19 +7007,24 @@
     "clues": [
       {
         "phrase": "different angles and scales",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “different angles and scales” points to Trimetric. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Trimetric projection uses three different axis angles and three different foreshortening scales, matching the described pictorial view.",
+      "C": "Isometric projection uses equal foreshortening along all three axes, not three different scales.",
+      "D": "Dimetric projection has two equal axes or scales and one different, not all three different."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/axonometric-trimetric.svg",
+      "alt": "Trimetric projection axes: Trimetric projection uses three different axis directions and foreshortening scales.",
+      "caption": "Trimetric projection axes. Trimetric projection uses three different axis directions and foreshortening scales."
+    }
   },
   {
     "id": "TD-B4-058",
@@ -6293,19 +7043,24 @@
     "clues": [
       {
         "phrase": "two axes share equal",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “two axes share equal” points to Dimetric. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Dimetric projection has two axes with equal foreshortening and a third that differs.",
+      "C": "Trimetric projection uses three different axis scales or foreshortening relationships.",
+      "D": "Isometric projection uses equal relationships for all three axes, not two equal and one different."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/axonometric-dimetric.svg",
+      "alt": "Dimetric projection axes: Dimetric projection has two equal axis scales and one different axis scale.",
+      "caption": "Dimetric projection axes. Dimetric projection has two equal axis scales and one different axis scale."
+    }
   },
   {
     "id": "TD-B4-059",
@@ -6324,19 +7079,24 @@
     "clues": [
       {
         "phrase": "depth at full scale",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “depth at full scale” points to Cavalier oblique. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Cavalier oblique keeps the front face in true shape and draws receding depth at full scale.",
+      "C": "Cabinet oblique also keeps the front face true shape but reduces depth, commonly to half scale, to lessen distortion.",
+      "D": "Isometric projection uses three equal axonometric axes rather than a true-shape front face with oblique depth."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/cavalier-oblique.svg",
+      "alt": "Cavalier oblique projection: The front face remains true shape and receding depth is drawn at full scale.",
+      "caption": "Cavalier oblique projection. The front face remains true shape and receding depth is drawn at full scale."
+    }
   },
   {
     "id": "TD-B4-060",
@@ -6355,18 +7115,23 @@
     "clues": [
       {
         "phrase": "third vanishing point",
-        "meaning": "This clue identifies the principle or tool needed to solve the situation."
+        "meaning": "The phrase “third vanishing point” points to Three-point perspective. It describes the task, property, condition, or drawing convention that distinguishes the best answer from the alternatives."
       }
     ],
     "wrongOptions": {
-      "B": "This choice does not match the stated task or technical requirement.",
-      "C": "This choice does not match the stated task or technical requirement.",
-      "D": "This choice does not match the stated task or technical requirement."
+      "B": "Three-point perspective adds a third vanishing point for vertical edges, useful when viewing a tall building from a low or high angle.",
+      "C": "One-point perspective has one vanishing point and keeps vertical edges parallel in the usual setup.",
+      "D": "Isometric projection uses parallel axes without vanishing points, so vertical edges do not converge."
     },
     "difficulty": "Application and analysis",
     "batch": 4,
     "source": "Technical Drafting Complete Handout, user-provided PDF.",
     "sourceType": "user-provided reference handout",
-    "iaArea": "Technical Drafting"
+    "iaArea": "Technical Drafting",
+    "visual": {
+      "src": "./visuals/three-point-perspective.svg",
+      "alt": "Three-point perspective: Three vanishing points allow vertical edges to converge in a tall-building view.",
+      "caption": "Three-point perspective. Three vanishing points allow vertical edges to converge in a tall-building view."
+    }
   }
 ]
