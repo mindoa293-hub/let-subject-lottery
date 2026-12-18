@@ -2,7 +2,7 @@
 
 ## Scope
 
-The IA subject is one 200-question bank covering the supplied Industrial Arts learning materials:
+The IA subject is one unified 200-question bank (one lottery subject, subject ID `S25`) covering all supplied Industrial Arts learning materials. Metalworks, Technical Drafting, and Refrigeration and Air-Conditioning are content divisions inside that one IA bank, not separate lottery subjects.
 
 - Metalworks Complete Handout and Metalworks Slide Lesson
 - Technical Drafting Complete Handout
@@ -20,7 +20,7 @@ The existing live website must remain unchanged while this work is developed on 
 | Refrigeration and Air-Conditioning | 70 | Safety; heat and basic principles; vapor-compression cycle; components; refrigerants and environmental care; tools and instruments; materials; electrical parts; unit types; installation, maintenance and troubleshooting |
 | **Total** | **200** | **One complete IA subject bank** |
 
-The current repository contains 50 RAC questions (RAC Batch 1), not a complete 200-question IA bank. These will be audited and retained where sound; they will not be blindly duplicated to reach the target.
+The unified file `ia-question-bank.json` now contains the existing 50 RAC questions, tagged under the RAC content area. The app's IA loader now reads this unified file (with the old RAC file retained as a fallback). The IA bank is therefore started but is not yet complete: 150 further questions must be authored across Metalworks, Drafting, and additional RAC coverage. Existing questions will be audited and retained where sound; they will not be blindly duplicated.
 
 ## Mandatory question standard
 
@@ -53,8 +53,8 @@ Visuals are part of the learning content, not decoration.
 - Subject ID for Industrial Arts is `S25`.
 - The current app already supports post-answer learning cards through `tool-cards.json`.
 - The current implementation points every RAC learning card to the same complete `rac-visual-atlas.png`. This is not sufficiently specific for the requested one-item-per-image standard and must be replaced with per-card image references/crops.
-- Current RAC question data: 50 items across Safety (5), Heat and principles (5), Cycle and components (7), Refrigerants (4), Tools (16), Materials (5), Electrical parts (3), Air-conditioning units (4), and Installation and service (1).
-- No Metalworks or Drafting question-bank JSON file was found in the current repository tree. These banks must be authored from the supplied materials rather than assumed to exist.
+- Current unified IA bank: 50 RAC items across Safety (5), Heat and principles (5), Cycle and components (7), Refrigerants (4), Tools (16), Materials (5), Electrical parts (3), Air-conditioning units (4), and Installation and service (1).
+- No Metalworks or Drafting question-bank JSON file was found in the current repository tree. Their questions must be authored and appended to `ia-question-bank.json`, rather than creating separate lottery subjects or separate final subject banks.
 - The current RAC atlas is available in the repository. The Drafting and Metalworks handouts provide substantial topic coverage; the supplied Metalworks slide lesson is an additional teaching reference. Their visual content must be inspected and extracted/matched before claiming every item has an original image.
 
 ## Safety and release procedure
