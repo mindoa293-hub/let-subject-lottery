@@ -1630,5 +1630,713 @@
     "source": "Daikin split-system installation and operation manual, condensate drain piping guidance; see also manufacturer installation instructions requiring a downward slope and avoidance of traps or kinks.",
     "sourceType": "manufacturer-guidance",
     "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-001",
+    "subjectId": "S25",
+    "topic": "Refrigerants",
+    "type": "situational",
+    "question": "A refrigerator technician identifies the refrigerant as R-600a before beginning service. Which additional precaution is especially important because of this refrigerant's classification?",
+    "options": [
+      "A. Treat it as nonflammable and work beside an ignition source",
+      "B. Eliminate ignition sources and follow the equipment's flammable-refrigerant service procedure",
+      "C. Mix it with R-134a to lower its pressure",
+      "D. Heat the sealed system with an open flame"
+    ],
+    "answer": "B",
+    "explanation": "R-600a is a hydrocarbon refrigerant and is flammable. The technician must control ignition sources and use the correct procedures and equipment for flammable refrigerants.",
+    "clues": [
+      {
+        "phrase": "R-600a",
+        "meaning": "The handout identifies this hydrocarbon refrigerant as flammable."
+      },
+      {
+        "phrase": "additional precaution",
+        "meaning": "The question tests the hazard-specific control, not a generic service step."
+      }
+    ],
+    "wrongOptions": {
+      "A": "R-600a is not nonflammable; ignition control is essential.",
+      "C": "Refrigerants must not be mixed.",
+      "D": "Heating a sealed refrigerant system is unsafe and can create hazardous decomposition products."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 4.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-002",
+    "subjectId": "S25",
+    "topic": "Refrigerants",
+    "type": "situational",
+    "question": "A service technician removes refrigerant from an old unit and places it in a recovery cylinder. What should the technician check to prevent a dangerous cylinder condition?",
+    "options": [
+      "A. Whether the cylinder can be filled until liquid reaches the valve",
+      "B. The cylinder's compatibility, condition, and allowable fill weight",
+      "C. Whether the cylinder is warm enough to raise pressure",
+      "D. Whether another refrigerant can be added to use the remaining space"
+    ],
+    "answer": "B",
+    "explanation": "The cylinder must be suitable for the refrigerant and kept within its permitted fill limit. Weighing it helps prevent overfilling, which can create dangerous pressure conditions.",
+    "clues": [
+      {
+        "phrase": "recovery cylinder",
+        "meaning": "Recovered refrigerant must be stored in a compatible approved cylinder."
+      },
+      {
+        "phrase": "prevent a dangerous cylinder condition",
+        "meaning": "This points to checking condition and maximum fill weight."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A recovery cylinder must never be filled to the valve or beyond its safe limit.",
+      "C": "Heating a cylinder is not a safe way to manage its contents.",
+      "D": "Different refrigerants must not be mixed."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 4.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-003",
+    "subjectId": "S25",
+    "topic": "Refrigerants",
+    "type": "situational",
+    "question": "A service report states that an older refrigerant is being phased out because it contributes to ozone-layer depletion. Which refrigerant family is most directly associated with this concern?",
+    "options": [
+      "A. Chlorofluorocarbons and hydrochlorofluorocarbons",
+      "B. Hydrocarbons only",
+      "C. Water and air",
+      "D. All refrigerants equally"
+    ],
+    "answer": "A",
+    "explanation": "The handout explains that chlorofluorocarbons and hydrochlorofluorocarbons harm the ozone layer. Hydrofluorocarbons do not deplete ozone but can have significant global-warming potential.",
+    "clues": [
+      {
+        "phrase": "ozone-layer depletion",
+        "meaning": "This is the environmental impact associated with chlorofluorocarbons and hydrochlorofluorocarbons."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Hydrocarbons are discussed for flammability and generally low global-warming potential, not ozone depletion.",
+      "C": "Water and air are not the refrigerant families described.",
+      "D": "Different refrigerant families have different environmental effects."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 4.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-004",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician needs to remove a Schrader valve core so the system can be evacuated more quickly without repeatedly disconnecting the service hose. Which tool is designed for this task?",
+    "options": [
+      "A. Tube bender",
+      "B. Valve core removal tool",
+      "C. Clamp ammeter",
+      "D. Flaring block"
+    ],
+    "answer": "B",
+    "explanation": "A valve core removal tool removes the Schrader valve core through a service connection, allowing the specified service procedure to be performed with reduced flow restriction.",
+    "clues": [
+      {
+        "phrase": "remove a Schrader valve core",
+        "meaning": "This names the component the tool is designed to remove."
+      },
+      {
+        "phrase": "evacuated more quickly",
+        "meaning": "Removing the core can reduce restriction during evacuation when the procedure allows it."
+      }
+    ],
+    "wrongOptions": {
+      "A": "A tube bender changes tubing direction.",
+      "C": "A clamp ammeter measures electrical current.",
+      "D": "A flaring block supports tube flaring."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 5.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-005",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "During a service call, a technician must measure air velocity across a supply grille to assess airflow. Which instrument is most appropriate?",
+    "options": [
+      "A. Anemometer",
+      "B. Micron gauge",
+      "C. Torque wrench",
+      "D. Refrigerant leak detector"
+    ],
+    "answer": "A",
+    "explanation": "An anemometer measures air velocity. A suitable airflow measurement can help assess whether the system is delivering the expected air movement.",
+    "clues": [
+      {
+        "phrase": "air velocity across a supply grille",
+        "meaning": "The required measurement is moving air speed."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A micron gauge measures deep vacuum.",
+      "C": "A torque wrench applies specified tightening torque.",
+      "D": "A leak detector senses escaping refrigerant."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 5.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-006",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician needs to measure the dry-bulb and wet-bulb conditions of room air to assess humidity-related comfort. Which instrument combination is appropriate?",
+    "options": [
+      "A. Psychrometer",
+      "B. Recovery machine",
+      "C. Tube cutter",
+      "D. Manifold gauge set"
+    ],
+    "answer": "A",
+    "explanation": "A psychrometer is used to determine wet-bulb and dry-bulb conditions, which help assess humidity and air properties.",
+    "clues": [
+      {
+        "phrase": "dry-bulb and wet-bulb conditions",
+        "meaning": "These are psychrometric measurements used to assess air properties."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A recovery machine removes refrigerant from a system.",
+      "C": "A tube cutter prepares tubing.",
+      "D": "A manifold gauge set measures refrigerant-side pressure."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 5.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-007",
+    "subjectId": "S25",
+    "topic": "Tools",
+    "type": "situational",
+    "question": "A technician is preparing a copper-to-copper joint. The end of one tube must be enlarged so another tube of the same nominal size can fit inside before brazing. Which tool should be selected?",
+    "options": [
+      "A. Swaging tool",
+      "B. Flaring tool",
+      "C. Tube cutter",
+      "D. Pinch-off pliers"
+    ],
+    "answer": "A",
+    "explanation": "A swaging tool expands the tube end to form a socket for another tube. Flaring instead forms a conical face for a flare-nut mechanical connection.",
+    "clues": [
+      {
+        "phrase": "enlarged so another tube ... can fit inside",
+        "meaning": "This describes creating a socket by expanding the tube end."
+      },
+      {
+        "phrase": "before brazing",
+        "meaning": "A swaged socket can prepare a tube-to-tube brazed joint."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A flaring tool creates a flare for a mechanical flare connection.",
+      "C": "A tube cutter shortens tubing.",
+      "D": "Pinch-off pliers compress compatible soft process tubing."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 5.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-008",
+    "subjectId": "S25",
+    "topic": "Materials",
+    "type": "situational",
+    "question": "A split-type air conditioner is installed in a coastal location. The technician must select wall brackets and fasteners that resist corrosion and safely support the outdoor unit. Which choice best follows the handout's material guidance?",
+    "options": [
+      "A. Suitable galvanized or stainless mounting hardware with correctly rated expansion bolts",
+      "B. Uncoated thin sheet metal and ordinary nails",
+      "C. Plastic cable ties as the main structural support",
+      "D. Reused fasteners with visible rust and damaged threads"
+    ],
+    "answer": "A",
+    "explanation": "The handout identifies galvanized or stainless brackets and expansion bolts as mounting hardware. The selected hardware must also be appropriate for the unit load and substrate.",
+    "clues": [
+      {
+        "phrase": "coastal location",
+        "meaning": "Corrosion resistance is an important material-selection consideration."
+      },
+      {
+        "phrase": "safely support the outdoor unit",
+        "meaning": "The hardware must be structural and correctly rated."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Thin sheet metal and nails are not suitable structural mounting hardware.",
+      "C": "Cable ties are not structural supports for an outdoor unit.",
+      "D": "Corroded or damaged fasteners should not be relied upon."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 6.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-009",
+    "subjectId": "S25",
+    "topic": "Materials",
+    "type": "situational",
+    "question": "After installing a split-type air conditioner, the suction line is sweating and gaining heat from the surrounding air. Which material should be applied around the line to reduce heat gain and condensation?",
+    "options": [
+      "A. Closed-cell elastomeric foam insulation",
+      "B. Brazing flux",
+      "C. Silver brazing rod",
+      "D. PVC condensate drain hose"
+    ],
+    "answer": "A",
+    "explanation": "Closed-cell elastomeric foam insulation is used around refrigerant lines to reduce unwanted heat gain and prevent external condensation.",
+    "clues": [
+      {
+        "phrase": "suction line is sweating",
+        "meaning": "Condensation on a cold line indicates the need for suitable insulation and a continuous vapor barrier."
+      },
+      {
+        "phrase": "reduce heat gain",
+        "meaning": "The handout assigns this function to closed-cell foam insulation."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Brazing flux assists certain metal-joining operations.",
+      "C": "Silver brazing rod is filler metal for brazed joints.",
+      "D": "A drain hose carries condensate water away from the unit."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 6.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-010",
+    "subjectId": "S25",
+    "topic": "Electrical parts",
+    "type": "situational",
+    "question": "A compressor hums but fails to start. The supply voltage is within specification, and the technician suspects the run capacitor. Which test instrument and measurement are most appropriate after safely isolating the circuit and discharging the capacitor?",
+    "options": [
+      "A. Multimeter with capacitance function",
+      "B. Micron gauge reading",
+      "C. Anemometer reading",
+      "D. Refrigerant thermometer only"
+    ],
+    "answer": "A",
+    "explanation": "A multimeter with a capacitance function can test whether the capacitor's measured capacitance is within its rated tolerance. Power must be isolated and the capacitor safely discharged first.",
+    "clues": [
+      {
+        "phrase": "suspects the run capacitor",
+        "meaning": "The suspected component stores electrical charge and has a capacitance rating."
+      },
+      {
+        "phrase": "after safely isolating ... and discharging",
+        "meaning": "The question includes the required safety conditions before testing."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A micron gauge checks evacuation vacuum.",
+      "C": "An anemometer measures air velocity.",
+      "D": "A thermometer measures temperature, not capacitance."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 7.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-011",
+    "subjectId": "S25",
+    "topic": "Electrical parts",
+    "type": "situational",
+    "question": "A technician measures the resistance of an isolated single-phase compressor. Which relationship among the three terminal-pair readings is expected for a conventional compressor with common, run, and start terminals?",
+    "options": [
+      "A. Common-to-start plus common-to-run equals start-to-run",
+      "B. All three readings must be identical",
+      "C. Start-to-run must equal zero ohms",
+      "D. Common-to-start must always be higher than start-to-run"
+    ],
+    "answer": "A",
+    "explanation": "For a conventional three-terminal compressor winding arrangement, the resistance between start and run is the sum of the common-to-start and common-to-run winding resistances. The compressor must be isolated and checked according to the service procedure.",
+    "clues": [
+      {
+        "phrase": "common, run, and start terminals",
+        "meaning": "The question concerns the standard three-terminal winding resistance relationship."
+      },
+      {
+        "phrase": "relationship among the three terminal-pair readings",
+        "meaning": "Compare the two winding resistances with the reading across start and run."
+      }
+    ],
+    "wrongOptions": {
+      "B": "The windings have different resistances, so all readings are not expected to be identical.",
+      "C": "A zero-ohm reading may indicate a short, not the normal relationship.",
+      "D": "The stated ordering is not the governing rule; the sum relationship is."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 7.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-012",
+    "subjectId": "S25",
+    "topic": "Electrical parts",
+    "type": "situational",
+    "question": "An air-conditioning compressor and condenser fan are switched by a control component when the thermostat calls for cooling. Which component makes and breaks the power circuit to these loads?",
+    "options": [
+      "A. Contactor",
+      "B. Filter drier",
+      "C. Accumulator",
+      "D. Sight glass"
+    ],
+    "answer": "A",
+    "explanation": "A contactor is an electrically operated switch that connects or disconnects power to loads such as the compressor and condenser fan when commanded by the control circuit.",
+    "clues": [
+      {
+        "phrase": "switched by a control component",
+        "meaning": "The question describes an electrically operated power switch."
+      },
+      {
+        "phrase": "makes and breaks the power circuit",
+        "meaning": "This is the switching function of a contactor."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A filter drier removes moisture and contaminants from refrigerant.",
+      "C": "An accumulator helps prevent liquid refrigerant from reaching the compressor.",
+      "D": "A sight glass allows observation of refrigerant condition and, in some designs, moisture indication."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 7.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-013",
+    "subjectId": "S25",
+    "topic": "Air-conditioning units",
+    "type": "situational",
+    "question": "A small office has a suspended ceiling and needs an air-conditioning unit that sits flush with the ceiling and distributes air in several directions. Which unit type best fits the requirement?",
+    "options": [
+      "A. Ceiling cassette",
+      "B. Portable air conditioner",
+      "C. Window-type air conditioner",
+      "D. Chest freezer"
+    ],
+    "answer": "A",
+    "explanation": "A ceiling cassette is installed flush in a suspended ceiling and commonly distributes air in one, two, or four directions depending on the model.",
+    "clues": [
+      {
+        "phrase": "suspended ceiling",
+        "meaning": "This is a common installation location for a ceiling cassette."
+      },
+      {
+        "phrase": "sits flush with the ceiling",
+        "meaning": "The unit is designed to be recessed into the ceiling plane."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A portable unit stands on the floor and usually exhausts hot air through a hose.",
+      "C": "A window unit is installed through a window or wall opening.",
+      "D": "A chest freezer is refrigeration storage equipment, not a room air conditioner."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 8.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-014",
+    "subjectId": "S25",
+    "topic": "Air-conditioning units",
+    "type": "situational",
+    "question": "A hotel needs cooling for a large function room, and the design uses a concealed air handler with supply air delivered through ducts and diffusers. Which system arrangement is described?",
+    "options": [
+      "A. Centralized or duct-type air-conditioning",
+      "B. Window-type air-conditioning",
+      "C. Portable air-conditioning",
+      "D. Mini-bar cooling"
+    ],
+    "answer": "A",
+    "explanation": "A centralized or duct-type system uses a concealed air handler and distributes conditioned air through ducts and diffusers to the served spaces.",
+    "clues": [
+      {
+        "phrase": "concealed air handler",
+        "meaning": "The main air-handling equipment is hidden rather than mounted visibly in the room."
+      },
+      {
+        "phrase": "through ducts and diffusers",
+        "meaning": "Duct distribution identifies a duct-type arrangement."
+      }
+    ],
+    "wrongOptions": {
+      "B": "A window unit is a self-contained unit mounted in a window or wall.",
+      "C": "A portable unit is freestanding and uses an exhaust hose.",
+      "D": "A mini-bar is a small refrigerator for beverages."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 8.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-015",
+    "subjectId": "S25",
+    "topic": "Installation and service",
+    "type": "situational",
+    "question": "A technician has cut a copper line to length before making a flare connection. Which sequence best prepares the tube end for a reliable flare joint?",
+    "options": [
+      "A. Ream the cut end, remove chips, form the specified flare, then inspect it",
+      "B. Apply brazing flux and immediately tighten a flare nut",
+      "C. Flatten the tube end with pliers and force it into the fitting",
+      "D. Heat the tube until the edge becomes soft, then flare it"
+    ],
+    "answer": "A",
+    "explanation": "After cutting, the tube end should be deburred and cleaned so chips do not enter the system. The correctly sized tube is then flared to the specified geometry and inspected for cracks or unevenness.",
+    "clues": [
+      {
+        "phrase": "cut a copper line",
+        "meaning": "Cutting can leave an internal burr that must be removed."
+      },
+      {
+        "phrase": "reliable flare joint",
+        "meaning": "The tube end must be clean, correctly formed, and inspected before tightening."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Flux is not a substitute for proper flare preparation; flare joints are mechanical connections.",
+      "C": "Flattening damages the tube and cannot create a correct flare.",
+      "D": "Heating is not the correct preparation method for a standard flare joint."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 9.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-016",
+    "subjectId": "S25",
+    "topic": "Installation and service",
+    "type": "situational",
+    "question": "After repairing a sealed refrigeration circuit, a technician has completed a nitrogen pressure test and leak check. What is the next essential preparation before charging the system?",
+    "options": [
+      "A. Evacuate the system with a vacuum pump and verify the vacuum with a micron gauge",
+      "B. Open the service valves and release the nitrogen into the room",
+      "C. Add refrigerant while air remains in the system",
+      "D. Run the compressor with the system open"
+    ],
+    "answer": "A",
+    "explanation": "After the pressure test and leak check, the system must be evacuated to remove air and moisture. A micron gauge is used to assess deep vacuum, and the required standing/decay check should follow the service procedure.",
+    "clues": [
+      {
+        "phrase": "after ... pressure test and leak check",
+        "meaning": "The next stage after confirming leak integrity is evacuation."
+      },
+      {
+        "phrase": "before charging the system",
+        "meaning": "Air and moisture must be removed before refrigerant is introduced."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Nitrogen must be handled and released according to safe procedures, not casually vented indoors.",
+      "C": "Charging with air and moisture present can cause system problems and damage.",
+      "D": "A system must not be operated open in this manner."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 9.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-017",
+    "subjectId": "S25",
+    "topic": "Preventive maintenance",
+    "type": "situational",
+    "question": "A building manager schedules routine maintenance for several split-type units. Which task is most appropriate for a monthly or quarterly visit according to the handout?",
+    "options": [
+      "A. Inspect and clean or replace washable air filters and check condensate drains",
+      "B. Replace every compressor regardless of condition",
+      "C. Add refrigerant to every unit without checking for leaks",
+      "D. Remove all insulation from the refrigerant lines"
+    ],
+    "answer": "A",
+    "explanation": "The handout recommends regular filter inspection and cleaning or replacement, condensate pan and drain checks, and inspection of electrical connections. Maintenance should be based on condition and manufacturer guidance.",
+    "clues": [
+      {
+        "phrase": "monthly or quarterly visit",
+        "meaning": "The handout lists filter and drain checks at this frequency."
+      },
+      {
+        "phrase": "routine maintenance",
+        "meaning": "The task should be preventive and condition-based."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Replacing functioning compressors is unnecessary and wasteful.",
+      "C": "Refrigerant should not be added without diagnosis; low charge may indicate a leak.",
+      "D": "Insulation protects refrigerant lines from heat gain and condensation."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 10.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-018",
+    "subjectId": "S25",
+    "topic": "Preventive maintenance",
+    "type": "situational",
+    "question": "During annual servicing, a technician finds dust buildup on the outdoor condenser coil. Which action best supports efficient heat rejection?",
+    "options": [
+      "A. Clean the condenser coil using an approved cleaner and appropriate low-pressure water procedure",
+      "B. Block the outdoor fan to increase pressure",
+      "C. Cover the coil with insulation",
+      "D. Close all air passages around the unit"
+    ],
+    "answer": "A",
+    "explanation": "A clean condenser coil allows heat to transfer to outdoor air. The handout recommends coil maintenance using approved cleaners and low-pressure water, while protecting electrical components and following the manufacturer's instructions.",
+    "clues": [
+      {
+        "phrase": "dust buildup on the outdoor condenser coil",
+        "meaning": "Dirt restricts airflow and heat transfer at the condenser."
+      },
+      {
+        "phrase": "efficient heat rejection",
+        "meaning": "The coil must be kept clean and able to exchange heat with outdoor air."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Blocking the fan reduces airflow and can increase operating pressure.",
+      "C": "Insulating the condenser coil would interfere with heat rejection.",
+      "D": "Air passages must remain clear for proper airflow."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 10.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-019",
+    "subjectId": "S25",
+    "topic": "Troubleshooting",
+    "type": "situational",
+    "question": "A wall-mounted split air conditioner cools poorly. The indoor filter is clean, but the outdoor condenser coil is heavily clogged and the outdoor fan airflow is restricted. Which diagnosis is most strongly supported?",
+    "options": [
+      "A. Reduced condenser heat rejection contributing to high discharge pressure and poor cooling",
+      "B. Excessive condensate drainage improving cooling",
+      "C. A blocked indoor drain as the only possible cause",
+      "D. A refrigerant charge that must automatically be increased"
+    ],
+    "answer": "A",
+    "explanation": "A dirty condenser and restricted outdoor airflow reduce heat rejection. This can raise head/discharge pressure and reduce system performance. The technician should correct airflow and assess operating conditions before considering refrigerant charge.",
+    "clues": [
+      {
+        "phrase": "outdoor condenser coil is heavily clogged",
+        "meaning": "The condenser cannot reject heat effectively when its surface is obstructed."
+      },
+      {
+        "phrase": "outdoor fan airflow is restricted",
+        "meaning": "Insufficient airflow compounds the heat-rejection problem."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Condensate drainage does not explain the described condenser airflow restriction.",
+      "C": "A blocked drain may cause water leakage but does not account for the stated condenser condition.",
+      "D": "Adding refrigerant without diagnosis can worsen an overcharge condition and is not an automatic remedy."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 11.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
+  },
+  {
+    "id": "RAC-B2-020",
+    "subjectId": "S25",
+    "topic": "Troubleshooting",
+    "type": "situational",
+    "question": "A customer reports water dripping from the indoor unit. Inspection shows the condensate drain line is blocked and the drain pan is overflowing. What should the technician address first?",
+    "options": [
+      "A. Clear and verify the condensate drain path and inspect the pan and drain slope",
+      "B. Increase refrigerant charge",
+      "C. Replace the outdoor condenser fan immediately",
+      "D. Close the indoor air outlet"
+    ],
+    "answer": "A",
+    "explanation": "A blocked condensate drain or pan can cause indoor water leakage. The technician should clear the drain, verify proper drainage and slope, and inspect the pan and related installation conditions.",
+    "clues": [
+      {
+        "phrase": "water dripping from the indoor unit",
+        "meaning": "This symptom commonly points to a condensate drainage problem."
+      },
+      {
+        "phrase": "drain line is blocked and the drain pan is overflowing",
+        "meaning": "The cause is already identified; restore proper drainage."
+      }
+    ],
+    "wrongOptions": {
+      "B": "Refrigerant charge does not clear a blocked condensate drain.",
+      "C": "The outdoor fan is unrelated to the stated blockage.",
+      "D": "Closing the air outlet does not correct condensate drainage and can impair airflow."
+    },
+    "difficulty": "Application and analysis",
+    "batch": 2,
+    "status": "RAC Batch 2 — handout-based expansion; part of the 200-question Industrial Arts bank",
+    "source": "RAC Complete Handout, section 11.",
+    "sourceType": "user-provided reference handout",
+    "iaArea": "Refrigeration and Air-Conditioning"
   }
 ]
