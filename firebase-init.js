@@ -1,6 +1,5 @@
-// Firebase client setup for the LET Subject Lottery website.
-// Browser configuration is public; Firestore Security Rules protect the data.
-
+// Firebase client setup for the LET Subject Lottery staging website.
+// This staging configuration points only to the separate staging Firebase project.
 (function () {
   const status = document.getElementById('firebaseStatus');
 
@@ -15,12 +14,13 @@
     if (!window.firebase) throw new Error('Firebase SDK did not load. Check your internet connection.');
 
     const firebaseConfig = {
-      apiKey: "AIzaSyCU9tEaFI3ZXEXRhwVPe2IyecYrEZYX-pI",
-      authDomain: "let-subject-lottery.firebaseapp.com",
-      projectId: "let-subject-lottery",
-      storageBucket: "let-subject-lottery.firebasestorage.app",
-      messagingSenderId: "182403448073",
-      appId: "1:182403448073:web:c29d5f24bef1bd16b127d8"
+      apiKey: "AIzaSyBDgEqhyxfbLE-Yc5aflYo8gO_QMhBtGvg",
+      authDomain: "let-subject-lottery-staging.firebaseapp.com",
+      projectId: "let-subject-lottery-staging",
+      storageBucket: "let-subject-lottery-staging.firebasestorage.app",
+      messagingSenderId: "848876125014",
+      appId: "1:848876125014:web:07e94d82deeeef0e2b34f7",
+      measurementId: "G-34ZNDXDMT9"
     };
 
     const app = firebase.apps.length ? firebase.app() : firebase.initializeApp(firebaseConfig);
@@ -28,8 +28,8 @@
     const db = firebase.firestore();
 
     window.letLotteryFirebase = { app, auth, db };
-    setStatus('Firebase services ready', 'ready');
-    console.info('[LET Subject Lottery] Firebase initialized successfully.');
+    setStatus('Staging Firebase services ready', 'ready');
+    console.info('[LET Subject Lottery] Staging Firebase initialized successfully.');
   } catch (error) {
     console.error('[LET Subject Lottery] Firebase initialization failed:', error);
     setStatus('Firebase unavailable', 'error');
