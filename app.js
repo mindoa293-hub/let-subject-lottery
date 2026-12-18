@@ -22,10 +22,13 @@ function escapeHtml(value) {
 
 function buildQuestionVisual(visual) {
     if (!visual || !visual.src) return '';
+    const attribution = visual.sourcePage
+        ? '<small class="visual-attribution">Photo: <a href="' + escapeHtml(visual.sourcePage) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(visual.sourceCredit || 'Image source and license') + '</a></small>'
+        : '';
     return '<figure class="question-visual">' +
         '<img src="' + escapeHtml(visual.src) + '" alt="' + escapeHtml(visual.alt || 'Technical learning illustration') + '" loading="lazy">' +
         (visual.caption ? '<figcaption>' + escapeHtml(visual.caption) + '</figcaption>' : '') +
-        '</figure>';
+        attribution + '</figure>';
 }
 
 function buildToolCard(card) {
@@ -40,12 +43,15 @@ function buildToolCard(card) {
         '<div class="tool-detail"><strong>' + escapeHtml(label) +
         '</strong><p>' + escapeHtml(value) + '</p></div>'
     ).join('');
+    const attribution = card.sourcePage
+        ? '<small class="visual-attribution">Photo: <a href="' + escapeHtml(card.sourcePage) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(card.sourceCredit || 'Image source and license') + '</a></small>'
+        : '';
 
     return '<section class="tool-learning-card" aria-label="Tool learning card">' +
-        '<div class="tool-card-kicker">🌸 TLE / RAC VISUAL LEARNING CARD</div>' +
+        '<div class="tool-card-kicker">🌸 TLE VISUAL LEARNING CARD</div>' +
         '<h3>' + escapeHtml(card.name) + '</h3>' +
         (card.image ? '<figure class="tool-card-figure"><img src="' + escapeHtml(card.image) + '" alt="' + escapeHtml(card.alt || card.name + ' technical illustration') + '" loading="lazy">' +
-            (card.caption ? '<figcaption class="tool-card-caption">' + escapeHtml(card.caption) + '</figcaption>' : '') + '</figure>' : '') +
+            (card.caption ? '<figcaption class="tool-card-caption">' + escapeHtml(card.caption) + '</figcaption>' : '') + attribution + '</figure>' : '') +
         details +
         '<div class="tool-safety"><strong>⚠ Safety reminders</strong><p>' +
         escapeHtml(card.safety) + '</p></div></section>';
