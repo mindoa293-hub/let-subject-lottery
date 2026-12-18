@@ -6,9 +6,11 @@
     "application": "Set the cutter wheel on the marked line, tighten lightly, rotate around the tube, and increase pressure gradually until the tube separates. Avoid overtightening, which can deform the tube.",
     "identify": "A compact hand tool with a cutting wheel and adjustable roller(s), usually operated by rotating it around the tube.",
     "safety": "Wear eye protection, keep fingers clear of the cutting wheel, secure the tube, and remove internal/external burrs after cutting.",
-    "image": "./visuals/tube-cutter.svg",
-    "alt": "A copper tube cutter with a cutting wheel and guide rollers.",
-    "caption": "A copper tube cutter with a cutting wheel and guide rollers."
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tube_cutter_cutting_three_fourths_inch_copper_pipe.jpg",
+    "alt": "A real copper tube cutter clamped around copper pipe during cutting.",
+    "caption": "Real photograph: a tube cutter rotating around copper tubing.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tube_cutter_cutting_three_fourths_inch_copper_pipe.jpg",
+    "sourceCredit": "Tomwsulcer — CC0"
   },
   "RAC-B1-023": {
     "name": "Tube reamer / deburring tool",
@@ -94,9 +96,11 @@
     "application": "Select the correct AC/DC current mode, open the clamp around one conductor only, and read the measurement within the instrument range.",
     "identify": "A handheld electrical meter with hinged jaws that close around a single wire.",
     "safety": "Use a properly rated meter, inspect leads and insulation, keep within the meter's category/range ratings, and follow safe electrical isolation practices.",
-    "image": "./visuals/clamp-ammeter.svg",
-    "alt": "A clamp ammeter with a hinged current-sensing jaw.",
-    "caption": "A clamp ammeter with a hinged current-sensing jaw."
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Clampmeter.jpg",
+    "alt": "A handheld digital clamp meter showing its hinged current-sensing jaw, selector dial, and display.",
+    "caption": "Real photograph of a digital clamp meter.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Clampmeter.jpg",
+    "sourceCredit": "Shriram — CC BY-SA 3.0"
   },
   "RAC-B1-031": {
     "name": "Digital multimeter",
@@ -105,9 +109,11 @@
     "application": "Select the correct function and range. For resistance or continuity, isolate power and discharge capacitors before testing; use the correct input sockets.",
     "identify": "A handheld meter with a digital display, selector dial, and test-lead sockets.",
     "safety": "Never measure resistance on an energized circuit. Use a correctly rated meter and leads, verify the meter on a known source before and after live-voltage testing, and follow lockout procedures.",
-    "image": "./visuals/digital-multimeter.svg",
-    "alt": "A digital multimeter with display, selector, and test leads.",
-    "caption": "A digital multimeter with display, selector, and test leads."
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Digital_multimeter.jpg",
+    "alt": "A real handheld digital multimeter with display and rotary function selector.",
+    "caption": "Real photograph of a digital multimeter.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Digital_multimeter.jpg",
+    "sourceCredit": "Cjp24 — CC BY-SA 3.0"
   },
   "RAC-B1-032": {
     "name": "Electronic refrigerant leak detector",
