@@ -753,5 +753,18 @@
     "image": "./visuals/technical-pen.svg",
     "alt": "Technical pen: A precision tubular nib produces consistent ink lines.",
     "caption": "Technical pen. A precision tubular nib produces consistent ink lines."
+  },
+  "MW-B3-001": {
+    "name": "Angle grinder",
+    "function": "Uses a high-speed abrasive or cutting disc to grind, clean, or cut metal.",
+    "uses": "Removing weld irregularities, cleaning metal surfaces, and cutting suitable stock with the correct disc.",
+    "application": "Inspect the grinder and disc, fit the correct rated disc and guard, secure the work, and guide the tool without side-loading a cutting disc.",
+    "identify": "A handheld electric tool with a side handle, guarded rotating disc, and motor housing.",
+    "safety": "Wear eye and face protection, hearing protection, and suitable clothing. Keep the guard fitted; never use a cracked or incorrectly rated disc.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/A_welder_using_an_angle_grinder_to_grind_steel.jpg",
+    "alt": "A worker uses a handheld angle grinder to grind a steel workpiece; the tool and abrasive disc are visible.",
+    "caption": "Real photograph of an angle grinder being used to grind steel.",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:A_welder_using_an_angle_grinder_to_grind_steel.jpg",
+    "sourceCredit": "Adygrafix250 — CC BY-SA 4.0"
   }
 }
