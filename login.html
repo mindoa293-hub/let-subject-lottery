@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#6d45b5">
+  <title>Sign in · LET Subject Lottery</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="auth-screen">
+    <section class="auth-card">
+      <div class="auth-flower" aria-hidden="true">✿</div>
+      <div class="section-kicker">LET SUBJECT LOTTERY · BETA ACCESS</div>
+      <h1>Welcome back</h1>
+      <p class="auth-intro">Sign in with the email and password provided by your administrator.</p>
+      <form id="loginForm" class="auth-form">
+        <label for="loginEmail">Email address</label>
+        <input id="loginEmail" name="email" type="email" autocomplete="username" placeholder="you@example.com" required>
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+        <button class="primary-btn" id="loginBtn" type="submit">SIGN IN →</button>
+      </form>
+      <button type="button" id="forgotPasswordBtn" class="text-button">Forgot your password?</button>
+      <p id="authMessage" class="auth-message" role="status" aria-live="polite">Preparing secure sign-in…</p>
+      <p id="firebaseStatus" class="auth-footnote">Connecting to sign-in services…</p>
+      <p class="auth-footnote">Access is invite-only. New accounts are created by the administrator.</p>
+    </section>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-auth-compat.js"></script>
+  <script src="/firebase-init.js"></script>
+  <script src="/login-auth.js"></script>
+</body>
+</html>
