@@ -107,10 +107,14 @@ function sameOrigin(request) {
   catch { return false; }
 }
 
-async function serveAsset(request, env, path) {
+async function serveAsset(request, env, path, isPrivate = false) {
   const url = new URL(request.url);
   url.pathname = path;
-  return env.ASSETS.fetch(new Request(url.toString(), request));
+  const response = await env.ASSETS.fetch(new Request(url.toString(), request));
+  if (!isPrivate) return response;
+  const headers = new Headers(response.headers);
+  headers.set("cache-control", "private, no-store");
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
 }
 
 export default {
@@ -155,7 +159,7 @@ export default {
       try {
         if (!token) throw new Error("No session.");
         await verifyFirebaseIdToken(token);
-        return serveAsset(request, env, "/index.html");
+        return serveAsset(request, env, "/index.html", true);
       } catch {
         return new Response(null, { status: 302, headers: { location: "/", "set-cookie": clearCookie(), "cache-control": "no-store" } });
       }
@@ -176,6 +180,10 @@ export default {
       }
     }
 
-    return env.ASSETS.fetch(request);
+    const response = await env.ASSETS.fetch(request);
+    if (PUBLIC_PATHS.has(path)) return response;
+    const headers = new Headers(response.headers);
+    headers.set("cache-control", "private, no-store");
+    return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
   }
 };
