@@ -144,13 +144,12 @@ export default {
     }
 
     if (path === "/") {
-      const token = cookieValue(request, COOKIE_NAME);
-      if (token) {
-        try {
-          await verifyFirebaseIdToken(token);
-          return Response.redirect(new URL("/app", url), 302);
-        } catch {}
-      }
+      // Always render the public sign-in shell at the root.
+      // The Firebase client on login.html restores any existing signed-in
+      // user and establishes the Worker session before navigating to /app.
+      // Avoid server-side root-to-app redirects, which can loop when the
+      // browser's Firebase state and the HttpOnly Worker cookie are briefly
+      // out of sync.
       return serveAsset(request, env, "/login.html");
     }
 
