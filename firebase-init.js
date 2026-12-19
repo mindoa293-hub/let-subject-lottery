@@ -25,10 +25,12 @@
 
     const app = firebase.apps.length ? firebase.app() : firebase.initializeApp(firebaseConfig);
     const auth = firebase.auth();
-    const db = firebase.firestore();
+    // The public sign-in page loads Auth only. The protected app also loads
+    // the Firestore SDK, so create the database client only when that SDK exists.
+    const db = typeof firebase.firestore === 'function' ? firebase.firestore() : null;
 
     window.letLotteryFirebase = { app, auth, db };
-    setStatus('Staging Firebase services ready', 'ready');
+    setStatus(db ? 'Staging Firebase services ready' : 'Staging Firebase sign-in ready', 'ready');
     console.info('[LET Subject Lottery] Staging Firebase initialized successfully.');
   } catch (error) {
     console.error('[LET Subject Lottery] Firebase initialization failed:', error);
